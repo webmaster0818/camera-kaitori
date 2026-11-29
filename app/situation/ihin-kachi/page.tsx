@@ -374,7 +374,7 @@ export default function IhinKachiPage() {
               </li>
               <li>
                 <Link href="/kaitori/uriel/" className="underline hover:text-vermilion">ウリエル</Link>
-                ：「このようなカメラもご相談ください！」として「付属品がないカメラ」を掲載（2026年10月20日確認）
+                ：「このようなカメラもご相談ください！」として「付属品がないカメラ」を掲載（2026年11月29日確認）
               </li>
               <li>
                 <Link href="/kaitori/arrows/" className="underline hover:text-vermilion">カメラ買取アローズ</Link>
@@ -516,7 +516,7 @@ export default function IhinKachiPage() {
             <ul className="mt-3 space-y-2 text-[13px] leading-loose text-steel-700">
               <li>
                 <Link href="/kaitori/naniwa/" className="underline hover:text-vermilion">カメラのナニワ</Link>
-                ：WEB査定のメニューと、遺品買取の専用メニューがあると記載（「遺品となってしまったカメラやレンズの買取もお任せください。もちろん、カメラ以外の備品もお引き取りいたします」）。LINE買取は2025年3月31日から一時休止と公式に掲載（2026年10月20日確認）
+                ：WEB査定のメニューと、遺品買取の専用メニューがあると記載（「遺品となってしまったカメラやレンズの買取もお任せください。もちろん、カメラ以外の備品もお引き取りいたします」）。LINE買取は2025年3月31日から一時休止と公式に掲載（2026年11月29日確認）
               </li>
               <li>
                 <Link href="/kaitori/daikokuya/" className="underline hover:text-vermilion">大黒屋</Link>
@@ -524,7 +524,7 @@ export default function IhinKachiPage() {
               </li>
               <li>
                 <Link href="/kaitori/uriel/" className="underline hover:text-vermilion">ウリエル</Link>
-                ：遺品整理×買取の専用ページがあり、「遺品整理」と「遺品買取」を同時に行う旨を記載（2026年10月20日確認）
+                ：遺品整理×買取の専用ページがあり、「遺品整理」と「遺品買取」を同時に行う旨を記載（2026年11月29日確認）
               </li>
               <li>
                 一括査定のサービスでは、
