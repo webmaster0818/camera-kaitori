@@ -13,9 +13,9 @@ import {
 import { checkedLabelAll } from "@/lib/companies";
 
 export const metadata: Metadata = {
-  title: "カメラ買取サービスの比較表【査定料・出張料・送料・返送料・入金を公式確認】",
+  title: "カメラ買取サービスの比較表｜買取価格一覧の見方と査定料・送料・入金を公式確認",
   description:
-    "カメラを自社で買い取る10社と、おいくら・ヒカカク！・みんなの買取の一括査定/価格比較3サービスを統一フォーマットで比較しています。買取方法・査定料・出張料・送料・返送料・入金・キャンセル規定・故障品の受付・古物商許可を公式サイトで一次確認し、確認日を明記しています。",
+    "カメラの買取価格一覧を公式で見られる4社（キタムラ・ナニワ・大黒屋・アローズ）のページと、買取10社・一括査定3サービスの査定料・出張料・送料・返送料・入金・キャンセル規定を公式サイトで確認し、確認日つきで比較しています。",
   alternates: { canonical: "/compare/" },
 };
 
@@ -36,7 +36,7 @@ export default function ComparePage() {
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
           掲載サービスの条件を、各社公式サイトの一次確認にもとづき、統一基準で掲載しています。
           <strong className="text-steel-800">確認日: {checkedLabelAll()}</strong>
-          。公式サイトで確認できなかった項目は「公式では確認できず」と表示しています。買取価格は状態と時期により変動するため掲載しておらず、条件の比較に限定しています。ご利用前に、各社公式サイトにて最新の条件・詳細な規定をご確認ください。
+          。公式サイトで確認できなかった項目は「公式では確認できず」と表示しています。買取価格は状態と時期により変動するため金額は掲載しておらず、条件の比較に限定しています（価格一覧を公式で見られる会社は<a className="underline underline-offset-4" href="#kaitori-kakaku">下の表</a>にまとめています）。ご利用前に、各社公式サイトにて最新の条件・詳細な規定をご確認ください。
         </p>
 
         <h2 className="section-title mt-12 mb-4">買取サービス（宅配・出張）</h2>
@@ -160,6 +160,45 @@ export default function ComparePage() {
         <p className="mt-3 text-xs text-steel-500">
           ※ 表は横にスクロールできます。表中の「公式では確認できず」は、{checkedLabelAll()}時点の当サイトの調査で、公式サイト上に該当する記載を確認できなかったことを示します（サービスが存在しないという意味ではありません）。
         </p>
+
+        <section id="kaitori-kakaku" className="mt-14">
+          <h2 className="section-title mb-4">カメラの買取価格一覧はどこで見られるか（各社公式・2026年11月29日確認）</h2>
+          <p className="mb-4 max-w-3xl text-sm leading-loose text-steel-600">
+            当サイトは買取価格（金額）を転載していません。機種ごとの価格を一覧で確かめたいときは、下の各社公式ページで型番を探すのが確実です。公式に載っているのは「上限価格」や「参考買取価格（過去の実績）」で、状態・付属品・時期によって実際の査定額は変わります。
+          </p>
+          <div className="overflow-x-auto border border-chalk-line">
+            <table className="spec-table min-w-[760px]">
+              <thead>
+                <tr><th>会社</th><th>公式で価格を見られるページ</th><th>注意点（公式の記載）</th></tr>
+              </thead>
+              <tbody>
+              <tr>
+                <td className="font-medium"><Link className="text-vermilion underline underline-offset-4" href="/kaitori/kitamura/">カメラのキタムラ</Link></td>
+                <td><a className="underline underline-offset-4" href="https://www.kitamura.jp/used/" target="_blank" rel="noopener noreferrer">買取ページ内に機種別の「買取 上限価格」の例</a></td>
+                <td className="text-xs text-steel-600">ページ上の注記は「2025年8月13日時点の買取上限価格」。上限価格は事前の告知なしに変動するとの注記あり</td>
+              </tr>
+              <tr>
+                <td className="font-medium"><Link className="text-vermilion underline underline-offset-4" href="/kaitori/naniwa/">カメラのナニワ</Link></td>
+                <td><a className="underline underline-offset-4" href="https://www.cameranonaniwa.co.jp/kaitori/record/" target="_blank" rel="noopener noreferrer">「買取り実績一覧」に機種別の参考買取価格</a></td>
+                <td className="text-xs text-steel-600">公式は「表示される買取実績は一部抜粋」と記載。買取ページの「買取り上限金額を調べる」からも同じページへ進めます</td>
+              </tr>
+              <tr>
+                <td className="font-medium"><Link className="text-vermilion underline underline-offset-4" href="/kaitori/daikokuya/">大黒屋</Link></td>
+                <td><a className="underline underline-offset-4" href="https://kaitori.e-daikoku.com/denka/camera/" target="_blank" rel="noopener noreferrer">カメラ買取ページに機種別の買取価格と「すべての価格を見る」</a></td>
+                <td className="text-xs text-steel-600">価格の一覧は大黒屋の買取価格検索ページに移ります</td>
+              </tr>
+              <tr>
+                <td className="font-medium"><Link className="text-vermilion underline underline-offset-4" href="/kaitori/arrows/">カメラ買取アローズ</Link></td>
+                <td><a className="underline underline-offset-4" href="https://camera-arrows.com/%e8%b2%b7%e5%8f%96%e5%95%86%e5%93%81%e4%b8%80%e8%a6%a7/" target="_blank" rel="noopener noreferrer">「買取商品一覧」に機種別の「買取上限価格」</a></td>
+                <td className="text-xs text-steel-600">上限価格のため、状態・付属品で実際の査定額は下がる場合があります</td>
+              </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-3 text-xs text-steel-500">
+            ※ 上の4社以外（フジヤカメラ・じゃんぱら・ラクウル・カメラの買取屋さん・ウリエル・カメラ高く売れるドットコム）は、2026年11月29日の確認で機種別の価格一覧ページを特定できなかったため載せていません。型番と状態を伝えて、各社の無料査定・見積もりで確かめてください。一覧の価格を比べるときは、上の表の送料・返送料・入金日もあわせて確認すると、手取りの差を見落としにくくなります。
+          </p>
+        </section>
 
         <section className="mt-14 grid gap-4 md:grid-cols-2">
           <div className="border border-chalk-line bg-chalk-card p-6">
