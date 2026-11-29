@@ -98,6 +98,6 @@ export const MIRRORLESS_LISTED: MirrorlessListed[] = [
     mirrorless: "あり",
     methods: "出張買取・宅配買取・店頭買取",
     note: "「一部機能が使えないといった軽度の故障でしたら、買取価格がつく可能性があります」。付属品は「購入時の箱や付属品は残っていることが望ましいですが、なくてもお買取できます」",
-    checked: "2026年10月20日",
+    checked: "2026年11月29日",
   },
 ];
