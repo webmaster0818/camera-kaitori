@@ -229,6 +229,30 @@ export const makers: Category[] = [
     lead: "XマウントのミラーレスとGFXシリーズ、中判フィルム機を対象に、レンズ一体型機の扱いを含めた確認項目をまとめています。",
     companySlugs: ["uriel", "camera-kaitoriyasan", "arrows", "kitamura", "fujiya", "naniwa", "daikokuya", "janpara", "rakuuru", "camera-takakuureru"],
   },
+  {
+    slug: "olympus",
+    path: "/maker/olympus/",
+    name: "オリンパス（OM SYSTEM）のカメラ買取",
+    short: "オリンパス",
+    lead: "OM-D・PENのミラーレス、フォーサーズのEシリーズ、Tough、フィルムのOMシリーズを対象に、OM SYSTEMへの移行と同じ名前の機種の見分け方、各社が公開している金額をまとめています。",
+    companySlugs: ["uriel", "camera-kaitoriyasan", "arrows", "kitamura", "fujiya", "naniwa", "daikokuya", "janpara", "rakuuru", "camera-takakuureru"],
+  },
+  {
+    slug: "leica",
+    path: "/maker/leica/",
+    name: "ライカのカメラ買取",
+    short: "ライカ",
+    lead: "M型（デジタル・フィルム）、Q、SL、CLなどのボディを中心に、型番（Typ・品番）の控え方と、各社が公開している買取実績・上限価格の読み方をまとめています。",
+    companySlugs: ["uriel", "camera-kaitoriyasan", "arrows", "kitamura", "fujiya", "naniwa", "daikokuya", "janpara", "rakuuru", "camera-takakuureru"],
+  },
+  {
+    slug: "pentax",
+    path: "/maker/pentax/",
+    name: "ペンタックスのカメラ買取",
+    short: "ペンタックス",
+    lead: "KマウントのデジタルとQ、中判の645・67、スポットマチックなどのフィルム機までを対象に、系統の見分け方と、各社が公開している金額をまとめています。",
+    companySlugs: ["uriel", "camera-kaitoriyasan", "arrows", "kitamura", "fujiya", "naniwa", "daikokuya", "janpara", "rakuuru", "camera-takakuureru"],
+  },
 ];
 
 export function getMaker(slug: string): Category {

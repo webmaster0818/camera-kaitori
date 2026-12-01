@@ -574,6 +574,12 @@ export default function LensKabiPage() {
               </Link>
             </li>
             <li>
+              <Link href="/guide/lens-souba/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
+                <span className="font-display text-steel-900">カメラレンズの買取相場（公開値の読み方）</span>
+                <span className="mt-1 block text-xs text-steel-500">3社の買取実績・上限価格を同じレンズで比較</span>
+              </Link>
+            </li>
+            <li>
               <Link href="/guide/uru-mae/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
                 <span className="font-display text-steel-900">売る前の準備</span>
                 <span className="mt-1 block text-xs text-steel-500">付属品・クリーニング・梱包の一般的な手順</span>

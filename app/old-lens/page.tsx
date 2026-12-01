@@ -98,6 +98,7 @@ export default function OldLensPage() {
       guides={[
         { href: "/guide/kachi-mikata/", label: "フィルムカメラ・オールドレンズの価値の見分け方", desc: "マウント・明るさ・状態の見方" },
         { href: "/guide/uru-mae/", label: "カメラ・レンズを売る前の準備", desc: "付属品・状態申告・梱包の要点" },
+        { href: "/guide/lens-souba/", label: "カメラレンズの買取相場（公開値の読み方）", desc: "3社の買取実績・上限価格を同じレンズで比較" },
         { href: "/situation/tairyou/", label: "カメラ・レンズを大量に売る場合の進め方", desc: "リスト化と出張・宅配の使い分け" },
         { href: "/guide/erabikata/", label: "専門店・総合買取・出張買取・フリマの使い分け", desc: "売り方の仕組みと買取先の選び方" },
         { href: "/mount/m42/", label: "M42マウントのレンズ買取", desc: "ねじ込み式スクリューマウントの見分け方" },

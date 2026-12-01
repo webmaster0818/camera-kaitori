@@ -97,6 +97,10 @@ const ROUTES: { h: string; links: { href: string; label: string }[] }[] = [
       { href: "/maker/sony/", label: "ソニー（E・A）" },
       { href: "/maker/fujifilm/", label: "富士フイルム（X・GFX）" },
       { href: "/mount/micro-four-thirds/", label: "マイクロフォーサーズ（OM・パナソニック等）" },
+      { href: "/maker/olympus/", label: "オリンパス（OM SYSTEM）" },
+      { href: "/maker/pentax/", label: "ペンタックス（K・645）" },
+      { href: "/maker/leica/", label: "ライカ（M・Q・SL）" },
+      { href: "/digital/video-camera/gopro/", label: "GoPro（アクションカム）" },
     ],
   },
   {

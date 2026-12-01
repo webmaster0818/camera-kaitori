@@ -92,6 +92,7 @@ export default function MicroFourThirdsMountPage() {
         },
       ]}
       guides={[
+        { href: "/maker/olympus/", label: "オリンパス（OM SYSTEM）のカメラ買取", desc: "同じ名前の機種の見分け方と各社の公開価格" },
         { href: "/digital/", label: "デジタル一眼・ミラーレスの買取", desc: "デジタル機の付属品とデータの扱い" },
         { href: "/digital/mirrorless/", label: "ミラーレスカメラ買取前の確認事項", desc: "ボディの型番・マウント・初期化の確認" },
         { href: "/old-lens/", label: "オールドレンズの買取", desc: "レンズ単体の売却前の確認項目" },

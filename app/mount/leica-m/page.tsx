@@ -92,6 +92,7 @@ export default function LeicaMMountPage() {
         },
       ]}
       guides={[
+        { href: "/maker/leica/", label: "ライカのカメラ買取", desc: "M型・Q・SLの公開価格を4社で比較" },
         { href: "/old-lens/", label: "オールドレンズの買取", desc: "レンズ単体の売却前の確認項目" },
         { href: "/guide/kachi-mikata/", label: "フィルムカメラ・オールドレンズの価値の見分け方", desc: "マウント・明るさ・状態の見方" },
         { href: "/film/", label: "フィルムカメラの買取", desc: "レンジファインダー機を含む本体側の確認項目" },

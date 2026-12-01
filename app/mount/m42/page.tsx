@@ -92,6 +92,7 @@ export default function M42MountPage() {
         },
       ]}
       guides={[
+        { href: "/maker/pentax/", label: "ペンタックスのカメラ買取", desc: "K・Q・645・67・フィルム機の区分と公開価格" },
         { href: "/old-lens/", label: "オールドレンズの買取", desc: "レンズ単体の売却前の確認項目" },
         { href: "/guide/kachi-mikata/", label: "フィルムカメラ・オールドレンズの価値の見分け方", desc: "マウント・明るさ・状態の見方" },
         { href: "/guide/uru-mae/", label: "カメラ・レンズを売る前の準備", desc: "付属品・状態申告・梱包の要点" },
