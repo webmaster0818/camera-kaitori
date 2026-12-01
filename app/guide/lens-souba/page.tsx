@@ -207,6 +207,7 @@ export default function LensSoubaPage() {
               { href: "/broken/lens-kabi/", t: "カビ・くもりのあるレンズの売却", d: "症状の見分け方と申告方法" },
               { href: "/mount/f-mount/", t: "ニコンFマウントのレンズ買取", d: "一眼レフ用バヨネットの仕様の幅" },
               { href: "/compare/", t: "買取業者の統一比較表", d: "査定料・送料・入金を同じ基準で比較" },
+              { href: "/guide/sougankyou-souba/", t: "双眼鏡の買取相場", d: "買取実績12件の集計と上限価格12件" },
             ].map((l) => (
               <li key={l.href}>
                 <Link href={l.href} className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">

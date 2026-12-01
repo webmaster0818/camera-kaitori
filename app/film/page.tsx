@@ -103,6 +103,8 @@ export default function FilmPage() {
         { href: "/guide/kachi-mikata/", label: "フィルムカメラ・オールドレンズの価値の見分け方", desc: "機種・状態・付属品など、売却前に確認する7つのポイント" },
         { href: "/guide/uru-mae/", label: "カメラ・レンズを売る前の準備", desc: "付属品・状態申告・梱包の要点" },
         { href: "/old-lens/", label: "オールドレンズの買取", desc: "レンズ単体・カビありの受付条件" },
+        { href: "/maker/mamiya/", label: "マミヤのカメラ買取", desc: "RB67・RZ67・645・Mamiya 7 の区分と公開価格" },
+        { href: "/maker/hasselblad/", label: "ハッセルブラッドの買取", desc: "V・X・Hシステムの区分と503CWなどの公開価格" },
         { href: "/situation/ihin/", label: "遺品・実家整理で出てきたカメラの売却", desc: "処分前の確認事項と出張買取の利用方法" },
         { href: "/guide/trouble/", label: "カメラ買取のトラブル対処法", desc: "出張買取のクーリングオフと相談先（188）" },
       ]}

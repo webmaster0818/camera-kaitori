@@ -253,6 +253,30 @@ export const makers: Category[] = [
     lead: "KマウントのデジタルとQ、中判の645・67、スポットマチックなどのフィルム機までを対象に、系統の見分け方と、各社が公開している金額をまとめています。",
     companySlugs: ["uriel", "camera-kaitoriyasan", "arrows", "kitamura", "fujiya", "naniwa", "daikokuya", "janpara", "rakuuru", "camera-takakuureru"],
   },
+  {
+    slug: "ricoh",
+    path: "/maker/ricoh/",
+    name: "リコーのカメラ買取",
+    short: "リコー",
+    lead: "GRシリーズ、THETA、WG、Caplio・GXなどの旧型デジタル機、GR1・GR21などのフィルム機を対象に、世代・限定版の見分け方と、各社が公開している金額をまとめています。",
+    companySlugs: ["uriel", "camera-kaitoriyasan", "arrows", "kitamura", "fujiya", "naniwa", "daikokuya", "janpara", "rakuuru", "camera-takakuureru"],
+  },
+  {
+    slug: "mamiya",
+    path: "/maker/mamiya/",
+    name: "マミヤのカメラ買取",
+    short: "マミヤ",
+    lead: "RB67・RZ67・645・Mamiya 6／7・二眼レフCシリーズなどの中判カメラを対象に、系統の見分け方と付属品の書き出し方、各社が公開している金額をまとめています。",
+    companySlugs: ["uriel", "camera-kaitoriyasan", "arrows", "kitamura", "fujiya", "naniwa", "daikokuya", "janpara", "rakuuru", "camera-takakuureru"],
+  },
+  {
+    slug: "hasselblad",
+    path: "/maker/hasselblad/",
+    name: "ハッセルブラッドのカメラ買取",
+    short: "ハッセルブラッド",
+    lead: "Vシステム（500C/M・503CW）、Xシステム（X2D・X1D・907X）、Hシステム、SWCを対象に、4点の組み合わせと製造番号の控え方、各社が公開している金額をまとめています。",
+    companySlugs: ["uriel", "camera-kaitoriyasan", "arrows", "kitamura", "fujiya", "naniwa", "daikokuya", "janpara", "rakuuru", "camera-takakuureru"],
+  },
 ];
 
 export function getMaker(slug: string): Category {

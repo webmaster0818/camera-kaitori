@@ -135,6 +135,7 @@ export default function OlympusPage() {
           { href: "/film/", label: "フィルムカメラの買取", desc: "動かない・古い機種の受付条件" },
           { href: "/guide/uru-mae/", label: "カメラ・レンズを売る前の準備", desc: "付属品・データ削除・状態申告・梱包の要点" },
           { href: "/digital/compact/", label: "古いコンパクトデジタルカメラの売却前の確認", desc: "型番・付属品・データ・電池" },
+          { href: "/guide/sougankyou-souba/", label: "双眼鏡の買取相場", desc: "買取実績12件の集計と上限価格12件" },
         ]}
       >
         <div className="mt-6 max-w-3xl border-l-4 border-vermilion bg-chalk-card px-5 py-4">

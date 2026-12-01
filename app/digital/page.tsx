@@ -100,6 +100,8 @@ const ROUTES: { h: string; links: { href: string; label: string }[] }[] = [
       { href: "/maker/olympus/", label: "オリンパス（OM SYSTEM）" },
       { href: "/maker/pentax/", label: "ペンタックス（K・645）" },
       { href: "/maker/leica/", label: "ライカ（M・Q・SL）" },
+      { href: "/maker/ricoh/", label: "リコー（GR・THETA）" },
+      { href: "/maker/hasselblad/", label: "ハッセルブラッド（X・H・V）" },
       { href: "/digital/video-camera/gopro/", label: "GoPro（アクションカム）" },
     ],
   },
