@@ -33,8 +33,8 @@ const CONDITION_ROWS: { slug: string; acc: string; work: string; src: string }[]
   },
   {
     slug: "janpara",
-    acc: "本日は確認できず（買取条件を載せる www.janpara.co.jp が2026年11月25日からメンテナンス表示）",
-    work: "本日は確認できず。買取サイト（buy.janpara.co.jp）のカテゴリに「ビデオカメラ」があることは確認",
+    acc: "12月2日時点では確認できず（買取条件を載せる www.janpara.co.jp が2026年11月25日からメンテナンス表示）",
+    work: "12月2日時点では確認できず。買取サイト（buy.janpara.co.jp）のカテゴリに「ビデオカメラ」があることは確認",
     src: "買取サイト",
   },
   {
