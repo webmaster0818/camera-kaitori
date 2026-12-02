@@ -6,9 +6,56 @@ import { fmt, formatChecked, getCompany } from "@/lib/companies";
 import { MIRRORLESS_LISTED } from "@/lib/mirrorless";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
-const TITLE = "ビデオカメラ買取｜対象品目に「ビデオカメラ」と明記する掲載7社の買取方法・返送料と売る前の確認【2026年11月】";
+const TITLE = "ビデオカメラ買取｜掲載7社の付属品欠品・故障品の扱いと返送料を公式記載で比較【2026年12月】";
 const DESC =
-  "ビデオカメラの買取先を掲載10社の公式記載で整理。対象品目に「ビデオカメラ」と明記する7社（アローズ・キタムラ・フジヤカメラ・じゃんぱら・ラクウル・カメラ高く売れるドットコム・大黒屋）の買取方法と返送料、業務用機・ジンバルカメラの注意書き、内蔵メモリーの扱いを掲載（各社の確認日は表に記載。2026年11月28日更新）。";
+  "ビデオカメラを買い取る掲載7社（アローズ・キタムラ・フジヤカメラ・じゃんぱら・ラクウル・カメラ高く売れるドットコム・大黒屋）について、バッテリー・充電器が欠けている場合と故障品の扱い、テープ式の可否、買取方法と返送料を各社公式の記載で整理（付属品・動作の条件は2026年12月2日確認）。";
+const CHECK_LABEL = "2026年12月2日";
+
+/** 付属品・動作の条件（各社公式で 2026-12-02 に確認できた記載のみ。確認できなかった項目はそのように書く） */
+const CONDITION_ROWS: { slug: string; acc: string; work: string; src: string }[] = [
+  {
+    slug: "arrows",
+    acc: "よくある質問で「重度付属品欠品(バッテリー、充電器がない商品)」は買取不可。箱がない場合は「もちろん買取可能です」",
+    work: "ジャンク品は買取不可。故障品は「商品によっては買取が可能な場合もございます」（事前に相談）",
+    src: "よくある質問",
+  },
+  {
+    slug: "kitamura",
+    acc: "「このようなカメラも買取いたします」に「付属品の足りないカメラ」を掲載",
+    work: "同じく「電源が入らないなど壊れたカメラ」を掲載。「店舗や買取方法によって買取可能な品目は異なります」",
+    src: "中古買取ページ",
+  },
+  {
+    slug: "fujiya",
+    acc: "「付属品がない」「箱がない」は買取OK（箱は「箱がなくても減額なしで買い取っています！」）",
+    work: "「故障している」は「お売りいただけないアイテム」",
+    src: "買取ページ",
+  },
+  {
+    slug: "janpara",
+    acc: "本日は確認できず（買取条件を載せる www.janpara.co.jp が2026年11月25日からメンテナンス表示）",
+    work: "本日は確認できず。買取サイト（buy.janpara.co.jp）のカテゴリに「ビデオカメラ」があることは確認",
+    src: "買取サイト",
+  },
+  {
+    slug: "rakuuru",
+    acc: "「正規の付属品以外は欠品扱いです。付属品に汚れ・破損があると欠品扱いになる場合があります。」",
+    work: "「機能やボタンが正常に動作しない」「動作時異音あり」は大幅な減額。「記録形式がテープのもの」「初期化ができないもの」は買取不可",
+    src: "買取に出す前に（カメラ）",
+  },
+  {
+    slug: "camera-takakuureru",
+    acc: "「ビデオカメラ本体のみの状態でも」値段を付けると記載。純正バッテリー・充電器・ACアダプターが揃うと「査定額アップの傾向」",
+    work: "「動作に不具合があるものも、状態を確認のうえ査定いたします。」",
+    src: "ビデオカメラ買取ページ",
+  },
+  {
+    slug: "daikokuya",
+    acc: "バッテリー・チャージャー(充電器)がない場合について「減額または買取できない事がございます。」と記載",
+    work: "よくある質問で「一部パーツが壊れたカメラ」も買取の対象",
+    src: "カメラ買取ページ",
+  },
+];
 const PATH = "/digital/video-camera/";
 const PAGE_DATE = "2026-11-18";
 const PAGE_DATE_LABEL = "2026年11月18日";
@@ -25,7 +72,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: PAGE_DATE,
-  dateModified: "2026-11-28",
+  dateModified: "2026-12-02",
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -92,6 +139,14 @@ export default function VideoCameraPage() {
       a: "フジヤカメラは、DJI製品の商品ページに「国内正規代理店でのご購入が確認出来る書類と一緒にお持ちください。お持ちでない場合、減額とさせて頂く事がございます。並行輸入品の場合はお買取り出来ません。」と記載しています（2026年11月18日確認）。購入時の納品書・保証書などがあれば一緒に用意してください。他社の扱いは各社へ確認してください。",
     },
     {
+      q: "バッテリーや充電器がないビデオカメラも売れますか？",
+      a: `社によって扱いが異なります（${CHECK_LABEL}確認）。カメラ買取アローズは「重度付属品欠品(バッテリー、充電器がない商品)」を買取不可、大黒屋はバッテリー・チャージャー(充電器)がない場合について「減額または買取できない事がございます」と記載しています。カメラ高く売れるドットコムは本体のみでも値段を付けると記載し、カメラのキタムラは「付属品の足りないカメラ」も買い取ると掲載しています。`,
+    },
+    {
+      q: "テープに録画するタイプのビデオカメラは売れますか？",
+      a: `ラクウルは、カメラの「買取に出す前に」のページで、買取できないものに「記録形式がテープのもの」を挙げています（${CHECK_LABEL}確認）。ほかの社に売る場合も、テープ式であることと型番を伝えて、申込前に受付の可否を問い合わせてください。`,
+    },
+    {
       q: "テープやSDカードを入れたまま送ってしまいました。",
       a: "すぐに送付先の社へ連絡し、記録メディアの返送や取り扱いを相談してください。送る前に記録メディアを抜き、内蔵メモリーの映像を保存・消去しておくのが基本です。",
     },
@@ -116,6 +171,44 @@ export default function VideoCameraPage() {
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
           家庭用のビデオカメラから業務用機、ジンバルカメラまで、ビデオカメラを売るときに比べる項目を、当サイト掲載社の公式記載で整理しています。買取金額は機種・状態・時期で変わるため掲載せず、どの社が対象品目に明記しているか、買取方法、キャンセル時の返送料、売る前に済ませる準備をまとめました。
         </p>
+
+        <section className="mt-10" aria-labelledby="sokutou">
+          <h2 id="sokutou" className="section-title mb-2">ビデオカメラを買い取る掲載{CONDITION_ROWS.length}社と、付属品・動作の条件</h2>
+          <p className="mb-5 max-w-3xl text-sm leading-loose text-steel-700">
+            ビデオカメラは、対象品目に「ビデオカメラ」と明記する掲載{CONDITION_ROWS.length}社に売れます。バッテリー・充電器が欠けている場合や、動作しない場合の扱いは社ごとに分かれます。各社の公式サイトで{CHECK_LABEL}に確認できた記載だけを並べました。
+          </p>
+          <div className="overflow-x-auto border border-chalk-line">
+            <table className="spec-table">
+              <thead>
+                <tr>
+                  <th className="w-32 md:w-44">業者</th>
+                  <th>付属品（バッテリー・充電器・箱）が欠けている場合</th>
+                  <th>動作しない・故障している場合</th>
+                </tr>
+              </thead>
+              <tbody>
+                {CONDITION_ROWS.map((r) => {
+                  const c = getCompany(r.slug);
+                  return (
+                    <tr key={r.slug}>
+                      <th>
+                        <Link href={`/kaitori/${c.slug}/`} className="underline underline-offset-4 hover:text-vermilion">
+                          {c.name}
+                        </Link>
+                        <span className="mt-1 block text-[11px] font-normal text-steel-500">出典：公式{r.src}</span>
+                      </th>
+                      <td className="text-[13px]">{r.acc}</td>
+                      <td className="text-[13px]">{r.work}</td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-2 text-xs text-steel-500">
+            ※ 横にスクロールできます。{CHECK_LABEL}に各社公式サイトで確認。「」内は公式の表記です。個別の機種の受付可否や金額を示すものではありません。テープに記録する機種は、ラクウルが買取できないものに挙げています。買取方法とキャンセル時の返送料は下の表に掲載しています。
+          </p>
+        </section>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">
           <h2 className="font-display text-lg text-steel-900">ビデオカメラ買取の要点</h2>
