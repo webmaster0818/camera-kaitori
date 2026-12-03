@@ -314,6 +314,7 @@ export default function VideoCameraPage() {
           <ul className="grid gap-3 md:grid-cols-2">
             {[
               { href: "/digital/video-camera/gopro/", t: "GoPro（ゴープロ）の買取", d: "アクションカムを対象に明記する掲載社と出荷時リセット" },
+              { href: "/digital/drone/", t: "ドローンの買取", d: "買取実績17機の集計と機体登録の手続き" },
               { href: "/digital/", t: "デジタル一眼・ミラーレス買取", d: "一眼レフを対象品目に明記する掲載社と付属品の条件" },
               { href: "/digital/compact/", t: "古いコンパクトデジタルカメラの売却前の確認", d: "型番・付属品・データ・電池" },
               { href: "/situation/koujin-film-data/", t: "故人のフィルム・メモリーカード・写真データ", d: "テープやカードに残った記録の扱い" },

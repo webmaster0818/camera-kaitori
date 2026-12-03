@@ -279,6 +279,7 @@ export default function SougankyouSoubaPage() {
           <ul className="grid gap-3 md:grid-cols-2">
             {[
               { href: "/guide/lens-souba/", t: "カメラレンズの買取相場", d: "3社の買取実績・上限価格を同じレンズで比較" },
+              { href: "/guide/tentai-bouenkyou/", t: "天体望遠鏡の買取", d: "買取実績26件を鏡筒・赤道儀・パーツ別に集計" },
               { href: "/broken/lens-kabi/", t: "カビ・くもりのあるレンズの売却", d: "症状の見分け方と申告方法" },
               { href: "/kaitori/naniwa/", t: "カメラのナニワの買取条件", d: "査定料・送料・入金の公式記載" },
               { href: "/situation/tairyou/", t: "カメラ・レンズを大量に売る場合の進め方", d: "リスト化と出張・宅配の使い分け" },

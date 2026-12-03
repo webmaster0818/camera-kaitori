@@ -223,6 +223,7 @@ export default function GoProPage() {
           <ul className="grid gap-3 md:grid-cols-2">
             {[
               { href: "/digital/video-camera/", t: "ビデオカメラ買取", d: "対象品目に「ビデオカメラ」と明記する掲載社" },
+              { href: "/digital/drone/", t: "ドローンの買取", d: "買取実績17機の集計と機体登録の手続き" },
               { href: "/guide/uru-mae/", t: "カメラ・レンズを売る前の準備", d: "付属品・データ削除・状態申告" },
               { href: "/kaitori/naniwa/", t: "カメラのナニワの買取条件", d: "宅配キット・返送料・入金" },
               { href: "/kaitori/arrows/", t: "カメラ買取アローズの買取条件", d: "付属品欠品・ジャンクの扱い" },

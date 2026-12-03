@@ -262,6 +262,22 @@ export const makers: Category[] = [
     companySlugs: ["uriel", "camera-kaitoriyasan", "arrows", "kitamura", "fujiya", "naniwa", "daikokuya", "janpara", "rakuuru", "camera-takakuureru"],
   },
   {
+    slug: "sigma",
+    path: "/maker/sigma/",
+    name: "シグマの買取",
+    short: "シグマ",
+    lead: "各社のマウントに合わせた交換レンズと、fp・dp Quattro・sd Quattro・Merrill などのカメラ本体を対象に、表記の見分け方と、各社が公開している金額をまとめています。",
+    companySlugs: ["uriel", "camera-kaitoriyasan", "arrows", "kitamura", "fujiya", "naniwa", "daikokuya", "janpara", "rakuuru", "camera-takakuureru"],
+  },
+  {
+    slug: "konica",
+    path: "/maker/konica/",
+    name: "コニカのカメラ買取",
+    short: "コニカ",
+    lead: "HEXAR RF・HEXAR・BIG mini・C35・現場監督・ARマウント一眼レフを対象に、機種の区分と、各社が公開している金額をまとめています。",
+    companySlugs: ["uriel", "camera-kaitoriyasan", "arrows", "kitamura", "fujiya", "naniwa", "daikokuya", "janpara", "rakuuru", "camera-takakuureru"],
+  },
+  {
     slug: "mamiya",
     path: "/maker/mamiya/",
     name: "マミヤのカメラ買取",
