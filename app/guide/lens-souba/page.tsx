@@ -209,6 +209,7 @@ export default function LensSoubaPage() {
               { href: "/compare/", t: "買取業者の統一比較表", d: "査定料・送料・入金を同じ基準で比較" },
               { href: "/guide/sougankyou-souba/", t: "双眼鏡の買取相場", d: "買取実績12件の集計と上限価格12件" },
               { href: "/maker/sigma/", t: "シグマの買取", d: "レンズ・fp・dp Quattro の公開価格を5社で確認" },
+              { href: "/guide/bouen-lens/", t: "望遠レンズの買取", d: "焦点距離別の買取実績と3社の公開価格" },
               { href: "/guide/sankyaku/", t: "三脚の買取", d: "ジッツオ・マンフロットの買取実績19件の集計" },
             ].map((l) => (
               <li key={l.href}>

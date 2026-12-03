@@ -309,6 +309,14 @@ export const makers: Category[] = [
     lead: "二眼レフ、エレクトロ35、T3・T4・T5、FX・FR を対象に、機種の区分と、各社が公開している金額をまとめています。",
     companySlugs: ["uriel", "camera-kaitoriyasan", "arrows", "kitamura", "fujiya", "naniwa", "daikokuya", "janpara", "rakuuru", "camera-takakuureru"],
   },
+  {
+    slug: "minolta",
+    path: "/maker/minolta/",
+    name: "ミノルタのカメラ買取",
+    short: "ミノルタ",
+    lead: "TC-1、CLE、αシリーズ、X-700、Aマウントのレンズを対象に、機種の区分と、各社が公開している金額をまとめています。",
+    companySlugs: ["uriel", "camera-kaitoriyasan", "arrows", "camera-takakuureru"],
+  },
 ];
 
 export function getMaker(slug: string): Category {

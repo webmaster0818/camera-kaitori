@@ -314,6 +314,8 @@ export default function VideoCameraPage() {
           <ul className="grid gap-3 md:grid-cols-2">
             {[
               { href: "/digital/video-camera/gopro/", t: "GoPro（ゴープロ）の買取", d: "アクションカムを対象に明記する掲載社と出荷時リセット" },
+              { href: "/guide/satsuei-kizai/", t: "撮影機材の買取", d: "業務用ビデオカメラ・ストロボの実績31件の集計" },
+              { href: "/guide/battery/", t: "カメラのバッテリー買取", d: "電池だけの買取実績17件の集計" },
               { href: "/digital/drone/", t: "ドローンの買取", d: "買取実績17機の集計と機体登録の手続き" },
               { href: "/digital/", t: "デジタル一眼・ミラーレス買取", d: "一眼レフを対象品目に明記する掲載社と付属品の条件" },
               { href: "/digital/compact/", t: "古いコンパクトデジタルカメラの売却前の確認", d: "型番・付属品・データ・電池" },

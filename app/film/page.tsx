@@ -107,6 +107,8 @@ export default function FilmPage() {
         { href: "/maker/hasselblad/", label: "ハッセルブラッドの買取", desc: "V・X・Hシステムの区分と503CWなどの公開価格" },
         { href: "/maker/konica/", label: "コニカのカメラ買取", desc: "HEXAR RF・C35・現場監督の区分と公開価格" },
         { href: "/maker/contax/", label: "コンタックスのカメラ買取", desc: "T2・T3・G2・645 の買取実績15件と公開価格" },
+        { href: "/maker/minolta/", label: "ミノルタのカメラ買取", desc: "TC-1・CLE・αの買取実績16件と公開価格" },
+        { href: "/guide/hikinobashiki/", label: "引き伸ばし機の買取", desc: "本体17件の買取実績の集計" },
         { href: "/maker/yashica/", label: "ヤシカのカメラ買取", desc: "Mat-124G・エレクトロ35・T4 の公開価格" },
         { href: "/digital/cheki/", label: "チェキ（instax）の買取", desc: "機種別の買取実績10件と目安" },
         { href: "/situation/ihin/", label: "遺品・実家整理で出てきたカメラの売却", desc: "処分前の確認事項と出張買取の利用方法" },

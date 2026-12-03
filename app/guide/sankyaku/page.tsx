@@ -131,6 +131,7 @@ const LINKS = [
   {"href": "/guide/tentai-bouenkyou/", "t": "天体望遠鏡の買取", "d": "買取実績26件の集計と赤道儀の実績"},
   {"href": "/guide/lens-souba/", "t": "カメラレンズの買取相場", "d": "3社の公開価格を同じレンズで比較"},
   {"href": "/situation/tairyou/", "t": "カメラ・レンズを大量に売る場合の進め方", "d": "リスト化と出張・宅配の使い分け"},
+  {"href": "/guide/satsuei-kizai/", "t": "撮影機材の買取", "d": "ストロボ・ジンバル・業務用ビデオの実績31件の集計"},
   {"href": "/guide/boushitsuko/", "t": "防湿庫の買取", "d": "買取実績17件の集計と運び出しの条件"},
   {"href": "/guide/camera-bag/", "t": "カメラバッグの買取", "d": "バッグ単体の買取実績12件の集計"},
   {"href": "/situation/boushitsuko-seiri/", "t": "防湿庫・カメラバッグの整理", "d": "収納ごと出てきた機材の区分方法"},

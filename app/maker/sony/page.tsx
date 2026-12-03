@@ -88,6 +88,7 @@ export default function SonyPage() {
         },
       ]}
       guides={[
+        { href: "/maker/minolta/", label: "ミノルタのカメラ買取", desc: "Aマウントのレンズ・αの公開価格" },
         { href: "/guide/uru-mae/", label: "カメラ・レンズを売る前の準備", desc: "付属品・メモリーカード・データ削除・状態申告" },
         { href: "/digital/mirrorless/", label: "ミラーレスカメラ買取前の確認事項", desc: "Eマウント機の型番・マウント・初期化の確認" },
         { href: "/guide/kachi-mikata/", label: "フィルムカメラ・オールドレンズの価値の見分け方", desc: "メーカー・機種・マウント・状態の見方" },
