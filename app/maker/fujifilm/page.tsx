@@ -88,6 +88,7 @@ export default function FujifilmPage() {
         },
       ]}
       guides={[
+        { href: "/digital/cheki/", label: "チェキ（instax）の買取", desc: "機種別の買取実績10件と目安" },
         { href: "/guide/kachi-mikata/", label: "フィルムカメラ・オールドレンズの価値の見分け方", desc: "メーカー・機種・マウント・状態の見方" },
         { href: "/guide/uru-mae/", label: "カメラ・レンズを売る前の準備", desc: "付属品・データ削除・状態申告・梱包の要点" },
         { href: "/situation/ihin/", label: "遺品・実家整理で出てきたカメラの売却", desc: "処分前の確認事項と出張買取の利用方法" },

@@ -293,6 +293,22 @@ export const makers: Category[] = [
     lead: "Vシステム（500C/M・503CW）、Xシステム（X2D・X1D・907X）、Hシステム、SWCを対象に、4点の組み合わせと製造番号の控え方、各社が公開している金額をまとめています。",
     companySlugs: ["uriel", "camera-kaitoriyasan", "arrows", "kitamura", "fujiya", "naniwa", "daikokuya", "janpara", "rakuuru", "camera-takakuureru"],
   },
+  {
+    slug: "contax",
+    path: "/maker/contax/",
+    name: "コンタックスのカメラ買取",
+    short: "コンタックス",
+    lead: "T2・T3・TVS、G1・G2、C/Yマウントの一眼レフ、645、N を対象に、系統の区分と、各社が公開している金額をまとめています。",
+    companySlugs: ["uriel", "camera-kaitoriyasan", "arrows", "kitamura", "fujiya", "naniwa", "daikokuya", "janpara", "rakuuru", "camera-takakuureru"],
+  },
+  {
+    slug: "yashica",
+    path: "/maker/yashica/",
+    name: "ヤシカのカメラ買取",
+    short: "ヤシカ",
+    lead: "二眼レフ、エレクトロ35、T3・T4・T5、FX・FR を対象に、機種の区分と、各社が公開している金額をまとめています。",
+    companySlugs: ["uriel", "camera-kaitoriyasan", "arrows", "kitamura", "fujiya", "naniwa", "daikokuya", "janpara", "rakuuru", "camera-takakuureru"],
+  },
 ];
 
 export function getMaker(slug: string): Category {

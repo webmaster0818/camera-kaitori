@@ -415,6 +415,18 @@ export default function BoushitsukoSeiriPage() {
               </Link>
             </li>
             <li>
+              <Link href="/guide/boushitsuko/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
+                <span className="font-display text-steel-900">防湿庫の買取</span>
+                <span className="mt-1 block text-xs text-steel-500">防湿庫本体の買取実績17件の集計</span>
+              </Link>
+            </li>
+            <li>
+              <Link href="/guide/camera-bag/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
+                <span className="font-display text-steel-900">カメラバッグの買取</span>
+                <span className="mt-1 block text-xs text-steel-500">バッグ単体の買取実績12件の集計</span>
+              </Link>
+            </li>
+            <li>
               <Link href="/situation/tairyou/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
                 <span className="font-display text-steel-900">カメラ・レンズの大量売却</span>
                 <span className="mt-1 block text-xs text-steel-500">一括か小分けか・リスト化・出張と宅配の使い分け</span>
