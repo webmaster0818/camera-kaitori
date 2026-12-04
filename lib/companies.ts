@@ -317,6 +317,14 @@ export const makers: Category[] = [
     lead: "TC-1、CLE、αシリーズ、X-700、Aマウントのレンズを対象に、機種の区分と、各社が公開している金額をまとめています。",
     companySlugs: ["uriel", "camera-kaitoriyasan", "arrows", "camera-takakuureru"],
   },
+  {
+    slug: "schneider",
+    path: "/maker/schneider/",
+    name: "シュナイダーのレンズ買取",
+    short: "シュナイダー",
+    lead: "アポジンマー・スーパーアンギュロン・テレクセナーなどの大判レンズと、Phase One 用の LS レンズを対象に、レンズの区分と、公式に載っている買取実績・参考買取価格をまとめています。",
+    companySlugs: ["camera-takakuureru"],
+  },
 ];
 
 export function getMaker(slug: string): Category {

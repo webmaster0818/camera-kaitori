@@ -107,6 +107,7 @@ const LINKS = [
   {"href": "/guide/lens-souba/", "t": "カメラレンズの買取相場", "d": "公開価格を同じレンズで比較"},
   {"href": "/broken/lens-kabi/", "t": "カビ・くもりのあるレンズの売却", "d": "症状の見分け方と申告方法"},
   {"href": "/maker/sigma/", "t": "シグマの買取", "d": "レンズ・fp・dp Quattro の公開価格"},
+  {"href": "/maker/schneider/", "t": "シュナイダーのレンズ買取", "d": "大判・LS レンズの買取実績10件の集計"},
   {"href": "/guide/sankyaku/", "t": "三脚の買取", "d": "ジッツオ・マンフロットの買取実績の集計"},
   {"href": "/mount/f-mount/", "t": "ニコンFマウントのレンズ買取", "d": "一眼レフ用バヨネットの仕様の幅"},
 ];

@@ -102,6 +102,7 @@ export default function OldLensPage() {
         { href: "/situation/tairyou/", label: "カメラ・レンズを大量に売る場合の進め方", desc: "リスト化と出張・宅配の使い分け" },
         { href: "/guide/erabikata/", label: "専門店・総合買取・出張買取・フリマの使い分け", desc: "売り方の仕組みと買取先の選び方" },
         { href: "/mount/m42/", label: "M42マウントのレンズ買取", desc: "ねじ込み式スクリューマウントの見分け方" },
+        { href: "/maker/schneider/", label: "シュナイダーのレンズ買取", desc: "大判・LS レンズの買取実績10件の集計" },
         { href: "/mount/leica-m/", label: "ライカMマウントのレンズ買取", desc: "距離計連動バヨネットの確認項目" },
         { href: "/mount/micro-four-thirds/", label: "マイクロフォーサーズのレンズ買取", desc: "フォーサーズとの違いと電子接点" },
         { href: "/mount/f-mount/", label: "ニコンFマウントのレンズ買取", desc: "一眼レフ用バヨネットの仕様の幅" },
