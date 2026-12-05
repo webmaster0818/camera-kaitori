@@ -103,6 +103,7 @@ const ROUTES: { h: string; links: { href: string; label: string }[] }[] = [
       { href: "/maker/ricoh/", label: "リコー（GR・THETA）" },
       { href: "/maker/hasselblad/", label: "ハッセルブラッド（X・H・V）" },
       { href: "/maker/sigma/", label: "シグマ（レンズ・fp・dp）" },
+      { href: "/digital/ichigan-refu/", label: "一眼レフの買取価格（公開実績と2社比較）" },
       { href: "/digital/cheki/", label: "チェキ（instax）" },
       { href: "/digital/video-camera/gopro/", label: "GoPro（アクションカム）" },
     ],

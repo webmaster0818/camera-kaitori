@@ -514,6 +514,12 @@ export default function MirrorlessPage() {
               </Link>
             </li>
             <li>
+              <Link href="/digital/ichigan-refu/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
+                <span className="font-display text-steel-900">一眼レフの買取価格</span>
+                <span className="mt-1 block text-xs text-steel-500">公開されている買取実績6件と、同じ機種の2社の公開価格の比較</span>
+              </Link>
+            </li>
+            <li>
               <Link href="/digital/compact/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
                 <span className="font-display text-steel-900">古いコンパクトデジタルカメラの売却前の確認手順</span>
                 <span className="mt-1 block text-xs text-steel-500">型番・付属品・データ・電池の確認手順</span>

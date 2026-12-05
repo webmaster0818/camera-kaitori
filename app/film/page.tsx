@@ -111,6 +111,7 @@ export default function FilmPage() {
         { href: "/guide/hikinobashiki/", label: "引き伸ばし機の買取", desc: "本体17件の買取実績の集計" },
         { href: "/maker/yashica/", label: "ヤシカのカメラ買取", desc: "Mat-124G・エレクトロ35・T4 の公開価格" },
         { href: "/digital/cheki/", label: "チェキ（instax）の買取", desc: "機種別の買取実績10件と目安" },
+        { href: "/guide/toy-camera/", label: "トイカメラの買取", desc: "ホルガ・ロモグラフィーの参考買取価格16件" },
         { href: "/situation/ihin/", label: "遺品・実家整理で出てきたカメラの売却", desc: "処分前の確認事項と出張買取の利用方法" },
         { href: "/guide/trouble/", label: "カメラ買取のトラブル対処法", desc: "出張買取のクーリングオフと相談先（188）" },
       ]}
