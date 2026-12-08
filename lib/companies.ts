@@ -52,8 +52,8 @@ export interface Company {
   /** カメラ・レンズを出すときの使い方（見出し＋本文） */
   camera_points_title?: string | null;
   camera_points?: { t: string; d: string }[] | null;
-  /** 業者ページに足す個別セクション（主要な取引条件の直後に表示）。steps=true なら番号付きの手順として表示 */
-  extra_sections?: { title: string; intro?: string; steps?: boolean; items: { t: string; d: string }[]; source?: string }[] | null;
+  /** 業者ページに足す個別セクション（主要な取引条件の直後に表示）。steps=true なら番号付きの手順として表示。table があれば items の前に表を表示 */
+  extra_sections?: { title: string; intro?: string; steps?: boolean; table?: { head: string[]; rows: string[][] }; items: { t: string; d: string }[]; source?: string }[] | null;
   /** 共通FAQの前に足す個別FAQ */
   extra_faqs?: { q: string; a: string }[] | null;
 }
