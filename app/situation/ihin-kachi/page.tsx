@@ -334,7 +334,7 @@ export default function IhinKachiPage() {
               </li>
               <li>
                 <Link href="/kaitori/daikokuya/" className="underline hover:text-vermilion">大黒屋</Link>
-                ：「製造番号やシリアルナンバーが元々入っているカメラで、消えてしまっていたり、判別できない状態のものはお買取りができません」（2026年12月4日確認）
+                ：「製造番号やシリアルナンバーが元々入っているカメラで、消えてしまっていたり、判別できない状態のものはお買取りができません」（2026年12月9日確認）
               </li>
             </ul>
             <p className="mt-3 text-xs text-steel-500">
@@ -370,7 +370,7 @@ export default function IhinKachiPage() {
             <ul className="mt-3 space-y-2 text-[13px] leading-loose text-steel-700">
               <li>
                 <Link href="/kaitori/camera-takakuureru/" className="underline hover:text-vermilion">カメラ高く売れるドットコム</Link>
-                ：「購入時の箱や付属品は残っていることが望ましいですが、なくてもお買取できます」（2026年12月4日確認）
+                ：「購入時の箱や付属品は残っていることが望ましいですが、なくてもお買取できます」（2026年12月9日確認）
               </li>
               <li>
                 <Link href="/kaitori/uriel/" className="underline hover:text-vermilion">ウリエル</Link>
@@ -520,7 +520,7 @@ export default function IhinKachiPage() {
               </li>
               <li>
                 <Link href="/kaitori/daikokuya/" className="underline hover:text-vermilion">大黒屋</Link>
-                ：LINE査定・メール査定のメニューがあると記載（2026年12月4日確認）
+                ：LINE査定・メール査定のメニューがあると記載（2026年12月9日確認）
               </li>
               <li>
                 <Link href="/kaitori/uriel/" className="underline hover:text-vermilion">ウリエル</Link>
