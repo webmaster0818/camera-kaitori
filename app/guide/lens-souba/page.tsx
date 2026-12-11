@@ -146,7 +146,7 @@ export default function LensSoubaPage() {
                 <tr>
                   <th scope="row"><Link href="/kaitori/daikokuya/" className="underline underline-offset-4 hover:text-vermilion">大黒屋</Link></th>
                   <td className="text-[13px]">買取実績（買取参考価格）</td>
-                  <td className="text-[13px]">買取日つき</td>
+                  <td className="text-[13px]">買取日の記載あり</td>
                   <td className="text-[13px]">宅配・店頭・出張（{CHECKED2}確認）</td>
                 </tr>
                 <tr>
