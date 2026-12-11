@@ -141,6 +141,31 @@ export default async function KaitoriPage({
                 {para}
               </p>
             ))}
+            {c.lead_table && (
+              <div className="mt-4">
+                {c.lead_table.caption && <p className="mb-2 text-xs font-bold text-steel-700">{c.lead_table.caption}</p>}
+                <div className="overflow-x-auto border border-chalk-line">
+                  <table className="spec-table">
+                    <thead>
+                      <tr>
+                        {c.lead_table.head.map((h) => (
+                          <th key={h} scope="col">{h}</th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {c.lead_table.rows.map((row) => (
+                        <tr key={row[0]}>
+                          {row.map((cell, j) =>
+                            j === 0 ? <th key={j} scope="row" className="w-28 md:w-40">{cell}</th> : <td key={j} className="text-[13px]">{cell}</td>,
+                          )}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            )}
           </div>
         )}
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">

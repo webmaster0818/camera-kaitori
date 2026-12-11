@@ -6,11 +6,11 @@ import { fmt, formatChecked, getCategory, getCompany } from "@/lib/companies";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 import { MIRRORLESS_LISTED } from "@/lib/mirrorless";
 
-const TITLE = "デジタル一眼・ミラーレス買取｜一眼レフを対象品目に明記する掲載8社・付属品の条件・相場の調べ方【2026年11月更新】";
+const TITLE = "デジタル一眼の買取｜一眼レフ・ミラーレスを対象品目に明記する掲載社と付属品の条件、公開実績の見方【2026年12月更新】";
 const DESC =
-  "デジタル一眼（一眼レフ・ミラーレス）の買取先を、自社で買い取る掲載10社の公式記載で比較。デジタル一眼レフを対象品目に明記する8社とその買取方法・キャンセル時の返送料、バッテリー・充電器なしは買取不可などの付属品条件、製造番号ラベルの扱い、相場の調べ方を整理（2026年11月18日更新）。";
+  "デジタル一眼（一眼レフ・ミラーレス）の買取先を、自社で買い取る掲載10社の公式記載で比較。デジタル一眼レフを対象品目に明記する8社とその買取方法・キャンセル時の返送料、バッテリー・充電器なしは買取不可などの付属品条件、製造番号ラベルの扱い、相場の調べ方を整理（2026年12月11日更新）。";
 const PATH = "/digital/";
-const PAGE_UPDATED = "2026-12-01";
+const PAGE_UPDATED = "2026-12-11";
 const OIKURA_COUNT_CHECKED = "2026-12-01";
 
 export const metadata: Metadata = {
@@ -242,6 +242,39 @@ export default function DigitalPage() {
       <div className="mt-6 max-w-3xl border-l-4 border-vermilion bg-chalk-card px-5 py-4">
         <p className="kicker mb-2">要点</p>
         <p className="text-sm leading-loose text-steel-800">
+          デジタル一眼（デジタル一眼レフ・ミラーレス一眼）は、カメラ専門店や総合買取店で買い取ってもらえます。ボディ単体での受付は業者ごとに確認が必要で、大黒屋は「ボディ単体・レンズ単体でもお買取りしております」と公式サイトに記載しています（2026年12月9日確認）。当サイト掲載で自社買取の{MIRRORLESS_LISTED.length}社のうち{DSLR_ROWS.length}社が、公式の対象品目に「デジタル一眼レフ」「一眼レフカメラ」「デジタル一眼」と書いています（下の表）。金額の目安は、業者が公開している買取実績で確かめます。一眼レフの公開実績は
+          <Link href="/digital/ichigan-refu/" className="text-vermilion underline underline-offset-4">一眼レフの買取価格のページ</Link>
+          に、カメラ高く売れるドットコムの6件（2026年11月14日〜22日・10,000〜50,000円）とフジヤカメラの公開価格を掲載しています（2026年12月5日確認）。
+        </p>
+        <div className="mt-3 overflow-x-auto border border-chalk-line">
+          <table className="spec-table">
+            <thead>
+              <tr>
+                <th scope="col" className="w-36 md:w-48">知りたいこと</th>
+                <th scope="col">本ページ・サイト内で確認する場所</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">デジタル一眼を受け付ける業者</th>
+                <td className="text-[13px]">下の「対象品目に明記する掲載{DSLR_ROWS.length}社」の表（買取方法・キャンセル時の返送料つき）</td>
+              </tr>
+              <tr>
+                <th scope="row">買取価格の目安</th>
+                <td className="text-[13px]"><Link href="/digital/ichigan-refu/" className="underline underline-offset-4">一眼レフの買取価格</Link>（公開実績・2社の公開価格）／<Link href="/guide/lens-souba/" className="underline underline-offset-4">交換レンズの買取相場</Link></td>
+              </tr>
+              <tr>
+                <th scope="row">付属品がない・故障している</th>
+                <td className="text-[13px]">下の「付属品・状態で受付や査定が変わる点」の表／<Link href="/broken/" className="underline underline-offset-4">壊れたカメラの売却</Link></td>
+              </tr>
+              <tr>
+                <th scope="row">複数の店の見積もりを比べたい</th>
+                <td className="text-[13px]"><Link href="/kaitori/oikura/" className="underline underline-offset-4">おいくら</Link>・<Link href="/kaitori/minna-no-kaitori/" className="underline underline-offset-4">みんなの買取</Link>（一括査定の仕組みと費用）</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="mt-3 text-sm leading-loose text-steel-800">
           ミラーレスカメラの買取は、当サイト掲載の買取{MIRRORLESS_LISTED.length}社のうち{mlYes.length}社（{mlYes.map((m) => m.name).join("・")}）が、公式サイトの対象品目に「ミラーレス」を明記しています。残る{MIRRORLESS_LISTED.length - mlYes.length}社も「デジタルカメラ」「ボディ」などの表記で受け付けており、ミラーレスを受け付けないという記載ではありません（各社公式・2026年9月確認）。
         </p>
         <p className="mt-2 text-sm leading-loose text-steel-800">
