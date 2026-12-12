@@ -573,6 +573,12 @@ export default function MirrorlessPage() {
                 <span className="mt-1 block text-xs text-steel-500">出張対応・遺品対応・返送料を同じ基準で比較</span>
               </Link>
             </li>
+            <li>
+              <Link href="/guide/shitadori/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
+                <span className="font-display text-steel-900">カメラの下取りと買取の違い</span>
+                <span className="mt-1 block text-xs text-steel-500">3社の下取り価格を21製品で比較</span>
+              </Link>
+            </li>
           </ul>
         </section>
 

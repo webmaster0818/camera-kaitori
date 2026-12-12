@@ -118,6 +118,7 @@ const LINKS = [
   {"href": "/broken/dengen-hairanai/", "t": "電源が入らないカメラの売却", "d": "電池切れと故障の見分け方"},
   {"href": "/digital/mirrorless/", "t": "ミラーレスカメラ買取前の確認", "d": "付属品・初期化・型番"},
   {"href": "/guide/satsuei-kizai/", "t": "撮影機材の買取", "d": "ストロボ・ジンバル・業務用ビデオの実績"},
+  {"href": "/guide/sutekata/", "t": "カメラの捨て方", "d": "小型家電リサイクルの回収と電池の外し方"},
   {"href": "/digital/drone/", "t": "ドローンの買取", "d": "ドローン用バッテリーの扱い"},
 ];
 

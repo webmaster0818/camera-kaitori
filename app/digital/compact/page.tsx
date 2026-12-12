@@ -652,6 +652,12 @@ export default function CompactDigitalPage() {
                 <span className="mt-1 block text-xs text-steel-500">動作未確認と故障の切り分けと申告</span>
               </Link>
             </li>
+            <li>
+              <Link href="/guide/sutekata/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
+                <span className="font-display text-steel-900">カメラの捨て方</span>
+                <span className="mt-1 block text-xs text-steel-500">小型家電リサイクルの回収と電池の外し方</span>
+              </Link>
+            </li>
           </ul>
         </section>
 

@@ -621,6 +621,12 @@ export default function LensKabiPage() {
                 <span className="mt-1 block text-xs text-steel-500">動作未確認と故障の区別と申告</span>
               </Link>
             </li>
+            <li>
+              <Link href="/guide/hokan/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
+                <span className="font-display text-steel-900">カメラの保管方法</span>
+                <span className="mt-1 block text-xs text-steel-500">湿度の目安とバッテリー・レンズのしまい方</span>
+              </Link>
+            </li>
           </ul>
         </section>
 

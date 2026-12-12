@@ -516,6 +516,12 @@ export default function UruMaeGuidePage() {
               </Link>
             </li>
             <li>
+              <Link href="/guide/tounanhin/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
+                <span className="font-display text-steel-900">盗難品の買取はどうなる？</span>
+                <span className="mt-1 block text-xs text-steel-500">中古で買ったカメラを売る前の確認と古物商の義務</span>
+              </Link>
+            </li>
+            <li>
               <Link href="/compare/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
                 <span className="font-display text-steel-900">買取業者の統一比較表</span>
                 <span className="mt-1 block text-xs text-steel-500">査定料・送料・返送料・入金を同じ基準で比較</span>

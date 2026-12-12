@@ -116,6 +116,7 @@ const LINKS = [
   { href: "/maker/nikon/", t: "ニコンのカメラ買取", d: "F・Z マウントの見分け方" },
   { href: "/guide/bouen-lens/", t: "望遠レンズの買取", d: "焦点距離別の買取実績" },
   { href: "/compare/", t: "カメラ買取サービスの統一比較表", d: "査定料・送料・返送料を同じ項目で比較" },
+  { href: "/guide/shitadori/", t: "カメラの下取りと買取の違い", d: "3社の下取り価格を21製品で比較" },
 ];
 
 const FAQS = [

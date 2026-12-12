@@ -92,6 +92,7 @@ export default function CanonPage() {
         { href: "/guide/uru-mae/", label: "カメラ・レンズを売る前の準備", desc: "付属品・データ削除・状態申告・梱包の要点" },
         { href: "/guide/erabikata/", label: "専門店・総合買取・出張買取・フリマの使い分け", desc: "売り方の仕組みと買取先の選び方" },
         { href: "/guide/trouble/", label: "カメラ買取のトラブル対処法", desc: "出張買取のクーリングオフと相談先（188）" },
+        { href: "/guide/shitadori/", label: "カメラの下取りと買取の違い", desc: "キヤノンの下取り予定価格と買取価格の比較" },
       ]}
     />
   );

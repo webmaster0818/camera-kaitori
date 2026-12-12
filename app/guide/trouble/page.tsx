@@ -478,6 +478,12 @@ export default function TroubleGuidePage() {
                 <span className="mt-1 block text-xs text-steel-500">ご自身の状況に合う売り方を確認する</span>
               </Link>
             </li>
+            <li>
+              <Link href="/guide/tounanhin/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
+                <span className="font-display text-steel-900">盗難品の買取はどうなる？</span>
+                <span className="mt-1 block text-xs text-steel-500">古物商の確認義務と、盗まれたカメラを取り戻せる期間</span>
+              </Link>
+            </li>
           </ul>
         </section>
       </article>

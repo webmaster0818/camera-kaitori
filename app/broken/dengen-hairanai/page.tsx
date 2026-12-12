@@ -633,6 +633,12 @@ export default function DengenHairanaiPage() {
                 <span className="mt-1 block text-xs text-steel-500">レンズ一体型デジタルカメラの確認事項</span>
               </Link>
             </li>
+            <li>
+              <Link href="/guide/jumyou/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
+                <span className="font-display text-steel-900">カメラの寿命</span>
+                <span className="mt-1 block text-xs text-steel-500">修理対応期間とシャッターの耐久回数</span>
+              </Link>
+            </li>
           </ul>
         </section>
 

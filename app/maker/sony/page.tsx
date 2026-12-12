@@ -94,6 +94,7 @@ export default function SonyPage() {
         { href: "/guide/kachi-mikata/", label: "フィルムカメラ・オールドレンズの価値の見分け方", desc: "メーカー・機種・マウント・状態の見方" },
         { href: "/guide/erabikata/", label: "専門店・総合買取・出張買取・フリマの使い分け", desc: "売り方の仕組みと買取先の選び方" },
         { href: "/guide/trouble/", label: "カメラ買取のトラブル対処法", desc: "出張買取のクーリングオフと相談先（188）" },
+        { href: "/guide/shitadori/", label: "カメラの下取りと買取の違い", desc: "ソニーストアの下取り価格と買取価格の比較" },
       ]}
     />
   );
