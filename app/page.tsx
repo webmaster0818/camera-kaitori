@@ -146,6 +146,11 @@ export default function HomePage() {
         <p className="mb-6 max-w-3xl text-sm leading-loose text-steel-600">
           カメラ・レンズを現金化する方法は、買取店に売る「店頭」「宅配」「出張」と、複数の買取店に見積もりを出してもらう「一括査定」が中心です。ほかに、ご自身で出品するフリマ・オークションと、新しい機材の購入代金から差し引く下取りがあります。掲載{companies.length}社の公式サイトに記載されている対応方法は、次のとおりです（確認日は各社ページに記載）。
         </p>
+        <p className="mb-6 max-w-3xl text-sm leading-loose text-steel-600">
+          フィルムカメラの買取をどこに依頼するとよいかは、動作するか、点数が多いか、価格の目安を先に知りたいかで変わります。状況別の候補と各社の受付条件は
+          <Link href="/film/" className="text-vermilion underline underline-offset-4">フィルムカメラ買取はどこがいいか（状況別の選び方）</Link>
+          でご説明しています。
+        </p>
         <div className="overflow-x-auto border border-chalk-line">
           <table className="spec-table">
             <thead>
