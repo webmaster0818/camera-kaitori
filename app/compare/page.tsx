@@ -10,12 +10,12 @@ import {
   platformCompanies,
   serviceTypeOf,
 } from "@/lib/companies";
-import { checkedLabelAll } from "@/lib/companies";
+import { checkedLabelAll, formatChecked } from "@/lib/companies";
 
 export const metadata: Metadata = {
-  title: "カメラ買取サービスの比較表｜買取価格一覧の見方と査定料・送料・入金を公式確認",
+  title: "カメラ買取価格の一覧はどこで見る？公式4社の一覧ページと出張買取・送料・入金の比較表【2026年12月確認】",
   description:
-    "カメラの買取価格一覧を公式で見られる4社（キタムラ・ナニワ・大黒屋・アローズ）のページと、買取10社・一括査定3サービスの査定料・出張料・送料・返送料・入金・キャンセル規定を公式サイトで確認し、確認日を明記して比較しています。",
+    "カメラの買取価格一覧を公式で見られる4社（キタムラ・ナニワ・大黒屋・アローズ）のページ、キタムラなど出張買取に対応する7社の出張料・エリア、買取10社・一括査定3サービスの送料・返送料・入金・キャンセル規定を公式サイトで確認して比較しています。",
   alternates: { canonical: "/compare/" },
 };
 
@@ -38,6 +38,15 @@ export default function ComparePage() {
           <strong className="text-steel-800">確認日: {checkedLabelAll()}</strong>
           。公式サイトで確認できなかった項目は「公式では確認できず」と表示しています。買取価格は状態と時期により変動するため金額は掲載しておらず、条件の比較に限定しています（価格一覧を公式で見られる会社は<a className="underline underline-offset-4" href="#kaitori-kakaku">下の表</a>にまとめています）。ご利用前に、各社公式サイトにて最新の条件・詳細な規定をご確認ください。
         </p>
+
+        <div className="mt-6 max-w-3xl border-l-4 border-vermilion bg-chalk-card px-5 py-4 text-sm leading-loose text-steel-800">
+          <p>
+            <strong>カメラの買取価格の一覧は？</strong>──機種別の価格を公式サイトで一覧で見られるのは、カメラのキタムラ（買取上限価格の例）・カメラのナニワ（買取り実績一覧の参考買取価格）・大黒屋（買取価格検索）・カメラ買取アローズ（買取商品一覧の買取上限価格）の4社です。各社のページへのリンクは<a className="underline underline-offset-4" href="#kaitori-kakaku">価格一覧の表</a>にまとめています（2026年12月14日確認）。
+          </p>
+          <p className="mt-2">
+            <strong>カメラのキタムラの出張買取は？</strong>──公式の買取ページに「日本全国に無料出張」（2025年8月時点の表記）とあり、申込は電話（0120-640-055・9:00〜18:00・年末年始を除く）またはLINE（24時間受付）です。和歌山県は出張買取または宅配買取のみで、離島と一部地域は出張対象外です。出張買取に対応する他社とあわせて<a className="underline underline-offset-4" href="#shucchou">出張買取の表</a>で比較できます（2026年12月14日確認）。
+          </p>
+        </div>
 
         <h2 className="section-title mt-12 mb-4">買取サービス（宅配・出張）</h2>
         <div className="overflow-x-auto border border-chalk-line">
@@ -162,7 +171,7 @@ export default function ComparePage() {
         </p>
 
         <section id="kaitori-kakaku" className="mt-14">
-          <h2 className="section-title mb-4">カメラの買取価格一覧はどこで見られるか（各社公式・2026年11月29日確認）</h2>
+          <h2 className="section-title mb-4">カメラの買取価格一覧はどこで見られるか（各社公式・2026年12月14日確認）</h2>
           <p className="mb-4 max-w-3xl text-sm leading-loose text-steel-600">
             当サイトは買取価格（金額）を転載していません。機種ごとの価格を一覧で確かめたいときは、下の各社公式ページで型番を探すのが確実です。公式に載っているのは「上限価格」や「参考買取価格（過去の実績）」で、状態・付属品・時期によって実際の査定額は変わります。
           </p>
@@ -197,6 +206,35 @@ export default function ComparePage() {
           </div>
           <p className="mt-3 text-xs text-steel-500">
             ※ 上の4社以外（フジヤカメラ・じゃんぱら・ラクウル・カメラの買取屋さん・ウリエル・カメラ高く売れるドットコム）は、2026年11月29日の確認で機種別の価格一覧ページを特定できなかったため、この表には掲載していません。型番と状態を伝えて、各社の無料査定・見積もりで確かめてください。一覧の価格を比べるときは、上の表の送料・返送料・入金日もあわせて確認すると、手取りの差を見落としにくくなります。
+          </p>
+        </section>
+
+        <section id="shucchou" className="mt-14">
+          <h2 className="section-title mb-4">カメラの出張買取に対応している会社（出張料・対応エリア）</h2>
+          <p className="mb-4 max-w-3xl text-sm leading-loose text-steel-600">
+            掲載している買取10社のうち、公式サイトでカメラの出張買取を案内している会社です。出張料と対応エリアは公式の記載を転記しています（確認日は各社の行に記載）。カメラのキタムラの申込窓口は、電話（0120-640-055・9:00〜18:00・年末年始を除く。18時以降は翌営業日に折り返し）とLINE（24時間受付）です（公式の買取ページ、2026年12月14日確認）。
+          </p>
+          <div className="overflow-x-auto border border-chalk-line">
+            <table className="spec-table min-w-[900px]">
+              <thead>
+                <tr><th className="min-w-[9rem]">会社</th><th className="min-w-[12rem]">出張料（公式の記載）</th><th className="min-w-[20rem]">出張の対応エリア</th><th className="min-w-[7rem]">確認日</th></tr>
+              </thead>
+              <tbody>
+                {kaitoriCompanies
+                  .filter((c) => c.hiyou.shucchou && /無料/.test(c.hiyou.shucchou) && !/記載なし|該当なし|確認できず/.test(c.hiyou.shucchou))
+                  .map((c) => (
+                    <tr key={c.slug}>
+                      <td className="font-medium"><Link className="text-vermilion underline underline-offset-4" href={`/kaitori/${c.slug}/`}>{c.name}</Link></td>
+                      <td>{fmt(c.hiyou.shucchou)}</td>
+                      <td className="text-xs text-steel-600">{fmt(c.area)}</td>
+                      <td className="text-xs text-steel-600">{c.slug === "kitamura" ? `${formatChecked("2026-12-14")}（出張の項目）` : formatChecked(c.confirmed_date)}</td>
+                    </tr>
+                  ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-3 text-xs text-steel-500">
+            ※ 出張買取は、一般に特定商取引法の「訪問購入」にあたり、クーリングオフの対象とされています。フジヤカメラ・じゃんぱら・ラクウルの出張の扱いは、上の比較表と各社ページの記載をご確認ください。
           </p>
         </section>
 
