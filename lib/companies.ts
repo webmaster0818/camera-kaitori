@@ -23,6 +23,8 @@ export interface Company {
   name: string;
   official_url: string;
   affiliateUrl?: string | null;
+  /** ASP 発行の計測画像（1×1）。発行コードのまま */
+  affiliateImpression?: string | null;
   /** kaitori=買取業者 / platform=一括査定・価格比較サービス */
   kind: "kaitori" | "platform";
   operator: Operator;
@@ -94,11 +96,11 @@ export function kitSummary(c: Company): string {
   return `送料: ${fmt(c.hiyou.souryou)} ／ 返送料: ${fmt(c.hiyou.hensou)}`;
 }
 
-export function ctaFor(c: Company): { href: string; rel: string } {
+export function ctaFor(c: Company): { href: string; rel: string; pixel: string | null; sponsored: boolean } {
   if (c.affiliateUrl) {
-    return { href: c.affiliateUrl, rel: "sponsored nofollow noopener" };
+    return { href: c.affiliateUrl, rel: "sponsored nofollow noopener", pixel: c.affiliateImpression ?? null, sponsored: true };
   }
-  return { href: c.official_url, rel: "nofollow noopener" };
+  return { href: c.official_url, rel: "nofollow noopener", pixel: null, sponsored: false };
 }
 
 export interface Category {

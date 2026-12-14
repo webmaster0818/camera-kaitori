@@ -12,6 +12,7 @@ import {
   serviceTypeOf,
 } from "@/lib/companies";
 import { formatChecked } from "@/lib/companies";
+import AffPixel from "@/components/AffPixel";
 
 export function generateStaticParams() {
   return companies.map((c) => ({ slug: c.slug }));
@@ -202,11 +203,14 @@ export default async function KaitoriPage({
           <div className="mt-6 flex flex-col gap-3 sm:flex-row">
             <a href={cta.href} rel={cta.rel} target="_blank" className="btn-primary">
               {c.name}の公式サイトを見る
-            </a>
+            </a><AffPixel src={cta.pixel} />
             <Link href="/compare/" className="btn-ghost">
               比較表で他社と比較する
             </Link>
           </div>
+          {cta.sponsored && (
+            <p className="mt-2 text-xs text-steel-500">※公式サイトへのボタンは広告（PR）リンクです</p>
+          )}
         </section>
 
         {(c.extra_sections ?? []).map((sec) => (

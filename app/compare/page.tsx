@@ -11,6 +11,7 @@ import {
   serviceTypeOf,
 } from "@/lib/companies";
 import { checkedLabelAll, formatChecked } from "@/lib/companies";
+import AffPixel from "@/components/AffPixel";
 
 export const metadata: Metadata = {
   title: "カメラ買取価格の一覧はどこで見る？公式4社の一覧ページと出張買取・送料・入金の比較表【2026年12月確認】",
@@ -84,7 +85,7 @@ export default function ComparePage() {
                         className="mt-2 block text-[11px] text-steel-500 hover:text-vermilion"
                       >
                         公式サイト ↗
-                      </a>
+                      </a><AffPixel src={cta.pixel} />
                     </td>
                     <td>
                       {fmt(c.methods)}
@@ -147,7 +148,7 @@ export default function ComparePage() {
                         className="mt-2 block text-[11px] text-steel-500 hover:text-vermilion"
                       >
                         公式サイト ↗
-                      </a>
+                      </a><AffPixel src={cta.pixel} />
                     </td>
                     <td>{serviceTypeOf(c)}</td>
                     <td>{fmt(c.target)}</td>
