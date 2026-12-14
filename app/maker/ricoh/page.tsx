@@ -138,6 +138,7 @@ export default function RicohPage() {
           { href: "/digital/compact/", label: "コンパクトデジタルカメラの買取", desc: "レンズ一体型機の申告項目" },
           { href: "/maker/pentax/", label: "ペンタックスのカメラ買取", desc: "K・Q・645・67・フィルム機の区分と公開価格" },
           { href: "/film/", label: "フィルムカメラの買取", desc: "動かない・古い機種の受付条件" },
+          { href: "/guide/neagari/", label: "カメラの値上がり", desc: "GR シリーズを含む2026年のメーカー価格改定7件" },
           { href: "/guide/uru-mae/", label: "カメラ・レンズを売る前の準備", desc: "付属品・データ削除・状態申告・梱包の要点" },
         ]}
       >
