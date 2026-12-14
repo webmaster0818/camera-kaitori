@@ -102,6 +102,7 @@ export default function BrokenPage() {
         { href: "/guide/trouble/", label: "買取トラブル対処", desc: "減額・返送料トラブルの相談先" },
         { href: "/broken/lens-kabi/", label: "カビ・くもりのあるレンズを売る", desc: "カビの確認方法と申告・梱包の注意" },
         { href: "/broken/dengen-hairanai/", label: "電源が入らないカメラを売る", desc: "動作未確認と故障の切り分けと申告" },
+        { href: "/guide/shuuri-hiyou/", label: "カメラ・レンズの修理費用", desc: "シグマの公開料金90本の集計と見積もりの仕組み" },
       ]}
     />
   );

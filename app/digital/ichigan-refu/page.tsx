@@ -117,6 +117,7 @@ const LINKS = [
   { href: "/guide/bouen-lens/", t: "望遠レンズの買取", d: "焦点距離別の買取実績" },
   { href: "/compare/", t: "カメラ買取サービスの統一比較表", d: "査定料・送料・返送料を同じ項目で比較" },
   { href: "/guide/shitadori/", t: "カメラの下取りと買取の違い", d: "3社の下取り価格を21製品で比較" },
+  { href: "/guide/mirrorless-vs-ichigan-refu/", t: "ミラーレスと一眼レフの違い", d: "ミラーの有無・重さ・現行機種数を公式で比較" },
 ];
 
 const FAQS = [

@@ -518,6 +518,12 @@ export default function TairyouSituationPage() {
               </Link>
             </li>
             <li>
+              <Link href="/guide/zeikin/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
+                <span className="font-display text-steel-900">カメラを売ったときの税金</span>
+                <span className="mt-1 block text-xs text-steel-500">生活用動産の非課税と30万円の例外（国税庁）</span>
+              </Link>
+            </li>
+            <li>
               <Link href="/guide/trouble/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
                 <span className="font-display text-steel-900">トラブル時の対処</span>
                 <span className="mt-1 block text-xs text-steel-500">クーリングオフ・相談先の一般知識</span>

@@ -574,6 +574,12 @@ export default function MirrorlessPage() {
               </Link>
             </li>
             <li>
+              <Link href="/guide/mirrorless-vs-ichigan-refu/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
+                <span className="font-display text-steel-900">ミラーレスと一眼レフの違い</span>
+                <span className="mt-1 block text-xs text-steel-500">ミラーの有無・重さ・現行機種数を公式で比較</span>
+              </Link>
+            </li>
+            <li>
               <Link href="/guide/shitadori/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
                 <span className="font-display text-steel-900">カメラの下取りと買取の違い</span>
                 <span className="mt-1 block text-xs text-steel-500">3社の下取り価格を21製品で比較</span>
