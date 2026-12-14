@@ -95,6 +95,7 @@ export default function FMountPage() {
         { href: "/maker/nikon/", label: "ニコンのカメラ買取", desc: "レンズ表記の世代の読み方と本体側の確認項目" },
         { href: "/old-lens/", label: "オールドレンズの買取", desc: "レンズ単体の売却前の確認項目" },
         { href: "/guide/kachi-mikata/", label: "フィルムカメラ・オールドレンズの価値の見分け方", desc: "マウント・明るさ・状態の見方" },
+        { href: "/guide/lens-mount-shurui/", label: "レンズマウントの種類", desc: "主要メーカーの10種を仕様表で一覧" },
         { href: "/guide/uru-mae/", label: "カメラ・レンズを売る前の準備", desc: "付属品・状態申告・梱包の要点" },
       ]}
     />

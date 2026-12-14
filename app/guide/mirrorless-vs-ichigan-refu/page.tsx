@@ -148,6 +148,11 @@ const STEPS = [
 
 const LINKS = [
   {
+    "href": "/guide/fullsize-apsc-chigai/",
+    "t": "フルサイズとAPS-Cの違い",
+    "d": "センサーの大きさ・画角・質量"
+  },
+  {
     "href": "/digital/ichigan-refu/",
     "t": "一眼レフの買取価格",
     "d": "公開されている買取実績"
