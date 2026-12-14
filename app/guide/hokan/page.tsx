@@ -156,6 +156,11 @@ const STEPS = [
 
 const LINKS = [
   {
+    "href": "/guide/cheki-film-hokan/",
+    "t": "チェキのフィルムの保存方法",
+    "d": "未使用フィルムと写真の保管・冷蔵・X線の注意"
+  },
+  {
     "href": "/guide/ketsuro/",
     "t": "カメラの結露対策",
     "d": "メーカー公式の防ぎ方と結露したときの対処"

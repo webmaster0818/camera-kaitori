@@ -150,6 +150,11 @@ const STEPS = [
 
 const LINKS = [
   {
+    "href": "/guide/koshou-genin/",
+    "t": "カメラの故障の原因",
+    "d": "メーカーが挙げる衝撃・水・砂・結露・高温"
+  },
+  {
     "href": "/guide/hokan/",
     "t": "カメラの保管方法",
     "d": "メーカーが示す湿度・温度の目安"

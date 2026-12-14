@@ -166,6 +166,11 @@ const STEPS = [
 
 const LINKS = [
   {
+    "href": "/guide/rakka/",
+    "t": "カメラを落としたときの修理",
+    "d": "落下・液晶モニターの割れの見積もりと保証"
+  },
+  {
     "href": "/guide/film-camera-shuuri/",
     "t": "フィルムカメラの修理",
     "d": "キヤノン・ニコン・リコーのメーカー修理の受付状況"

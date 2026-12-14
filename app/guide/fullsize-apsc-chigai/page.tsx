@@ -168,6 +168,16 @@ const STEPS = [
 
 const LINKS = [
   {
+    "href": "/guide/shoten-kyori-gakaku/",
+    "t": "画角とは？焦点距離との関係",
+    "d": "広角・望遠の違いとNIKKOR Zレンズの公式画角"
+  },
+  {
+    "href": "/guide/f-chi/",
+    "t": "F値（絞り値）とは",
+    "d": "明るさ・ボケ・被写界深度との関係"
+  },
+  {
     "href": "/guide/mirrorless-vs-ichigan-refu/",
     "t": "ミラーレスと一眼レフの違い",
     "d": "ミラーの有無・ファインダー・重さ"

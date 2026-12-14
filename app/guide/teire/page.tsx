@@ -142,6 +142,11 @@ const STEPS = [
 
 const LINKS = [
   {
+    "href": "/guide/koshou-genin/",
+    "t": "カメラの故障の原因",
+    "d": "メーカーが挙げる衝撃・水・砂・結露・高温"
+  },
+  {
     "href": "/guide/shuuri-hiyou/",
     "t": "カメラ・レンズの修理費用",
     "d": "シグマの公開料金90本の集計"
