@@ -6,12 +6,14 @@ import PublishedPrices, { PublishedPriceRow } from "@/components/PublishedPrices
 import { formatChecked } from "@/lib/companies";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
-const TITLE = "双眼鏡の買取相場｜直近の買取実績12件と上限価格12件を集計（防振・非防振・海外ブランド別）【2026年12月2日確認】";
+const TITLE = "双眼鏡の買取相場｜スワロフスキーの買取実績5件、防振・ライカ・ツァイスの価格も集計【2026年12月確認】";
 const DESC =
-  "双眼鏡の買取相場を、高く売れるドットコムの買取実績12件（2026年10月18日〜11月13日）とカメラのナニワの買取上限価格12件で確認（2026年12月2日）。防振双眼鏡と非防振で実績の中央値に約7倍の差があることなど、当サイトの集計と読み方を説明します。";
+  "双眼鏡の買取相場を、高く売れるドットコムの買取実績とカメラのナニワの買取上限価格で確認しました。スワロフスキー・オプティックは実績5件で30,000〜180,000円（2019〜2024年）。防振双眼鏡と非防振の差、ライカ・ツァイスの価格も掲載しています（2026年12月確認）。";
 const PATH = "/guide/sougankyou-souba/";
 const PAGE_DATE = "2026-12-02";
 const CHECKED = "2026年12月2日";
+const UPDATED = "2026-12-15";
+const SW_CHECKED = "2026年12月15日";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -25,7 +27,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: PAGE_DATE,
-  dateModified: PAGE_DATE,
+  dateModified: UPDATED,
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -34,6 +36,9 @@ const articleLd = {
 const SRC = [
   { name: "高く売れるドットコム 双眼鏡買取ページ（運営：株式会社マーケットエンタープライズ）", url: "https://www.takakuureru.com/camera/binoculars/" },
   { name: "カメラのナニワ 双眼鏡・フィールドスコープ買取ページ", url: "https://www.cameranonaniwa.co.jp/kaitori/scope/" },
+  { name: "高く売れるドットコム 買取実績一覧 39ページ目（スワロフスキー NL PURE・2026年12月15日確認）", url: "https://www.takakuureru.com/keyword/%E7%9C%BC%E9%8F%A1/39/" },
+  { name: "高く売れるドットコム 買取実績一覧 40ページ目（スワロフスキー EL・2026年12月15日確認）", url: "https://www.takakuureru.com/keyword/%E7%9C%BC%E9%8F%A1/40/" },
+  { name: "高く売れるドットコム 買取実績一覧 82ページ目（スワロフスキー pocket・2026年12月15日確認）", url: "https://www.takakuureru.com/keyword/%E7%9C%BC%E9%8F%A1/82/" },
 ];
 
 const TK = "高く売れるドットコム";
@@ -73,6 +78,15 @@ const CAP_ROWS: PublishedPriceRow[] = [
   { company: "カメラのナニワ", href: "/kaitori/naniwa/", item: "カールツァイス(Carl Zeiss)Mono 6X18 T* 単眼鏡", kind: NANIWA_KIND, value: "4,000円", date: NANIWA_DATE },
 ];
 
+/** スワロフスキー・オプティックの双眼鏡（高く売れるドットコムの買取実績一覧で確認できた5件） */
+const SW_ROWS: PublishedPriceRow[] = [
+  { company: TK, href: TK_HREF, item: "SWAROVSKI スワロフスキー NL PURE 8 X 42 双眼鏡 ケース 元箱あり 中古 美品（美品・愛知県）", kind: TK_KIND, value: "180,000円", date: "2024年9月13日" },
+  { company: TK, href: TK_HREF, item: "SWAROVSKI EL 8.5×42 7.6° 双眼鏡 スワロフスキー 中古（一般中古・大阪府）", kind: TK_KIND, value: "40,000円", date: "2024年9月1日" },
+  { company: TK, href: TK_HREF, item: "SWAROVSKI EL 10×32 双眼鏡 スワロフスキー 中古（一般中古・大阪府）", kind: TK_KIND, value: "30,000円", date: "2024年9月1日" },
+  { company: TK, href: TK_HREF, item: "SWAROVSKI EL 8x32 WB 双眼鏡 バードウォッチング 中古（一般中古・愛知県）", kind: TK_KIND, value: "95,000円", date: "2024年8月21日" },
+  { company: TK, href: TK_HREF, item: "SWAROVSKI スワロフスキー pocket 8×20 Gr 双眼鏡 ケース 箱付（一般中古・茨城県）", kind: TK_KIND, value: "35,000円", date: "2019年6月8日" },
+];
+
 /** 当サイトの集計（上の12件から算出） */
 const SUMMARY = [
   { g: "12件すべて", n: "12件", range: "1,000〜72,500円", median: "36,250円" },
@@ -98,6 +112,10 @@ export default function SougankyouSoubaPage() {
     {
       q: "防振双眼鏡は高く売れますか？",
       a: "上の12件では、防振双眼鏡8件（Vixen ATERA シリーズ6件・Canon IS 2件）の実績が24,000〜72,500円で、中央値は41,500円でした。高く売れるドットコムも、防振機能付きのモデルは比較的高めに評価される傾向があると説明しています（2026年12月2日確認）。",
+    },
+    {
+      q: "スワロフスキー・オプティックの双眼鏡の買取価格はいくらですか？",
+      a: "高く売れるドットコムの買取実績では、NL PURE 8×42（美品）が180,000円、EL 8x32 WB が95,000円、EL 8.5×42 が40,000円、EL 10×32 が30,000円でした（2024年8〜9月の実績）。カメラのナニワの買取上限価格では、CL POCKET 10X25 が27,000円です（2026年12月2日確認）。シリーズと状態で差が大きいため、型番を伝えて現在の金額を確認してください。",
     },
     {
       q: "ライカやツァイスなど海外ブランドの双眼鏡はいくらですか？",
@@ -129,7 +147,7 @@ export default function SougankyouSoubaPage() {
           双眼鏡の買取相場｜直近の買取実績12件と買取上限価格12件から、防振・非防振・海外ブランドの違いを読む
         </h1>
         <p className="mt-3 text-xs text-steel-500">
-          更新日: <time dateTime={PAGE_DATE}>{formatChecked(PAGE_DATE)}</time>
+          更新日: <time dateTime={UPDATED}>{formatChecked(UPDATED)}</time>
         </p>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
           当サイトは、双眼鏡の買取相場を独自に推定していません。本ページでは、高く売れるドットコム（掲載社のカメラ高く売れるドットコムと同じ株式会社マーケットエンタープライズが運営する総合買取サイト）の双眼鏡買取ページに載っている買取実績12件と、カメラのナニワの双眼鏡・フィールドスコープ買取ページに載っている買取上限価格12件を{CHECKED}に書き写し、実績12件を当サイトで集計しました。
@@ -150,6 +168,17 @@ export default function SougankyouSoubaPage() {
               </li>
             ))}
           </ul>
+        </section>
+
+        <section className="mt-14">
+          <h2 className="section-title mb-2">スワロフスキー・オプティックの双眼鏡の買取価格（実績5件）</h2>
+          <p className="mb-5 max-w-3xl text-sm leading-loose text-steel-600">
+            高く売れるドットコムの買取実績一覧で確認できたスワロフスキーの双眼鏡は5件で、範囲は30,000〜180,000円でした（{SW_CHECKED}確認）。最も高いのは美品の NL PURE 8×42 です。同じ EL シリーズでも30,000〜95,000円の差があります。実績は2019年と2024年のもので、現在の買取価格ではありません。
+          </p>
+          <PublishedPrices rows={SW_ROWS} checkedLabel={SW_CHECKED} />
+          <p className="mt-3 max-w-3xl text-sm leading-loose text-steel-600">
+            新しい時点の目安としては、カメラのナニワの CL POCKET 10X25 グリーンの買取上限価格が27,000円（{CHECKED}確認）、高く売れるドットコムの「Leica／SWAROVSKI（上位機種）」の価格帯が15,000〜100,000円（2026年8月時点・{SW_CHECKED}確認）です。査定の前に、シリーズ名（NL Pure・EL・CL など）、倍率×口径、ケースと元箱の有無を控えておくと、複数社の金額を同じ条件で比べられます。
+          </p>
         </section>
 
         <section className="mt-14">
