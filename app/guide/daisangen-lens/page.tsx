@@ -248,6 +248,11 @@ const LINKS = [
     "href": "/guide/bouen-lens/",
     "t": "望遠レンズの買取",
     "d": "焦点距離別の実績と公開価格"
+  },
+  {
+    "href": "/guide/hikyumen-lens/",
+    "t": "非球面レンズとは",
+    "d": "収差を補正する仕組みと製法"
   }
 ];
 

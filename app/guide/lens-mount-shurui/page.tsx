@@ -267,6 +267,11 @@ const LINKS = [
     "href": "/guide/koubairitsu-zoom/",
     "t": "高倍率ズームレンズとは",
     "d": "5本の倍率・質量・開放F値の比較"
+  },
+  {
+    "href": "/guide/mount-adapter/",
+    "t": "マウントアダプターとは",
+    "d": "メーカー純正5製品の対応レンズと仕様"
   }
 ];
 

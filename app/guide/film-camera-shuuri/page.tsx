@@ -164,6 +164,11 @@ const LINKS = [
     "href": "/maker/nikon/",
     "t": "ニコンのカメラ買取",
     "d": "F・Z マウントの見分け方"
+  },
+  {
+    "href": "/guide/roshutsukei/",
+    "t": "露出計とは",
+    "d": "入射光式と反射光式の違い・6機種の仕様"
   }
 ];
 

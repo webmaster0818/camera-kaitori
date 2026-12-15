@@ -264,6 +264,11 @@ const LINKS = [
     "href": "/guide/bouen-lens/",
     "t": "望遠レンズの買取",
     "d": "焦点距離別の実績と公開価格"
+  },
+  {
+    "href": "/guide/teleconverter/",
+    "t": "テレコンバーターとは",
+    "d": "6製品の倍率・質量・F値の変化"
   }
 ];
 

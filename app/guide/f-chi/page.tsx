@@ -174,6 +174,16 @@ const LINKS = [
     "href": "/guide/tanshoten-lens/",
     "t": "単焦点レンズとは",
     "d": "ズームレンズとの違いと仕様の比較"
+  },
+  {
+    "href": "/guide/roshutsukei/",
+    "t": "露出計とは",
+    "d": "入射光式と反射光式の違い・6機種の仕様"
+  },
+  {
+    "href": "/guide/teleconverter/",
+    "t": "テレコンバーターとは",
+    "d": "6製品の倍率・質量・F値の変化"
   }
 ];
 

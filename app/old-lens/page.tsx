@@ -101,6 +101,7 @@ export default function OldLensPage() {
         { href: "/guide/lens-souba/", label: "カメラレンズの買取相場（公開値の読み方）", desc: "3社の買取実績・上限価格を同じレンズで比較" },
         { href: "/situation/tairyou/", label: "カメラ・レンズを大量に売る場合の進め方", desc: "リスト化と出張・宅配の使い分け" },
         { href: "/guide/erabikata/", label: "専門店・総合買取・出張買取・フリマの使い分け", desc: "売り方の仕組みと買取先の選び方" },
+        { href: "/guide/mount-adapter/", label: "マウントアダプターとは", desc: "メーカー純正5製品の対応レンズと仕様" },
         { href: "/mount/m42/", label: "M42マウントのレンズ買取", desc: "ねじ込み式スクリューマウントの見分け方" },
         { href: "/maker/schneider/", label: "シュナイダーのレンズ買取", desc: "大判・LS レンズの買取実績10件の集計" },
         { href: "/mount/leica-m/", label: "ライカMマウントのレンズ買取", desc: "距離計連動バヨネットの確認項目" },
