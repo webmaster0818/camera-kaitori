@@ -92,6 +92,7 @@ export default function YashicaPage() {
         guides={[
           {"href": "/maker/contax/", "label": "コンタックスのカメラ買取", "desc": "C/Yマウントのレンズと T・G シリーズの公開価格"},
           {"href": "/film/", "label": "フィルムカメラの買取", "desc": "動かない・古い機種の受付条件"},
+          {"href": "/guide/nigan-reflex/", "label": "二眼レフカメラとは", "desc": "レンズが2つある理由とリコーフレックス5機種の仕様"},
           {"href": "/maker/konica/", "label": "コニカのカメラ買取", "desc": "HEXAR RF・C35・現場監督の区分と公開価格"},
           {"href": "/guide/kachi-mikata/", "label": "フィルムカメラ・オールドレンズの価値の見分け方", "desc": "機種・状態・付属品の確認ポイント"},
         ]}

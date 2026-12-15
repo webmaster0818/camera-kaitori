@@ -236,6 +236,11 @@ const LINKS = [
     "href": "/guide/hikyumen-lens/",
     "t": "非球面レンズとは",
     "d": "収差を補正する仕組みと製法"
+  },
+  {
+    "href": "/guide/stereo-camera/",
+    "t": "ステレオカメラとは",
+    "d": "立体に写る仕組みと3D撮影レンズ3本の仕様"
   }
 ];
 

@@ -96,6 +96,7 @@ export default function SchneiderPage() {
           {"href": "/old-lens/", "label": "オールドレンズの買取", "desc": "レンズ単体・カビありの受付条件"},
           {"href": "/maker/hasselblad/", "label": "ハッセルブラッドの買取", "desc": "V・X・Hシステムの区分と公開価格"},
           {"href": "/maker/mamiya/", "label": "マミヤのカメラ買取", "desc": "中判カメラの系統と付属品の書き出し方"},
+          {"href": "/guide/oogata-camera/", "label": "大判カメラとは", "desc": "4×5・8×10のサイズとリンホフ3機種の仕様"},
           {"href": "/broken/lens-kabi/", "label": "カビ・くもりのあるレンズの売却", "desc": "カビの確認方法と申告・梱包の注意"},
         ]}
       >

@@ -186,6 +186,11 @@ const LINKS = [
     "href": "/guide/mount-adapter/",
     "t": "マウントアダプターとは",
     "d": "メーカー純正5製品の対応レンズと仕様"
+  },
+  {
+    "href": "/guide/rangefinder-camera/",
+    "t": "レンジファインダーカメラとは",
+    "d": "二重像でのピント合わせとキヤノン5機種の仕様"
   }
 ];
 

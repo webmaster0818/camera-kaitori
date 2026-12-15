@@ -121,6 +121,7 @@ const LINKS = [
   {"href": "/guide/battery/", "t": "カメラのバッテリー買取", "d": "電池だけの買取実績17件の集計"},
   {"href": "/situation/tairyou/", "t": "カメラ・レンズを大量に売る場合の進め方", "d": "リスト化と出張・宅配の使い分け"},
   {"href": "/guide/hikinobashiki/", "t": "引き伸ばし機の買取", "d": "本体17件の買取実績の集計"},
+  {"href": "/guide/hot-shoe/", "t": "ホットシューとは", "d": "4社の接点の仕様と古いストロボの注意点"},
 ];
 
 const FAQS = [

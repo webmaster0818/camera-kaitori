@@ -96,6 +96,7 @@ export default function LeicaMMountPage() {
         { href: "/old-lens/", label: "オールドレンズの買取", desc: "レンズ単体の売却前の確認項目" },
         { href: "/guide/kachi-mikata/", label: "フィルムカメラ・オールドレンズの価値の見分け方", desc: "マウント・明るさ・状態の見方" },
         { href: "/film/", label: "フィルムカメラの買取", desc: "レンジファインダー機を含む本体側の確認項目" },
+        { href: "/guide/rangefinder-camera/", label: "レンジファインダーカメラとは", desc: "二重像でのピント合わせとキヤノン5機種の仕様" },
         { href: "/guide/uru-mae/", label: "カメラ・レンズを売る前の準備", desc: "付属品・状態申告・梱包の要点" },
       ]}
     />

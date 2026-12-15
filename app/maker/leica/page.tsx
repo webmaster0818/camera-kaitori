@@ -141,6 +141,7 @@ export default function LeicaPage() {
         guides={[
           { href: "/mount/leica-m/", label: "ライカMマウントのレンズ買取", desc: "距離計連動バヨネットの確認項目" },
           { href: "/film/", label: "フィルムカメラの買取", desc: "動かない・古い機種の受付条件" },
+          { href: "/guide/rangefinder-camera/", label: "レンジファインダーカメラとは", desc: "二重像でのピント合わせとキヤノン5機種の仕様" },
           { href: "/guide/kachi-mikata/", label: "フィルムカメラ・オールドレンズの価値の見分け方", desc: "メーカー・機種・マウント・状態の見方" },
           { href: "/compare/", label: "買取業者の統一比較表", desc: "査定料・送料・入金を同じ基準で比較" },
         ]}

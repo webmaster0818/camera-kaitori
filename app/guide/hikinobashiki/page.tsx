@@ -107,6 +107,7 @@ const LINKS = [
   {"href": "/situation/ihin/", "t": "遺品・実家整理で出てきたカメラの売却", "d": "処分前の確認事項と出張買取"},
   {"href": "/situation/koujin-film-data/", "t": "故人のフィルム・データの扱い", "d": "売る前に残すものの確認"},
   {"href": "/guide/satsuei-kizai/", "t": "撮影機材の買取", "d": "ストロボ・照明・業務用ビデオの実績"},
+  {"href": "/guide/oogata-camera/", "t": "大判カメラとは", "d": "4×5・8×10のサイズとリンホフ3機種の仕様"},
   {"href": "/guide/trouble/", "t": "カメラ買取のトラブル対処法", "d": "出張買取のクーリングオフと相談先"},
 ];
 
