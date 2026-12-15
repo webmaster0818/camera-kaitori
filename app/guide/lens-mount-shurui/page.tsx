@@ -257,6 +257,16 @@ const LINKS = [
     "href": "/guide/lens-souba/",
     "t": "交換レンズの買取相場",
     "d": "公開価格を同じレンズで比較"
+  },
+  {
+    "href": "/guide/lens-shurui/",
+    "t": "カメラレンズの種類",
+    "d": "焦点距離・ズーム・特殊レンズの区分"
+  },
+  {
+    "href": "/guide/koubairitsu-zoom/",
+    "t": "高倍率ズームレンズとは",
+    "d": "5本の倍率・質量・開放F値の比較"
   }
 ];
 

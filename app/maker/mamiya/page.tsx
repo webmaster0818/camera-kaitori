@@ -126,6 +126,7 @@ export default function MamiyaPage() {
         ]}
         guides={[
           { href: "/film/", label: "フィルムカメラの買取", desc: "動かない・古い機種の受付条件" },
+          { href: "/guide/chuuban-camera/", label: "中判カメラとは", desc: "センサーと画面サイズの比較" },
           { href: "/maker/pentax/", label: "ペンタックスのカメラ買取", desc: "645・67を含む中判の区分と公開価格" },
           { href: "/broken/", label: "壊れた・ジャンク・カビありを売る", desc: "状態の申告方法と故障品の受付" },
           { href: "/situation/tairyou/", label: "カメラ・レンズを大量に売る場合の進め方", desc: "リスト化と出張・宅配の使い分け" },

@@ -164,6 +164,16 @@ const LINKS = [
     "href": "/guide/lens-mount-shurui/",
     "t": "レンズマウントの種類",
     "d": "メーカー別のマウントと対応ボディ"
+  },
+  {
+    "href": "/guide/daisangen-lens/",
+    "t": "大三元レンズとは",
+    "d": "F2.8ズーム3本の焦点距離と質量"
+  },
+  {
+    "href": "/guide/tanshoten-lens/",
+    "t": "単焦点レンズとは",
+    "d": "ズームレンズとの違いと仕様の比較"
   }
 ];
 

@@ -186,6 +186,16 @@ const LINKS = [
     "href": "/guide/lens-souba/",
     "t": "レンズの買取相場",
     "d": "レンズの公開価格の見方"
+  },
+  {
+    "href": "/guide/lens-shurui/",
+    "t": "カメラレンズの種類",
+    "d": "焦点距離・ズーム・特殊レンズの区分"
+  },
+  {
+    "href": "/guide/tanshoten-lens/",
+    "t": "単焦点レンズとは",
+    "d": "ズームレンズとの違いと仕様の比較"
   }
 ];
 

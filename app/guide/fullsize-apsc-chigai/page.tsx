@@ -211,6 +211,11 @@ const LINKS = [
     "href": "/guide/lens-mount-shurui/",
     "t": "レンズマウントの種類",
     "d": "主要メーカーの10種を仕様表で一覧"
+  },
+  {
+    "href": "/guide/chuuban-camera/",
+    "t": "中判カメラとは",
+    "d": "センサーと画面サイズの比較"
   }
 ];
 

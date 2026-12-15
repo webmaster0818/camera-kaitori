@@ -110,6 +110,11 @@ const LINKS = [
   {"href": "/maker/schneider/", "t": "シュナイダーのレンズ買取", "d": "大判・LS レンズの買取実績10件の集計"},
   {"href": "/guide/sankyaku/", "t": "三脚の買取", "d": "ジッツオ・マンフロットの買取実績の集計"},
   {"href": "/mount/f-mount/", "t": "ニコンFマウントのレンズ買取", "d": "一眼レフ用バヨネットの仕様の幅"},
+  {
+    "href": "/guide/daisangen-lens/",
+    "t": "大三元レンズとは",
+    "d": "F2.8ズーム3本の焦点距離と質量"
+  }
 ];
 
 const FAQS = [
