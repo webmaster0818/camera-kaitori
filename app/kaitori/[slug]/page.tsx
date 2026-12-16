@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import HolidayNotice from "@/components/HolidayNotice";
 import JsonLd, { faqPageLd } from "@/components/JsonLd";
 import {
   categoriesOf,
@@ -134,6 +135,7 @@ export default async function KaitoriPage({
             更新日: <time dateTime={c.page_updated}>{formatChecked(c.page_updated)}</time>
           </p>
         )}
+        <HolidayNotice company={c} />
         {c.lead_answer && c.lead_answer.length > 0 && (
           <div className="mt-5 max-w-3xl border-l-4 border-vermilion bg-chalk-card px-5 py-4">
             <p className="kicker mb-2">要点</p>

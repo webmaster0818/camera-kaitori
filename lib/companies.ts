@@ -42,6 +42,14 @@ export interface Company {
   cooling_off?: string | null; // クーリングオフ（訪問購入）の記載
   features: string[];
   confirmed_date: string;
+  /** 公式が告知している年末年始の休業・振込の締切（業者ページの冒頭だけに表示。公式の原文にもとづき確認日付き） */
+  holiday?: {
+    checked: string;
+    heading: string;
+    rows: string[][];
+    note?: string;
+    sources: { label: string; url: string }[];
+  } | null;
   note?: string | null;
   /** 以下は業者ページ（/kaitori/<slug>/）の個別上書き。未指定の社は共通テンプレートのまま */
   page_title?: string | null;
