@@ -193,7 +193,9 @@ const LINKS = [
     "d": "二重像でのピント合わせとキヤノン5機種の仕様"
   },
   {"href": "/guide/pentaprism/", "t": "ペンタプリズムとは", "d": "ペンタミラー・ウエストレベルとの違い"},
-  {"href": "/guide/camera-shurui/", "t": "カメラの種類一覧", "d": "8種の違いと見分け方"}
+  {"href": "/guide/camera-shurui/", "t": "カメラの種類一覧", "d": "8種の違いと見分け方"},
+  {"href": "/guide/quick-return-mirror/", "t": "クイックリターンミラーとは", "d": "鏡が戻る仕組みと動作の確認"},
+  {"href": "/guide/isousa-af/", "t": "位相差AFとは", "d": "コントラストAFとの違いと歴史"}
 ];
 
 const FAQS = [

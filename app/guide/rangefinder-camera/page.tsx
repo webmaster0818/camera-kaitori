@@ -209,7 +209,8 @@ const LINKS = [
     "href": "/guide/film-camera-shuuri/",
     "t": "フィルムカメラの修理",
     "d": "メーカーの修理受付の状況"
-  }
+  },
+  {"href": "/guide/focusing-screen/", "t": "フォーカシングスクリーンとは", "d": "マット面・スプリットの見え方の違い"}
 ];
 
 const FAQS = [

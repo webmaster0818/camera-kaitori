@@ -223,7 +223,8 @@ const LINKS = [
     "d": "売る前に確認するポイント"
   },
   {"href": "/guide/pentaprism/", "t": "ペンタプリズムとは", "d": "ペンタミラー・ウエストレベルとの違い"},
-  {"href": "/guide/camera-shurui/", "t": "カメラの種類一覧", "d": "8種の違いと見分け方"}
+  {"href": "/guide/camera-shurui/", "t": "カメラの種類一覧", "d": "8種の違いと見分け方"},
+  {"href": "/guide/lens-shutter/", "t": "レンズシャッターとは", "d": "置く位置・長所・搭載カメラ"}
 ];
 
 const FAQS = [

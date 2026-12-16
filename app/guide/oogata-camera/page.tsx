@@ -232,7 +232,8 @@ const LINKS = [
     "href": "/film/",
     "t": "フィルムカメラの買取",
     "d": "動かない・古い機種の受付条件"
-  }
+  },
+  {"href": "/guide/jabara-camera/", "t": "蛇腹カメラとは", "d": "スプリングカメラとの違いと扱い方"}
 ];
 
 const FAQS = [

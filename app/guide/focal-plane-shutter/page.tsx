@@ -203,7 +203,8 @@ const LINKS = [
     "href": "/guide/film-camera-shuuri/",
     "t": "フィルムカメラの修理",
     "d": "メーカー修理の受付状況"
-  }
+  },
+  {"href": "/guide/lens-shutter/", "t": "レンズシャッターとは", "d": "置く位置・長所・搭載カメラ"}
 ];
 
 const FAQS = [

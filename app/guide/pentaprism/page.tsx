@@ -185,7 +185,9 @@ const LINKS = [
     "href": "/broken/",
     "t": "壊れたカメラの売却",
     "d": "状態の申告方法と受付条件"
-  }
+  },
+  {"href": "/guide/focusing-screen/", "t": "フォーカシングスクリーンとは", "d": "マット面・スプリットの見え方の違い"},
+  {"href": "/guide/quick-return-mirror/", "t": "クイックリターンミラーとは", "d": "鏡が戻る仕組みと動作の確認"}
 ];
 
 const FAQS = [
