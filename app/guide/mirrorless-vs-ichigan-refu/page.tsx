@@ -191,7 +191,9 @@ const LINKS = [
     "href": "/guide/rangefinder-camera/",
     "t": "レンジファインダーカメラとは",
     "d": "二重像でのピント合わせとキヤノン5機種の仕様"
-  }
+  },
+  {"href": "/guide/pentaprism/", "t": "ペンタプリズムとは", "d": "ペンタミラー・ウエストレベルとの違い"},
+  {"href": "/guide/camera-shurui/", "t": "カメラの種類一覧", "d": "8種の違いと見分け方"}
 ];
 
 const FAQS = [

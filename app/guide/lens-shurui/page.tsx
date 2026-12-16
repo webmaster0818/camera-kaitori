@@ -241,7 +241,8 @@ const LINKS = [
     "href": "/guide/stereo-camera/",
     "t": "ステレオカメラとは",
     "d": "立体に写る仕組みと3D撮影レンズ3本の仕様"
-  }
+  },
+  {"href": "/guide/hotaruishi-lens/", "t": "蛍石レンズとは", "d": "EDガラスとの違いと扱い方"}
 ];
 
 const FAQS = [

@@ -257,7 +257,8 @@ const LINKS = [
     "href": "/guide/hot-shoe/",
     "t": "ホットシューとは",
     "d": "4社の接点の仕様と古いストロボの注意点"
-  }
+  },
+  {"href": "/guide/film-camera-denchi/", "t": "フィルムカメラの電池の種類", "d": "LR・SR・CRと水銀電池の見分け方"}
 ];
 
 const FAQS = [

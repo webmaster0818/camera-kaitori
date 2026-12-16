@@ -169,7 +169,8 @@ const LINKS = [
     "href": "/guide/roshutsukei/",
     "t": "露出計とは",
     "d": "入射光式と反射光式の違い・6機種の仕様"
-  }
+  },
+  {"href": "/guide/film-camera-denchi/", "t": "フィルムカメラの電池の種類", "d": "LR・SR・CRと水銀電池の見分け方"}
 ];
 
 const FAQS = [

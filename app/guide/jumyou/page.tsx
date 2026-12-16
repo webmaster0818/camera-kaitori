@@ -195,7 +195,8 @@ const LINKS = [
     "href": "/guide/hokan/",
     "t": "カメラの保管方法",
     "d": "湿度の目安とバッテリーの扱い"
-  }
+  },
+  {"href": "/guide/focal-plane-shutter/", "t": "フォーカルプレーンシャッターとは", "d": "布幕と金属羽根の違い"}
 ];
 
 const FAQS = [

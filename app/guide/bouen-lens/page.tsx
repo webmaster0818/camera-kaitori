@@ -115,7 +115,8 @@ const LINKS = [
     "href": "/guide/daisangen-lens/",
     "t": "大三元レンズとは",
     "d": "F2.8ズーム3本の焦点距離と質量"
-  }
+  },
+  {"href": "/guide/hotaruishi-lens/", "t": "蛍石レンズとは", "d": "EDガラスとの違いと扱い方"}
 ];
 
 const FAQS = [
