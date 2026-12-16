@@ -6,12 +6,14 @@ import PublishedPrices, { PublishedPriceRow } from "@/components/PublishedPrices
 import { getMaker } from "@/lib/companies";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
-const TITLE = "ライカの買取｜M型・Q・SLの公開価格を4社で比較（上限・目安・実績の違い）【2026年12月確認】";
+const TITLE = "ライカの買取価格｜M6・M10・M11・Q3の公開価格を4社で比較【2026年12月確認】";
 const DESC =
-  "ライカ（Leica）のカメラを売る前に、M型・Q・SLなどのボディについて、ウリエル・カメラのナニワ・大黒屋・カメラ買取アローズが公式サイトに載せている買取上限価格・目安・買取実績を2026年12月1日に確認し、同じ機種で並べました。品番（Typ・5桁の番号）の控え方と、値の種類の違いも説明します。";
+  "ライカM6の買取価格は、ウリエルの目安が～40万円、大黒屋の価格表ではM6 TTL 0.85が中古品230,000円です。M10・M11・Q3・SL3も、ウリエル・カメラのナニワ・大黒屋・カメラ買取アローズの公開価格を、上限・目安・実績の違いと日付つきで比較しました（2026年12月確認）。";
 const PATH = "/maker/leica/";
-const PAGE_DATE = "2026-12-01";
+const PAGE_DATE = "2026-12-16";
 const CHECKED = "2026年12月1日";
+const RECHECKED = "2026年12月16日";
+const TABLE_LABEL = "ウリエルと大黒屋の買取価格表は2026年12月16日、そのほかは2026年12月1日";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -24,7 +26,7 @@ const articleLd = {
   "@type": "Article",
   headline: TITLE,
   description: DESC,
-  datePublished: PAGE_DATE,
+  datePublished: "2026-12-01",
   dateModified: PAGE_DATE,
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
@@ -43,30 +45,37 @@ const SAME_MODEL_ROWS: PublishedPriceRow[] = [
   { company: "ウリエル", href: "/kaitori/uriel/", item: "Leica Q3", kind: "買取相場（目安・上限側）", value: "～80万円", date: "日付の記載なし" },
   { company: "カメラのナニワ", href: "/kaitori/naniwa/", item: "Leica ライカ 35578 Q3", kind: "参考買取価格（買取上限価格・税込）", value: "528,000円", date: "日付の記載なし（相場は日々変動と注記）" },
   { company: "大黒屋", href: "/kaitori/daikokuya/", item: "ライカ コンパクトデジタルカメラ Q3 19081 ブラック 中古品", kind: "買取実績（買取参考価格）", value: "650,000円", date: "2026年11月24日" },
-  { company: "大黒屋", href: "/kaitori/daikokuya/", item: "LEICA Q3（買取価格表）", kind: "中古品価格（中古品買取参考価格）", value: "550,000円", date: "価格表の更新日 2026年11月28日" },
-  { company: "大黒屋", href: "/kaitori/daikokuya/", item: "LEICA Q3 43（買取価格表）", kind: "中古品価格（中古品買取参考価格）", value: "785,000円", date: "価格表の更新日 2026年11月28日" },
+  { company: "大黒屋", href: "/kaitori/daikokuya/", item: "LEICA Q3（買取価格表）", kind: "中古品価格（中古品買取参考価格）", value: "480,000円", date: "価格表の更新日 2026年12月13日" },
+  { company: "大黒屋", href: "/kaitori/daikokuya/", item: "LEICA Q3 43（買取価格表）", kind: "中古品価格（中古品買取参考価格）", value: "683,000円", date: "価格表の更新日 2026年12月13日" },
   { company: "ウリエル", href: "/kaitori/uriel/", item: "Leica Q2", kind: "買取相場（目安・上限側）", value: "～35万円", date: "日付の記載なし" },
   { company: "カメラのナニワ", href: "/kaitori/naniwa/", item: "Leica Q2", kind: "参考買取価格（買取上限価格・税込）", value: "284,000円", date: "日付の記載なし（相場は日々変動と注記）" },
   { company: "大黒屋", href: "/kaitori/daikokuya/", item: "ライカ デジタルカメラ Q2 SUMMILUX 1:1.7 28mm ASPH 中古品", kind: "買取実績（買取参考価格）", value: "300,000円", date: "2025年12月14日" },
   { company: "ウリエル", href: "/kaitori/uriel/", item: "Leica M11", kind: "買取相場（目安・上限側）", value: "～85万円", date: "日付の記載なし" },
   { company: "カメラのナニワ", href: "/kaitori/naniwa/", item: "Leica M11 ブラック･ペイント 20202", kind: "参考買取価格（買取上限価格・税込）", value: "629,000円", date: "日付の記載なし（相場は日々変動と注記）" },
   { company: "ウリエル", href: "/kaitori/uriel/", item: "Leica M10-P", kind: "買取相場（目安・上限側）", value: "～65万円", date: "日付の記載なし" },
+  { company: "大黒屋", href: "/kaitori/daikokuya/", item: "M10 ブラッククローム ボディ（買取価格表）", kind: "中古品価格（中古品買取参考価格）", value: "550,000円", date: "価格表の更新日 2026年12月13日" },
   { company: "大黒屋", href: "/kaitori/daikokuya/", item: "M10-P ブラッククローム 中古品", kind: "買取実績（買取参考価格）", value: "550,000円", date: "2025年12月3日" },
   { company: "ウリエル", href: "/kaitori/uriel/", item: "Leica SL3", kind: "買取相場（目安・上限側）", value: "～80万円", date: "日付の記載なし" },
   { company: "カメラのナニワ", href: "/kaitori/naniwa/", item: "Leica 10608 SL3", kind: "参考買取価格（買取上限価格・税込）", value: "529,000円", date: "日付の記載なし（相場は日々変動と注記）" },
+  { company: "大黒屋", href: "/kaitori/daikokuya/", item: "SL3 ボディ 10608（買取価格表）", kind: "中古品価格（中古品買取参考価格）", value: "585,000円", date: "価格表の更新日 2026年12月13日" },
+];
+
+const M6_ROWS: PublishedPriceRow[] = [
+  { company: "ウリエル", href: "/kaitori/uriel/", item: "Leica M6", kind: "買取相場（目安・上限側）", value: "～40万円", date: "日付の記載なし" },
+  { company: "大黒屋", href: "/kaitori/daikokuya/", item: "M6 TTL 0.85HM ブラック（買取価格表）", kind: "中古品価格（中古品買取参考価格）", value: "230,000円", date: "価格表の更新日 2026年12月13日" },
+  { company: "大黒屋", href: "/kaitori/daikokuya/", item: "ライカ フィルムカメラ M6 Classic ブラッククローム 10404 中古品", kind: "買取実績（買取参考価格）", value: "252,000円", date: "2026年2月7日" },
+  { company: "カメラのナニワ", href: "/kaitori/naniwa/", item: "Leica M6TTL0.85 LHSA 10479", kind: "参考買取価格（買取上限価格・税込）", value: "670,000円", date: "日付の記載なし（相場は日々変動と注記）" },
+  { company: "カメラ買取アローズ", href: "/kaitori/arrows/", item: "ライカ M6 Titan", kind: "買取上限価格", value: "175,000円", date: "日付の記載なし" },
 ];
 
 const FILM_ROWS: PublishedPriceRow[] = [
   { company: "ウリエル", href: "/kaitori/uriel/", item: "Leica MP", kind: "買取相場（目安・上限側）", value: "～50万円", date: "日付の記載なし" },
-  { company: "ウリエル", href: "/kaitori/uriel/", item: "Leica M6", kind: "買取相場（目安・上限側）", value: "～40万円", date: "日付の記載なし" },
   { company: "ウリエル", href: "/kaitori/uriel/", item: "Leica M3", kind: "買取相場（目安・上限側）", value: "～30万円", date: "日付の記載なし" },
-  { company: "大黒屋", href: "/kaitori/daikokuya/", item: "ライカ フィルムカメラ M6 Classic ブラッククローム 10404 中古品", kind: "買取実績（買取参考価格）", value: "252,000円", date: "2026年2月7日" },
   { company: "大黒屋", href: "/kaitori/daikokuya/", item: "ライカ フィルムカメラ M4 シルバークローム 1969年製 中古品", kind: "買取実績（買取参考価格）", value: "70,000円", date: "2026年2月9日" },
   { company: "大黒屋", href: "/kaitori/daikokuya/", item: "M4 ボディ シルバークローム 中古品", kind: "買取実績（買取参考価格）", value: "100,000円", date: "2025年12月1日" },
-  { company: "カメラのナニワ", href: "/kaitori/naniwa/", item: "Leica M6TTL0.85 LHSA 10479", kind: "参考買取価格（買取上限価格・税込）", value: "670,000円", date: "日付の記載なし（相場は日々変動と注記）" },
   { company: "カメラ買取アローズ", href: "/kaitori/arrows/", item: "ライカM4 オリジナルブラックペイント", kind: "買取上限価格", value: "250,000円", date: "日付の記載なし" },
-  { company: "カメラ買取アローズ", href: "/kaitori/arrows/", item: "ライカ M6 Titan", kind: "買取上限価格", value: "175,000円", date: "日付の記載なし" },
   { company: "カメラ買取アローズ", href: "/kaitori/arrows/", item: "ライカM7 シルバー", kind: "買取上限価格", value: "155,899円", date: "日付の記載なし" },
+  { company: "大黒屋", href: "/kaitori/daikokuya/", item: "M-A(Typ127) ブラッククローム（買取価格表）", kind: "中古品価格（中古品買取参考価格）", value: "350,000円", date: "価格表の更新日 2026年12月13日" },
 ];
 
 export default function LeicaPage() {
@@ -77,9 +86,9 @@ export default function LeicaPage() {
       <CategoryHub
         cat={maker}
         kicker="LEICA"
-        h1="ライカ（Leica）のカメラ買取｜同じ機種の公開価格を4社で並べて読む"
+        h1="ライカの買取価格｜M6・M10・M11・Q3の公開価格を4社で比較"
         updated={PAGE_DATE}
-        intro={`ライカは、同じ「Q3」「M11」でも、公開されている金額が社によって大きく違って見えます。理由の多くは、値の種類（上限価格・目安・実際の買取実績）と、その日付・個体の状態が違うことにあります。本ページでは、ウリエル・カメラのナニワ・大黒屋・カメラ買取アローズの4社が公式サイトに載せているライカのボディの金額を${CHECKED}に確認し、同じ機種で並べました。当サイトが相場を算出したものではありません。ライカMマウントのレンズについては、ライカMマウントのレンズ買取ページで扱っています。`}
+        intro={`ライカは、同じ「Q3」「M11」でも、公開されている金額が社によって大きく違って見えます。理由の多くは、値の種類（上限価格・目安・実際の買取実績）と、その日付・個体の状態が違うことにあります。本ページでは、ウリエル・カメラのナニワ・大黒屋・カメラ買取アローズの4社が公式サイトに載せているライカのボディの金額を確認し、同じ機種で並べました（確認日は各表に記載）。当サイトが相場を算出したものではありません。ライカMマウントのレンズについては、ライカMマウントのレンズ買取ページで扱っています。`}
         points={[
           {
             t: "品番（5桁の番号・Typ）を箱と保証書から控える",
@@ -105,7 +114,7 @@ export default function LeicaPage() {
           },
           {
             t: "大黒屋の価格表は「お問い合わせ」の行が多い",
-            d: "大黒屋のライカ買取価格表（更新日 2026年11月28日）には D-LUX 8・Q2 などの行がありますが、確認した時点では大半の欄が「お問い合わせ」で、金額が載っていたのは中古品価格の LEICA Q3（550,000円）・LEICA Q3 43（785,000円）・LEICA Q2 モノクローム（380,000円）などに限られていました。価格表の注記には、動作不良・目立つ傷・レンズ内のカビやくもりは減額対象とあります。大黒屋は同じページで、店舗へ連絡すれば状態を確認して実際の買取額に近い価格を伝えると案内しています。",
+            d: "大黒屋のライカ買取価格表（更新日 2026年12月13日）は、大半の欄が「お問い合わせ」です。ボディで金額が載っていたのは、中古品価格の LEICA Q3（480,000円）・LEICA Q3 43（683,000円）・LEICA Q2 モノクローム（380,000円）・SL3（585,000円）・M10 ブラッククローム（550,000円）・M6 TTL 0.85HM ブラック（230,000円）・M-A ブラッククローム（350,000円）の7機種でした（2026年12月16日確認）。Q3は、11月28日更新の価格表では550,000円で、約2週間で70,000円下がっています。価格表の注記には、動作不良・目立つ傷・レンズ内のカビやくもりは減額対象とあります。大黒屋は同じページで、店舗へ連絡すれば状態を確認して実際の買取額に近い価格を伝えると案内しています。",
           },
           {
             t: "高額になりやすいため本人確認の条件を先に見る",
@@ -117,6 +126,14 @@ export default function LeicaPage() {
           },
         ]}
         faqs={[
+          {
+            q: "ライカM6の買取価格はいくらですか？",
+            a: "ウリエルの目安は～40万円、大黒屋の買取価格表では M6 TTL 0.85HM ブラックの中古品が230,000円です（2026年12月16日確認）。大黒屋の買取実績には、M6 Classic ブラッククロームの252,000円（2026年2月7日）もあります。M6は、通常のM6（Classic）、M6 TTL、限定モデルで金額が変わるため、モデル名とファインダー倍率を控えてから見積もりを依頼してください。",
+          },
+          {
+            q: "ライカM10の買取価格はいくらですか？",
+            a: "大黒屋の買取価格表では、M10 ブラッククロームの中古品が550,000円です。M10-P はウリエルの目安が～65万円です（いずれも2026年12月16日確認）。M10-R・M10-D・M10 モノクロームは大黒屋の価格表に行がありますが、金額は「お問い合わせ」でした。",
+          },
           {
             q: "ライカの買取相場はいくらですか？",
             a: "当サイトでは相場を算出していません。各社の公開値の例として、Q3はウリエルの目安が～80万円、カメラのナニワの買取上限価格が528,000円（35578 Q3）、大黒屋の買取実績が650,000円（2026年11月24日）でした（2026年12月1日確認）。値の種類と日付が違うため、この差をそのまま「どこが高い」とは読めません。同じ情報で2〜3社に見積もりを依頼して比べてください。",
@@ -147,8 +164,9 @@ export default function LeicaPage() {
         ]}
       >
         <div className="mt-6 max-w-3xl border-l-4 border-vermilion bg-chalk-card px-5 py-4">
-          <p className="text-sm leading-loose text-steel-800">
-            ライカのボディの金額は、掲載社のうちウリエル（目安）・カメラのナニワ（買取上限価格）・大黒屋（買取実績）・カメラ買取アローズ（買取上限価格）が公式サイトに載せています（{CHECKED}確認）。同じQ3でも、ウリエル ～80万円・ナニワ 528,000円・大黒屋 650,000円（2026年11月24日の実績）と並びますが、値の種類と日付が違うため、差がそのまま業者の差を表すわけではありません。
+          <h2 className="font-display text-base text-steel-900 md:text-lg">ライカM6は、ウリエルの目安が～40万円、大黒屋の中古品価格が230,000円（M6 TTL 0.85）です</h2>
+          <p className="mt-3 text-sm leading-loose text-steel-800">
+            M10は大黒屋の中古品価格が550,000円、M11はウリエルの目安が～85万円、Q3はウリエルの目安が～80万円、大黒屋の中古品価格が480,000円です（{RECHECKED}確認）。目安は条件のよい場合の上限側の金額で、大黒屋の価格表は中古品の参考価格です。値の種類が違うため、差がそのまま業者の差を表すわけではありません。カメラのナニワとカメラ買取アローズの上限価格も、下の表で比べられます。
           </p>
           <p className="mt-2 text-sm leading-loose text-steel-800">
             売る前に、元箱・保証書の品番（5桁の番号やTyp）と仕上げ（ブラックペイント・シルバークローム等）を控え、ボディとレンズを分けて書き出してから、同じ情報で2〜3社に見積もりを依頼するのが基本です。
@@ -156,20 +174,28 @@ export default function LeicaPage() {
         </div>
 
         <section className="mt-12">
+          <h2 className="section-title mb-2">ライカM6の買取価格（4社の公開価格）</h2>
+          <p className="mb-5 max-w-3xl text-sm leading-loose text-steel-600">
+            M6は、同じ名前でも通常のM6（Classic）、ストロボのTTL調光に対応したM6 TTL、チタン外装や記念モデルで別の商品として扱われます。箱や保証書で品番を確かめ、TTLの場合は0.72・0.85などのファインダー倍率も控えておくと、見積もりを比べやすくなります。
+          </p>
+          <PublishedPrices rows={M6_ROWS} checkedLabel={TABLE_LABEL} />
+        </section>
+
+        <section className="mt-12">
           <h2 className="section-title mb-2">同じ機種が複数社に載っているライカ（デジタル）</h2>
           <p className="mb-5 max-w-3xl text-sm leading-loose text-steel-600">
-            4社の公式ページで、同じ機種名が2社以上に載っていたものを並べました（Q3・Q2・M11・M10-P・SL3）。大黒屋は買取実績と買取価格表（更新日 2026年11月28日）の両方に Q3 があるため、両方を載せています。ウリエルの表にある「Leica M10-」の行は、公式の表記のままでは機種が特定できないため載せていません。
+            4社の公式ページで、同じ機種名が2社以上に載っていたものを並べました（Q3・Q2・M11・M10・SL3）。大黒屋は買取実績と買取価格表（更新日 2026年12月13日）の両方に Q3 があるため、両方を載せています。ウリエルの表にある「Leica M10-」の行は、公式の表記のままでは機種が特定できないため載せていません。
           </p>
-          <PublishedPrices rows={SAME_MODEL_ROWS} checkedLabel={CHECKED} />
+          <PublishedPrices rows={SAME_MODEL_ROWS} checkedLabel={TABLE_LABEL} />
         </section>
 
         <section className="mt-12">
-          <h2 className="section-title mb-2">フィルムのM型で公開されている金額</h2>
-          <PublishedPrices rows={FILM_ROWS} checkedLabel={CHECKED} />
+          <h2 className="section-title mb-2">M6以外のフィルムM型で公開されている金額</h2>
+          <PublishedPrices rows={FILM_ROWS} checkedLabel={TABLE_LABEL} />
         </section>
 
         <section className="mt-12">
-          <h2 className="section-title mb-4">出典（{CHECKED}確認）</h2>
+          <h2 className="section-title mb-4">出典（{TABLE_LABEL}に確認）</h2>
           <ul className="space-y-2 text-[13px] leading-loose text-steel-700">
             {SRC.map((s) => (
               <li key={s.url}>
