@@ -250,7 +250,8 @@ const LINKS = [
     "href": "/guide/lens-souba/",
     "t": "交換レンズの買取相場",
     "d": "3社の公開価格を同じレンズで比較"
-  }
+  },
+  {"href": "/guide/multi-coat-lens/", "t": "マルチコートとは", "d": "反射を減らす膜の仕組みと歴史"}
 ];
 
 const FAQS = [

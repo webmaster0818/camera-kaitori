@@ -108,6 +108,8 @@ export default function OldLensPage() {
         { href: "/mount/micro-four-thirds/", label: "マイクロフォーサーズのレンズ買取", desc: "フォーサーズとの違いと電子接点" },
         { href: "/mount/f-mount/", label: "ニコンFマウントのレンズ買取", desc: "一眼レフ用バヨネットの仕様の幅" },
         { href: "/broken/lens-kabi/", label: "カビ・くもりのあるレンズの売却", desc: "カビの確認方法と申告・梱包の注意" },
+        { href: "/guide/tessar/", label: "テッサーとは", desc: "3群4枚の構成とトリプレットとの違い" },
+        { href: "/guide/multi-coat-lens/", label: "マルチコートとは", desc: "反射を減らす膜の仕組みと歴史" },
       ]}
     >
       <div className="mt-6 max-w-3xl border-l-4 border-vermilion bg-chalk-card px-5 py-4">

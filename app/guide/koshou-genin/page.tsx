@@ -175,7 +175,8 @@ const LINKS = [
     "href": "/guide/shuuri-hiyou/",
     "t": "カメラ・レンズの修理費用",
     "d": "シグマの公開料金の集計と見積もり"
-  }
+  },
+  {"href": "/guide/chindoushiki-lens/", "t": "沈胴式レンズとは", "d": "収納の仕組みと動作の確認点"}
 ];
 
 const FAQS = [

@@ -258,7 +258,8 @@ const LINKS = [
     "href": "/guide/hikyumen-lens/",
     "t": "非球面レンズとは",
     "d": "収差を補正する仕組みと製法"
-  }
+  },
+  {"href": "/guide/double-gauss/", "t": "ダブルガウスとは", "d": "絞りをはさんだ対称形の構成"}
 ];
 
 const FAQS = [

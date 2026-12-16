@@ -242,7 +242,11 @@ const LINKS = [
     "t": "ステレオカメラとは",
     "d": "立体に写る仕組みと3D撮影レンズ3本の仕様"
   },
-  {"href": "/guide/hotaruishi-lens/", "t": "蛍石レンズとは", "d": "EDガラスとの違いと扱い方"}
+  {"href": "/guide/hotaruishi-lens/", "t": "蛍石レンズとは", "d": "EDガラスとの違いと扱い方"},
+  {"href": "/guide/tessar/", "t": "テッサーとは", "d": "3群4枚の構成とトリプレットとの違い"},
+  {"href": "/guide/triplet-lens/", "t": "トリプレットレンズとは", "d": "3枚構成の仕組みと長所・短所"},
+  {"href": "/guide/double-gauss/", "t": "ダブルガウスとは", "d": "絞りをはさんだ対称形の構成"},
+  {"href": "/guide/chindoushiki-lens/", "t": "沈胴式レンズとは", "d": "収納の仕組みと動作の確認点"}
 ];
 
 const FAQS = [
