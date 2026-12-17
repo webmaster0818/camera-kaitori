@@ -6,10 +6,11 @@ import PublishedPrices, { PublishedPriceRow } from "@/components/PublishedPrices
 import { fmt, formatChecked, getCompany } from "@/lib/companies";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
-const TITLE = "GoPro（ゴープロ）の買取｜アクションカムを対象に明記する掲載社と公開価格・売る前の出荷時リセット【2026年12月確認】";
+const TITLE = "GoPro（ゴープロ）を売る前にやること5つと買取店4社｜リセット手順・公開価格【2026年12月】";
 const DESC =
-  "GoPro（ゴープロ）を売る前に、出荷時リセットでデバイス接続とGoProサブスクリプションの登録を解除する手順（GoPro公式の取扱説明書）と、アクションカムを対象に明記する掲載社（カメラのナニワ・カメラ買取アローズ・ラクウル）、カメラのナニワが公開している買取上限価格を2026年12月1日に確認して掲載しています。";
+  "GoPro（ゴープロ）を売る前にやることは、SDカードの取り出し、出荷時リセット、アプリの登録の確認、付属品と型番の準備、見積もりの比較の5つです。GoPro公式の取扱説明書にもとづくリセット手順と、買取店4社の受付条件、カメラのナニワの上限価格を掲載しています。";
 const PATH = "/digital/video-camera/gopro/";
+const MODIFIED = "2026-12-17";
 const PAGE_DATE = "2026-12-01";
 const CHECKED = "2026年12月1日";
 
@@ -25,7 +26,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: PAGE_DATE,
-  dateModified: PAGE_DATE,
+  dateModified: MODIFIED,
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -52,8 +53,20 @@ const PRICE_ROWS: PublishedPriceRow[] = [
   { company: "カメラ買取アローズ", href: "/kaitori/arrows/", item: "GoPro HERO7 Blackなど5点", kind: "買取実績（複数点の合計）", value: "29,800円", date: "日付の記載なし" },
 ];
 
+const BEFORE_SELL: string[][] = [
+  ["映像を保存し、SDカードを抜く", "出荷時リセットをしても、SDカードの映像は消えません。カードは自分で保管します。"],
+  ["出荷時リセットをする", "設定が元に戻り、スマホなどとの接続と、GoProサブスクリプションの登録が解除されます。ラクウル（ソフマップ）は、初期化ができないものを買取不可としています。"],
+  ["スマホのアプリ側の登録を見直す", "本体を手放した後にアプリに残っている接続先を確認します。"],
+  ["付属品を揃え、型番を控える", "純正バッテリー・充電ケーブル・マウント・防水ハウジングを集め、「HERO9 BLACK」のように箱や本体の表記を書き写します。"],
+  ["2〜3社に同じ情報で見積もりを依頼する", "返送料は社によって違います。断る場合の費用も、下の表で確認してから送ります。"],
+];
+
 export default function GoProPage() {
   const faqs = [
+    {
+      q: "電源が入らないGoProでも売れますか？",
+      a: `社によって扱いが分かれます。カメラの買取屋さんは、カメラ全般について「壊れていても査定OK」と公式サイトに記載しています（${formatChecked(getCompany("camera-kaitoriyasan").confirmed_date)}確認）。ラクウル（ソフマップ）は、初期化ができないものを買取不可としています（${formatChecked(getCompany("rakuuru").confirmed_date)}確認）。電源が入らず初期化できない場合は、送る前に症状を伝えて確認してください。`,
+    },
     {
       q: "GoProはどこで買取してもらえますか？",
       a: "当サイト掲載社のうち、カメラのナニワ（ドローン・アクションカムの買取ページ、無料WEB査定のメーカー選択に「ゴープロ(GoPro)」）、カメラ買取アローズ（買取商品一覧の「アクションカム」に「GoPro(ゴープロ)」）、ラクウル（ソフマップ）（「アクションカメラ」のカテゴリ）が、公式サイトにGoProまたはアクションカメラの記載をしています。カメラの買取屋さんもGoProの買取実績ページを設けています（確認日は本ページの表に記載）。",
@@ -91,10 +104,10 @@ export default function GoProPage() {
       <article className="mx-auto max-w-site px-4 py-10 md:py-14">
         <p className="kicker mb-3">GOPRO / ACTION CAM</p>
         <h1 className="max-w-4xl font-display text-2xl leading-relaxed text-steel-900 md:text-3xl md:leading-relaxed">
-          GoPro（ゴープロ）の買取｜アクションカムを対象に明記する掲載社と、売る前の出荷時リセット
+          GoPro（ゴープロ）を売る前にやること5つと、買取店4社の受付条件・公開価格
         </h1>
         <p className="mt-3 text-xs text-steel-500">
-          更新日: <time dateTime={PAGE_DATE}>{formatChecked(PAGE_DATE)}</time>
+          更新日: <time dateTime={MODIFIED}>{formatChecked(MODIFIED)}</time>
         </p>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
           GoProは、スマートフォンのアプリやGoProのサブスクリプションと結び付けて使えるカメラです。そのため、売る前には本体を初期化するだけでなく、接続や登録の解除までを済ませておくと安心です。本ページでは、GoPro公式の取扱説明書のリセット手順と、当サイト掲載社のうちGoProやアクションカメラを公式サイトに明記している社、カメラのナニワが公開している買取上限価格を{CHECKED}に確認してまとめました。当サイトが相場を算出したものではありません。
@@ -104,6 +117,7 @@ export default function GoProPage() {
           <h2 className="font-display text-lg text-steel-900">GoProを売るときの要点</h2>
           <ul className="mt-4 space-y-3">
             {[
+              "売る前にやることは5つです。映像を保存してSDカードを抜く、出荷時リセットをする、アプリ側の登録を見直す、付属品と型番を揃える、2〜3社に見積もりを依頼する、の順に進めます。",
               "掲載社のうち、カメラのナニワ・カメラ買取アローズ・ラクウル（ソフマップ）が、公式サイトにGoProまたはアクションカメラを買取の対象として載せています。カメラの買取屋さんもGoProの買取実績ページを設けています。",
               "金額を公開しているのはカメラのナニワで、ゴープロ MAX が10,000円、HERO9 BLACK が5,300円（いずれも買取上限価格・税込、2026年12月1日確認）。上限の値で、状態・付属品で下がります。",
               "GoPro公式の取扱説明書（MAX2）では、「出荷時リセット」で設定の復元・すべてのデバイス接続のクリア・GoProサブスクリプションからの登録解除が行われ、SDカードの中身は消えないと説明しています。SDカードは抜いてから送ります。",
@@ -115,6 +129,32 @@ export default function GoProPage() {
               </li>
             ))}
           </ul>
+        </section>
+
+        <section className="mt-14">
+          <h2 className="section-title mb-2">GoProを売る前にやること5つ</h2>
+          <p className="mb-5 max-w-3xl text-sm leading-loose text-steel-600">
+            上から順に進めると、映像の消し忘れと、初期化の不足による買取不可を避けられます。
+          </p>
+          <div className="overflow-x-auto border border-chalk-line">
+            <table className="spec-table">
+              <thead>
+                <tr><th>順番</th><th>やること</th><th>理由と注意</th></tr>
+              </thead>
+              <tbody>
+                {BEFORE_SELL.map((r, i) => (
+                  <tr key={r[0]}>
+                    <th>{i + 1}</th>
+                    <td className="text-[13px]">{r[0]}</td>
+                    <td className="text-[13px]">{r[1]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-2 text-xs leading-loose text-steel-500">
+            ※ 1と2はGoPro公式の取扱説明書（MAX2・{CHECKED}確認）、買取不可の条件はラクウル（{formatChecked(getCompany("rakuuru").confirmed_date)}確認）の公式サイトに基づきます。操作の詳細は「売る前のリセット」に記載しています。
+          </p>
         </section>
 
         <section className="mt-14">

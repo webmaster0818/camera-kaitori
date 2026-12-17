@@ -3,13 +3,14 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd, { faqPageLd } from "@/components/JsonLd";
 import PublishedPrices, { PublishedPriceRow } from "@/components/PublishedPrices";
-import { formatChecked } from "@/lib/companies";
+import { fmt, formatChecked, getCompany } from "@/lib/companies";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
-const TITLE = "天体望遠鏡の買取｜買取実績26件を鏡筒・赤道儀・パーツ・天体カメラ別に集計【2026年12月3日確認】";
+const TITLE = "天体望遠鏡・アイピースの買取｜実績26件を鏡筒・赤道儀・パーツ別に集計、部品だけの価格も【2026年12月】";
 const DESC =
-  "天体望遠鏡の買取実績26件（2026年7月27日〜11月19日）を、鏡筒・本体、赤道儀、パーツ、天体撮影用カメラに分けて集計しました（2026年12月3日確認）。メーカー別の目安との違い、カビ・動作不良・付属品の扱い、宅配で送るときの梱包も公式の記載で確認しています。";
+  "天体望遠鏡は、アイピースや赤道儀だけでも買取実績があります。買取実績26件（2026年7月27日〜11月19日）を、鏡筒・本体、赤道儀、パーツ、天体撮影用カメラに分けて集計しました（2026年12月3日確認）。メーカー別の目安との違い、カビ・動作不良・付属品の扱い、宅配で送るときの梱包も公式の記載で確認しています。";
 const PATH = "/guide/tentai-bouenkyou/";
+const MODIFIED = "2026-12-17";
 const PAGE_DATE = "2026-12-03";
 const CHECKED = "2026年12月3日";
 
@@ -25,7 +26,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: PAGE_DATE,
-  dateModified: PAGE_DATE,
+  dateModified: MODIFIED,
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -107,6 +108,7 @@ const STEPS_7 = [
 ];
 
 const SUMMARY = [
+  "アイピースだけの買取実績もあり、タカハシ LE-12.5 は2,500円でした。倍率を上げるバローレンズ（テレビュー 2x BARLOW）は3,000円で、どちらも高く売れるドットコムの2026年11月14日の実績です。",
   "買取実績26件のうち、鏡筒・本体8件の中央値は70,500円（7,000〜300,000円）、三脚付きなどの赤道儀4件は85,000円（38,000〜150,000円）でした。架台だけでも鏡筒と同じ水準の金額が付いた例があります。",
   "レデューサー・アイピース・ピラー脚などのパーツ8件は、中央値10,000円ですが、2,000〜65,000円と開きがあります。商品名に同じ「QE 0.72X」を含むレデューサーでも、645用は13,000円、FSQ-106ED用は65,000円でした。",
   "天体撮影用カメラ6件は中央値168,750円（100,000〜270,000円）で、4区分の中で最も高い水準でした。望遠鏡と一緒に手放す場合は、カメラを分けて型番を申告します。",
@@ -118,6 +120,21 @@ const LINKS = [
   {"href": "/guide/sankyaku/", "t": "三脚の買取", "d": "ジッツオ・マンフロットの買取実績の集計"},
   {"href": "/broken/lens-kabi/", "t": "カビ・くもりのあるレンズの売却", "d": "症状の見分け方と申告方法"},
   {"href": "/kaitori/oikura/", "t": "おいくらの仕組みと利用条件", "d": "一括査定の流れと運営会社"},
+];
+
+/** 上のパーツの実績8件のうち、部品の種類がわかるものを整理（ピラー脚を除く7件） */
+const PARTS: string[][] = [
+  ["アイピース（接眼レンズ）", "タカハシ LE-12.5：2,500円", "メーカー、シリーズ名、焦点距離、本数、差し込み部の径"],
+  ["バローレンズ", "テレビュー 2x BARLOW：3,000円", "メーカー、倍率"],
+  ["エクステンダー", "タカハシ EXQ-1.6x：10,000円", "型番、対応する鏡筒"],
+  ["レデューサー", "タカハシ QE 0.72X（645用）：13,000円／FSQ-106ED用：65,000円", "型番、対応する鏡筒、元箱の有無"],
+  ["フラットナー", "タカハシ FS-60C用：2,000円", "型番、対応する鏡筒"],
+  ["電動フォーカサー", "タカハシ β-SGR 180FL（アダプター付き）：35,000円", "型番、動作の有無、アダプターの有無"],
+];
+
+const ACCEPT: string[][] = [
+  ["camera-takakuureru", "買取対象品目に「天体望遠鏡」。専用の買取ページあり", "「壊れている商品でも買取できる可能性があります」（カメラ全般の案内）"],
+  ["rakuuru", "買取アイテム検索に「双眼鏡・天体望遠鏡・光学機器」", "「レンズ内にカビ、バルサム切れが確認できるもの」は買取不可（カメラのページの案内）"],
 ];
 
 const FAQS = [
@@ -142,10 +159,10 @@ export default function GuideTentaiBouenkyouPage() {
       <article className="mx-auto max-w-site px-4 py-10 md:py-14">
         <p className="kicker mb-3">TELESCOPE</p>
         <h1 className="max-w-4xl font-display text-2xl leading-relaxed text-steel-900 md:text-3xl md:leading-relaxed">
-          天体望遠鏡の買取｜買取実績26件の集計で、鏡筒・赤道儀・パーツ・天体カメラの金額の違いを確認する
+          天体望遠鏡・アイピースの買取｜買取実績26件で見る鏡筒・赤道儀・パーツ・天体カメラの金額の違い
         </h1>
         <p className="mt-3 text-xs text-steel-500">
-          更新日: <time dateTime={PAGE_DATE}>{formatChecked(PAGE_DATE)}</time>
+          更新日: <time dateTime={MODIFIED}>{formatChecked(MODIFIED)}</time>
         </p>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
           当サイトは、天体望遠鏡の買取相場を独自に推定していません。本ページでは、株式会社マーケットエンタープライズが運営する高く売れるドットコムとカメラ高く売れるドットコムに載っている買取実績26件を4つに分けて集計し、おいくら加盟店の実績と、公開されている目安を並べてご説明します。
@@ -204,6 +221,62 @@ export default function GuideTentaiBouenkyouPage() {
         <section className="mt-14">
           <h2 className="section-title mb-2">{"パーツの買取実績（8件）"}</h2>
           <PublishedPrices rows={ROWS_3} checkedLabel={CHECKED} />
+        </section>
+
+        <section className="mt-14">
+          <h2 className="section-title mb-2">アイピース・レデューサーなど、部品だけを売る場合</h2>
+          <p className="mb-5 max-w-3xl text-sm leading-loose text-steel-600">
+            上の8件を部品の種類で分けると、アイピースとバローレンズは2,500〜3,000円、写真撮影用のレデューサーと電動フォーカサーは1万円を超えています。アイピースは1本ごとにメーカー名・焦点距離（LE-12.5 など）を書き出し、本数を伝えて見積もりを依頼します。
+          </p>
+          <div className="overflow-x-auto border border-chalk-line">
+            <table className="spec-table">
+              <thead>
+                <tr><th>部品の種類</th><th>買取実績</th><th>見積もりで伝えること</th></tr>
+              </thead>
+              <tbody>
+                {PARTS.map((r) => (
+                  <tr key={r[0]}>
+                    <th className="text-[13px]">{r[0]}</th>
+                    <td className="text-[13px]">{r[1]}</td>
+                    <td className="text-[13px]">{r[2]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-2 text-xs leading-loose text-steel-500">※ 金額は高く売れるドットコムの買取実績（{CHECKED}確認）で、各1〜2件です。状態や時期で変わります。伝えることの列は当サイトの整理です。</p>
+        </section>
+
+        <section className="mt-14">
+          <h2 className="section-title mb-2">天体望遠鏡を買取対象に載せている掲載社</h2>
+          <p className="mb-5 max-w-3xl text-sm leading-loose text-steel-600">
+            当サイトの掲載社のうち、公式サイトの買取品目に「天体望遠鏡」と書いている2社です。断った場合の返送料も比べておきます。
+          </p>
+          <div className="overflow-x-auto border border-chalk-line">
+            <table className="spec-table">
+              <thead>
+                <tr><th>掲載社</th><th>公式の記載</th><th>カビ・故障の扱い</th><th>キャンセル時の返送料</th><th>確認日</th></tr>
+              </thead>
+              <tbody>
+                {ACCEPT.map((r) => {
+                  const c = getCompany(r[0]);
+                  return (
+                    <tr key={r[0]}>
+                      <th className="text-[13px]">
+                        <Link href={`/kaitori/${c.slug}/`} className="underline underline-offset-4 hover:text-vermilion">{c.name}</Link>
+                      </th>
+                      {r.slice(1).map((v, i) => (
+                        <td key={i} className="text-[13px]">{v}</td>
+                      ))}
+                      <td className="text-[13px]">{fmt(c.hiyou.hensou)}</td>
+                      <td className="text-[13px]">{formatChecked(c.confirmed_date)}</td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-2 text-xs leading-loose text-steel-500">※ 表にない掲載社が天体望遠鏡を受け付けないという意味ではありません。各社の公式サイトの記載に基づきます。</p>
         </section>
 
         <section className="mt-14">

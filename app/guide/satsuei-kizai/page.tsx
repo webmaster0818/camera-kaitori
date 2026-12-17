@@ -3,13 +3,14 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd, { faqPageLd } from "@/components/JsonLd";
 import PublishedPrices, { PublishedPriceRow } from "@/components/PublishedPrices";
-import { formatChecked } from "@/lib/companies";
+import { fmt, formatChecked, getCompany } from "@/lib/companies";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
-const TITLE = "撮影機材の買取｜ストロボ・ジンバル・業務用ビデオの実績31件を種類別に集計【2026年12月4日確認】";
+const TITLE = "ストロボ・ジンバル・撮影機材の買取｜実績31件の金額と、受付する6社の条件【2026年12月】";
 const DESC =
-  "スタジオや動画の撮影機材を売る前に、高く売れるドットコムとカメラ高く売れるドットコムの実績31件を、ストロボ本体9件・周辺3件・ジンバル5件・照明など4件・業務用ビデオカメラ10件に分けて集計しました。付属品、通電時間、法人の書類も確認しています。";
+  "ストロボの買取実績は9件で1,000〜74,000円、ジンバルは5件で5,000〜47,000円でした。照明・業務用ビデオカメラを含む実績31件を種類別に集計し、買取対象に載せている6社の故障品の扱いと返送料を比べました（2026年12月4日集計）。";
 const PATH = "/guide/satsuei-kizai/";
+const MODIFIED = "2026-12-17";
 const PAGE_DATE = "2026-12-04";
 const CHECKED = "2026年12月4日";
 
@@ -25,7 +26,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: PAGE_DATE,
-  dateModified: PAGE_DATE,
+  dateModified: MODIFIED,
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -109,6 +110,7 @@ const STEPS = [
 ];
 
 const SUMMARY = [
+  "ストロボだけ、ジンバルだけでも売れます。ストロボは Profoto B10 Plus の74,000円、ジンバルは DJI RS 5 Combo の47,000円が、今回の実績で最も高い金額でした。",
   "種類別の中央値は、業務用ビデオカメラ10件が100,000円（3,500〜258,000円）、ストロボ本体9件が17,000円（1,000〜74,000円）、ジンバル5件が10,000円（5,000〜47,000円）でした。",
   "カメラ高く売れるドットコムは単品の相場を「5,000円〜500,000円前後」としていますが、同社の撮影機材ページの実績9件はすべて業務用ビデオカメラです。高く売れるドットコムの撮影機材ページの12件にも、アクションカメラ2件・レンズ1件・コンパクトカメラ1件が含まれます。",
   "同じ型番でも差があります。Profoto A1 Air TTL-C の2件は26,000円と12,500円、DJI RS 3 Mini の2件は5,000円と7,500円でした。フォトナ HERO-24α は、ヘッドとジェネレーターのセットで8,000円です。",
@@ -124,7 +126,17 @@ const LINKS = [
   {"href": "/guide/hot-shoe/", "t": "ホットシューとは", "d": "4社の接点の仕様と古いストロボの注意点"},
 ];
 
+const ACCEPT: string[][] = [
+  ["naniwa", "カメラアクセサリー（ストロボなど）", "ジンバル・スタビライザー", "動かなくても買取や無料引取りができるものもある"],
+  ["rakuuru", "ストロボ・フラッシュ・LEDライト", "スタビライザー", "ボタンが正常に動作しない場合などは大幅な減額"],
+  ["camera-takakuureru", "撮影機材の買取ページあり（系列の高く売れるドットコムにストロボのページ）", "系列の高く売れるドットコムにスタビライザーのページ", "軽度の故障なら値段が付く可能性がある"],
+  ["fujiya", "ストロボ・照明・ライティング用品", "記載を確認できず", "「故障している」ものは買取不可"],
+  ["camera-kaitoriyasan", "ストロボ・モノブロック・ソフトボックス・ライトスタンド", "記載を確認できず", "「壊れていても査定OK」"],
+  ["janpara", "フラッシュ・スピードライト", "記載を確認できず", "通常は正常に動作するもののみ"],
+];
+
 const FAQS = [
+  {"q": "ジンバルの買取価格はいくらですか？", "a": "高く売れるドットコムの実績では、DJI RS 3 Mini が5,000円と7,500円、RS 3 PRO が25,000円、RS 5 Combo が47,000円でした（2026年12月4日確認）。買取対象にジンバルまたはスタビライザーを載せている掲載社は、カメラのナニワとラクウル（ソフマップ）です。"},
   {"q": "撮影機材の買取相場はいくらですか？", "a": "種類で大きく変わります。当サイトの集計では、業務用ビデオカメラ10件の中央値が100,000円、ストロボ本体9件が17,000円、ジンバル5件が10,000円でした（2026年12月4日確認）。"},
   {"q": "ストロボだけでも売れますか？", "a": "高く売れるドットコムの実績には、Profoto B10 Plus 74,000円、Godox AD300 Pro 24,000円、Canon 600EX-RT 1,000円などがあります（2026年12月4日確認）。"},
   {"q": "発光しないストロボは買い取ってもらえますか？", "a": "カメラ高く売れるドットコムは、発光しないなどの電気系統の故障がある場合、買取価格が大幅に下がる、または買取自体が難しくなるとしています（2026年12月4日確認）。"},
@@ -146,10 +158,10 @@ export default function GuideSatsueiKizaiPage() {
       <article className="mx-auto max-w-site px-4 py-10 md:py-14">
         <p className="kicker mb-3">STUDIO EQUIPMENT</p>
         <h1 className="max-w-4xl font-display text-2xl leading-relaxed text-steel-900 md:text-3xl md:leading-relaxed">
-          撮影機材の買取｜ストロボ・ジンバル・照明・業務用ビデオカメラの実績31件の集計
+          ストロボ・ジンバル・撮影機材の買取｜実績31件の集計と、受付する6社の条件
         </h1>
         <p className="mt-3 text-xs text-steel-500">
-          更新日: <time dateTime={PAGE_DATE}>{formatChecked(PAGE_DATE)}</time>
+          更新日: <time dateTime={MODIFIED}>{formatChecked(MODIFIED)}</time>
         </p>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
           撮影機材は、ストロボ1灯から業務用ビデオカメラまで種類の幅が広く、「撮影機材の相場」を1つの数字で表すことはできません。当サイトは買取相場を独自に推定していません。株式会社マーケットエンタープライズが運営する2サイトの実績を、種類ごとに分けて集計しました。
@@ -190,6 +202,38 @@ export default function GuideSatsueiKizaiPage() {
             </table>
           </div>
           <p className="mt-2 text-xs leading-loose text-steel-500">{"※ 除いた6件は、Insta360 X5 が2件、28-300mm レンズ、IXY 10S、Z 50 のストロボ付きセット、Osmo Pocket 2 です。1つの会社の実績で、期間は2026年3月14日〜11月26日です。"}</p>
+        </section>
+
+        <section className="mt-14">
+          <h2 className="section-title mb-2">ストロボ・ジンバルを買取対象に載せている6社</h2>
+          <p className="mb-5 max-w-3xl text-sm leading-loose text-steel-600">
+            掲載社の公式サイトで、ストロボ・照明とジンバルの記載を調べました。ジンバルは「スタビライザー」の名前で載っていることがあります。
+          </p>
+          <div className="overflow-x-auto border border-chalk-line">
+            <table className="spec-table">
+              <thead>
+                <tr><th>掲載社</th><th>ストロボ・照明</th><th>ジンバル</th><th>故障品の扱い</th><th>キャンセル時の返送料</th><th>確認日</th></tr>
+              </thead>
+              <tbody>
+                {ACCEPT.map((r) => {
+                  const c = getCompany(r[0]);
+                  return (
+                    <tr key={r[0]}>
+                      <th className="text-[13px]">
+                        <Link href={`/kaitori/${c.slug}/`} className="underline underline-offset-4 hover:text-vermilion">{c.name}</Link>
+                      </th>
+                      {r.slice(1).map((v, i) => (
+                        <td key={i} className="text-[13px]">{v}</td>
+                      ))}
+                      <td className="text-[13px]">{fmt(c.hiyou.hensou)}</td>
+                      <td className="text-[13px]">{formatChecked(c.confirmed_date)}</td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-2 text-xs leading-loose text-steel-500">※ 「記載を確認できず」は、受け付けないという意味ではありません。各社の公式サイトの記載に基づきます。</p>
         </section>
 
         <section className="mt-14">

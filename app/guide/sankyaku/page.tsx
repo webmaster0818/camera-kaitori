@@ -3,13 +3,14 @@ import Link from "next/link";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd, { faqPageLd } from "@/components/JsonLd";
 import PublishedPrices, { PublishedPriceRow } from "@/components/PublishedPrices";
-import { formatChecked } from "@/lib/companies";
+import { fmt, formatChecked, getCompany } from "@/lib/companies";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
-const TITLE = "三脚の買取｜ジッツオ・マンフロットの買取実績19件の集計と3社の受付条件【2026年12月3日確認】";
+const TITLE = "三脚・一脚・雲台の買取｜単体の価格と受付する8社、ジッツオ・マンフロットの実績【2026年12月】";
 const DESC =
-  "三脚を売る前に、高く売れるドットコムのジッツオ三脚12件・マンフロット三脚7件の買取実績（2026年7月21日〜11月21日）を集計し、カメラのナニワの上限価格12件、フジヤカメラの高額買取商品と並べました。壊れた三脚・雲台だけ・一脚の扱いも公式の記載で確認しています。";
+  "三脚だけでなく、一脚だけ・雲台だけでも買取実績があります。単体の価格8件と、受付する8社の条件を比べました。ジッツオ三脚12件・マンフロット三脚7件の買取実績の集計、壊れた三脚の扱いも掲載しています。";
 const PATH = "/guide/sankyaku/";
+const MODIFIED = "2026-12-17";
 const PAGE_DATE = "2026-12-03";
 const CHECKED = "2026年12月3日";
 
@@ -25,7 +26,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: PAGE_DATE,
-  dateModified: PAGE_DATE,
+  dateModified: MODIFIED,
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -121,6 +122,7 @@ const STEPS_7 = [
 ];
 
 const SUMMARY = [
+  "一脚だけ、雲台だけでも売れます。高く売れるドットコムの実績では、ジッツオの一脚が8,000円と10,500円、雲台 GH2750QR が4,000円でした。掲載社では、フジヤカメラ・カメラのナニワ・ラクウル（ソフマップ）が、三脚・一脚・雲台の3つとも買取対象に載せています。",
   "ジッツオの三脚12件のうち、型番が「GT」で始まる7件の中央値は15,000円（5,000〜18,000円）、「G」に数字が続く型番の5件は3,000円（1,000〜5,000円）でした。型番の表記が金額の見当を付ける手がかりになります。",
   "マンフロットの三脚7件の中央値は5,000円（2,000〜28,000円）です。最も高いのはビデオ三脚 NITROTECH N8 の雲台セットで28,000円、190シリーズの3件は2,000〜4,000円でした。",
   "公開されている目安とは差があります。カメラ高く売れるドットコムはジッツオのカーボン三脚の目安を中古品24,000〜36,000円としていますが、上の集計で型番が GT で始まる7件はすべて18,000円以下でした。",
@@ -135,6 +137,28 @@ const LINKS = [
   {"href": "/guide/boushitsuko/", "t": "防湿庫の買取", "d": "買取実績17件の集計と運び出しの条件"},
   {"href": "/guide/camera-bag/", "t": "カメラバッグの買取", "d": "バッグ単体の買取実績12件の集計"},
   {"href": "/situation/boushitsuko-seiri/", "t": "防湿庫・カメラバッグの整理", "d": "収納ごと出てきた機材の区分方法"},
+];
+
+const SINGLE: string[][] = [
+  ["一脚", "ジッツオ GM4552L カーボン 5段", "10,500円", "高く売れるドットコムの買取実績（2026年9月3日）"],
+  ["一脚", "ジッツオ GM4562 カーボン 6段", "8,000円", "高く売れるドットコムの買取実績（2026年8月29日）"],
+  ["一脚", "マンフロット 694CX カーボン 4段", "5,000円", "カメラのナニワの上限価格"],
+  ["雲台", "ウインバリー WH-200", "22,000円", "カメラのナニワの上限価格"],
+  ["雲台", "ジッツオ GH3750QR", "9,000円", "カメラのナニワの上限価格"],
+  ["雲台", "スリック テレマスター800", "8,100円", "カメラのナニワの上限価格"],
+  ["雲台", "ジッツオ GH2750QR", "4,000円", "高く売れるドットコムの買取実績（2026年7月2日）"],
+  ["雲台", "ジッツオ G1276", "2,500円", "カメラのナニワの上限価格"],
+];
+
+const ACCEPT: string[][] = [
+  ["fujiya", "記載あり", "記載あり", "記載あり"],
+  ["naniwa", "記載あり", "記載あり", "記載あり（三脚・一脚のページ）"],
+  ["rakuuru", "記載あり", "記載あり", "記載あり"],
+  ["camera-kaitoriyasan", "記載あり", "記載あり", "記載を確認できず"],
+  ["camera-takakuureru", "記載あり", "記載を確認できず", "雲台単体も買取可能"],
+  ["arrows", "記載あり（立脚できないもの、欠品があるものは断る場合あり）", "記載を確認できず", "記載を確認できず"],
+  ["janpara", "記載あり", "記載を確認できず", "記載を確認できず"],
+  ["uriel", "周辺機材の例として記載", "記載を確認できず", "記載を確認できず"],
 ];
 
 const FAQS = [
@@ -159,10 +183,10 @@ export default function GuideSankyakuPage() {
       <article className="mx-auto max-w-site px-4 py-10 md:py-14">
         <p className="kicker mb-3">TRIPOD</p>
         <h1 className="max-w-4xl font-display text-2xl leading-relaxed text-steel-900 md:text-3xl md:leading-relaxed">
-          三脚の買取｜ジッツオ・マンフロットの買取実績19件の集計と、上限価格・目安・受付条件の違い
+          三脚・一脚・雲台の買取｜単体で売れる店と、ジッツオ・マンフロットの買取実績
         </h1>
         <p className="mt-3 text-xs text-steel-500">
-          更新日: <time dateTime={PAGE_DATE}>{formatChecked(PAGE_DATE)}</time>
+          更新日: <time dateTime={MODIFIED}>{formatChecked(MODIFIED)}</time>
         </p>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
           当サイトは、三脚の買取相場を独自に推定していません。本ページでは、高く売れるドットコム（掲載社のカメラ高く売れるドットコムと同じ株式会社マーケットエンタープライズが運営）の三脚・ジッツオ・マンフロットの3ページに載っている買取実績を集計し、フジヤカメラとカメラのナニワの公開価格と並べてご説明します。
@@ -178,6 +202,63 @@ export default function GuideSankyakuPage() {
               </li>
             ))}
           </ul>
+        </section>
+
+        <section className="mt-14">
+          <h2 className="section-title mb-2">一脚だけ・雲台だけの買取価格</h2>
+          <p className="mb-5 max-w-3xl text-sm leading-loose text-steel-600">
+            下の各表から、一脚と雲台を単体で売った実績と、単体の上限価格を抜き出しました。実績は実際の1点の金額、上限価格は状態のよい品を前提とした金額です。
+          </p>
+          <div className="overflow-x-auto border border-chalk-line">
+            <table className="spec-table">
+              <thead>
+                <tr><th>種類</th><th>商品名</th><th>金額</th><th>値の種類</th></tr>
+              </thead>
+              <tbody>
+                {SINGLE.map((r) => (
+                  <tr key={r[1]}>
+                    <th className="text-[13px]">{r[0]}</th>
+                    {r.slice(1).map((v, i) => (
+                      <td key={i} className="text-[13px]">{v}</td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-2 text-xs leading-loose text-steel-500">※ {CHECKED}に各社の公式サイトで確認した金額です。状態や時期で変わります。</p>
+        </section>
+
+        <section className="mt-14">
+          <h2 className="section-title mb-2">三脚・一脚・雲台を買取対象に載せている8社</h2>
+          <p className="mb-5 max-w-3xl text-sm leading-loose text-steel-600">
+            掲載社の公式サイトの買取品目で、三脚・一脚・雲台のどこまで書かれているかを比べました。
+          </p>
+          <div className="overflow-x-auto border border-chalk-line">
+            <table className="spec-table">
+              <thead>
+                <tr><th>掲載社</th><th>三脚</th><th>一脚</th><th>雲台</th><th>キャンセル時の返送料</th><th>確認日</th></tr>
+              </thead>
+              <tbody>
+                {ACCEPT.map((r) => {
+                  const c = getCompany(r[0]);
+                  return (
+                    <tr key={r[0]}>
+                      <th className="text-[13px]">
+                        <Link href={`/kaitori/${c.slug}/`} className="underline underline-offset-4 hover:text-vermilion">{c.name}</Link>
+                      </th>
+                      {r.slice(1).map((v, i) => (
+                        <td key={i} className="text-[13px]">{v}</td>
+                      ))}
+                      <td className="text-[13px]">{fmt(c.hiyou.hensou)}</td>
+                      <td className="text-[13px]">{formatChecked(c.confirmed_date)}</td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-2 text-xs leading-loose text-steel-500">※ 「記載を確認できず」は、受け付けないという意味ではありません。一脚や雲台だけを送る場合は、先に型番を伝えて確認してください。</p>
         </section>
 
         <section className="mt-14">
