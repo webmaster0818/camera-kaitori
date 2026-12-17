@@ -196,7 +196,8 @@ const LINKS = [
     "href": "/guide/tanshoten-lens/",
     "t": "単焦点レンズとは",
     "d": "ズームレンズとの違いと仕様の比較"
-  }
+  },
+  {"href": "/guide/retrofocus/", "t": "レトロフォーカスとは", "d": "一眼レフの広角レンズの構成"}
 ];
 
 const FAQS = [

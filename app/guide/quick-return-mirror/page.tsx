@@ -183,7 +183,8 @@ const LINKS = [
     "href": "/broken/",
     "t": "壊れたカメラの売却",
     "d": "状態の申告方法と受付条件"
-  }
+  },
+  {"href": "/guide/retrofocus/", "t": "レトロフォーカスとは", "d": "一眼レフの広角レンズの構成"}
 ];
 
 const FAQS = [

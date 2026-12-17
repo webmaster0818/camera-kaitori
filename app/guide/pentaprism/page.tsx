@@ -187,7 +187,8 @@ const LINKS = [
     "d": "状態の申告方法と受付条件"
   },
   {"href": "/guide/focusing-screen/", "t": "フォーカシングスクリーンとは", "d": "マット面・スプリットの見え方の違い"},
-  {"href": "/guide/quick-return-mirror/", "t": "クイックリターンミラーとは", "d": "鏡が戻る仕組みと動作の確認"}
+  {"href": "/guide/quick-return-mirror/", "t": "クイックリターンミラーとは", "d": "鏡が戻る仕組みと動作の確認"},
+  {"href": "/guide/kougaku-finder/", "t": "光学ファインダーとは", "d": "視野率・倍率・アイポイントの見方"}
 ];
 
 const FAQS = [

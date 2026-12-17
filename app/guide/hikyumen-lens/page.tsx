@@ -251,7 +251,9 @@ const LINKS = [
     "t": "交換レンズの買取相場",
     "d": "3社の公開価格を同じレンズで比較"
   },
-  {"href": "/guide/multi-coat-lens/", "t": "マルチコートとは", "d": "反射を減らす膜の仕組みと歴史"}
+  {"href": "/guide/multi-coat-lens/", "t": "マルチコートとは", "d": "反射を減らす膜の仕組みと歴史"},
+  {"href": "/guide/kyumen-shuusa/", "t": "球面収差とは", "d": "光の通る高さでピントがずれる仕組み"},
+  {"href": "/guide/waikyoku-shuusa/", "t": "歪曲収差とは", "d": "糸巻き型・たる型の違いと補正"}
 ];
 
 const FAQS = [

@@ -172,7 +172,8 @@ const LINKS = [
     "href": "/guide/lens-souba/",
     "t": "交換レンズの買取相場",
     "d": "同じレンズの公開価格を比較"
-  }
+  },
+  {"href": "/guide/iro-shuusa/", "t": "色収差とは", "d": "軸上色収差と倍率色収差、色消しの仕組み"}
 ];
 
 const FAQS = [

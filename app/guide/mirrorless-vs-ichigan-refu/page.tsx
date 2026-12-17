@@ -195,7 +195,8 @@ const LINKS = [
   {"href": "/guide/pentaprism/", "t": "ペンタプリズムとは", "d": "ペンタミラー・ウエストレベルとの違い"},
   {"href": "/guide/camera-shurui/", "t": "カメラの種類一覧", "d": "8種の違いと見分け方"},
   {"href": "/guide/quick-return-mirror/", "t": "クイックリターンミラーとは", "d": "鏡が戻る仕組みと動作の確認"},
-  {"href": "/guide/isousa-af/", "t": "位相差AFとは", "d": "コントラストAFとの違いと歴史"}
+  {"href": "/guide/isousa-af/", "t": "位相差AFとは", "d": "コントラストAFとの違いと歴史"},
+  {"href": "/guide/kougaku-finder/", "t": "光学ファインダーとは", "d": "視野率・倍率・アイポイントの見方"}
 ];
 
 const FAQS = [

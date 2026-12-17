@@ -197,7 +197,8 @@ const LINKS = [
     "href": "/guide/lens-souba/",
     "t": "カメラレンズの買取相場",
     "d": "同じレンズの公開価格を比較"
-  }
+  },
+  {"href": "/guide/waikyoku-shuusa/", "t": "歪曲収差とは", "d": "糸巻き型・たる型の違いと補正"}
 ];
 
 const FAQS = [
