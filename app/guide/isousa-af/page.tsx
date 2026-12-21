@@ -184,6 +184,11 @@ const STEPS = [
 
 const LINKS = [
   {
+    "href": "/guide/tebure-hosei/",
+    "t": "手ぶれ補正とは",
+    "d": "電子式・光学式の違いと実用化の経緯"
+  },
+  {
     "href": "/guide/focusing-screen/",
     "t": "フォーカシングスクリーンとは",
     "d": "マット面・スプリットの見え方の違い"

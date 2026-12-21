@@ -168,6 +168,11 @@ const STEPS = [
 
 const LINKS = [
   {
+    "href": "/guide/lowpass-filter/",
+    "t": "ローパスフィルターとは",
+    "d": "センサーの前に置かれる光学フィルター"
+  },
+  {
     "href": "/guide/shoten-kyori-gakaku/",
     "t": "画角とは？焦点距離との関係",
     "d": "広角・望遠の違いとNIKKOR Zレンズの公式画角"

@@ -151,6 +151,11 @@ const STEPS = [
 
 const LINKS = [
   {
+    "href": "/guide/denshi-viewfinder/",
+    "t": "電子ビューファインダーとは",
+    "d": "シャッターを切った瞬間の見え方の違い"
+  },
+  {
     "href": "/guide/pentaprism/",
     "t": "ペンタプリズムとは",
     "d": "ペンタミラー・ウエストレベルとの違い"
