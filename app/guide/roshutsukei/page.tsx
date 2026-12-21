@@ -224,6 +224,11 @@ const STEPS = [
 
 const LINKS = [
   {
+    "href": "/guide/sokkou-houshiki/",
+    "t": "測光方式とは",
+    "d": "カメラ内蔵のTTL測光と平均・中央重点・分割測光"
+  },
+  {
     "href": "/guide/f-chi/",
     "t": "F値（絞り値）とは",
     "d": "明るさ・ボケ・被写界深度との関係"

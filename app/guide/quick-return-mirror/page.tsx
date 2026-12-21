@@ -155,6 +155,11 @@ const STEPS = [
 
 const LINKS = [
   {
+    "href": "/guide/jidou-shibori/",
+    "t": "自動絞りとは",
+    "d": "撮影後に絞りが開放へ戻る仕組み"
+  },
+  {
     "href": "/guide/focusing-screen/",
     "t": "フォーカシングスクリーンとは",
     "d": "マット面・スプリットの見え方の違い"
