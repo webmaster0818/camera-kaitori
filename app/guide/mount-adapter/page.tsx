@@ -214,7 +214,7 @@ const LINKS = [
   {
     "href": "/guide/extension-tube/",
     "t": "エクステンションチューブとは",
-    "d": "近接撮影に使う中間リング"
+    "d": "近接撮影に使う付属品と倍率の計算"
   },
   {
     "href": "/guide/lens-mount-shurui/",
