@@ -223,6 +223,11 @@ const STEPS = [
 
 const LINKS = [
   {
+    "href": "/guide/extension-tube/",
+    "t": "エクステンションチューブとは",
+    "d": "接写リングの厚さ別の倍率"
+  },
+  {
     "href": "/guide/lens-shurui/",
     "t": "カメラレンズの種類",
     "d": "焦点距離・ズーム・特殊レンズの区分"

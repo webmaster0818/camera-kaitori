@@ -212,6 +212,11 @@ const STEPS = [
 
 const LINKS = [
   {
+    "href": "/guide/extension-tube/",
+    "t": "エクステンションチューブとは",
+    "d": "近接撮影に使う中間リング"
+  },
+  {
     "href": "/guide/lens-mount-shurui/",
     "t": "レンズマウントの種類",
     "d": "メーカー別のマウントと対応ボディ"
