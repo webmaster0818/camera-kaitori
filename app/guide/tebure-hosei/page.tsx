@@ -5,11 +5,12 @@ import JsonLd, { faqPageLd } from "@/components/JsonLd";
 import { formatChecked } from "@/lib/companies";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
-const TITLE = "手ぶれ補正とは？カメラの電子式・光学式の違いと、ビデオカメラからデジタルカメラに広がった経緯【2026年12月22日確認】";
+const TITLE = "手ぶれ補正とは？カメラの電子式・光学式の違いと、ビデオカメラからデジタルカメラに広がった経緯【2026年12月23日確認】";
 const DESC = "カメラの手ぶれ補正には、映像の信号から揺れを求めて画像の位置を補正する電子式と、ジャイロなどの信号をもとに光学系で光路を保つ光学式があります。両方式の違いと、放送用・ビデオカメラからデジタルカメラへ広がった経緯を、国立科学博物館の2つの報告書で確認しました。";
 const PATH = "/guide/tebure-hosei/";
 const PAGE_DATE = "2026-12-22";
-const CHECKED = "2026年12月22日";
+const UPDATED = "2026-12-23";
+const CHECKED = "2026年12月23日";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -23,7 +24,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: PAGE_DATE,
-  dateModified: PAGE_DATE,
+  dateModified: UPDATED,
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -103,7 +104,7 @@ const SECTIONS: { h2: string; lead: string; head: string[]; rows: string[][]; no
         "p.163・167・201"
       ]
     ],
-    "note": "※ Vol.10（2008年3月発行）は、デジタルカメラでは多くの機種が手ぶれ補正を備えていると記載しています。"
+    "note": "※ 保存資料の一覧は1990年の NV-S1 を手振れ補正の「世界初」としていますが、年表には1988年の PV460 に「初の手振れ補正（光学式）」の記載があり、2つの記載は一致していません。Vol.10（2008年3月発行）は、デジタルカメラでは多くの機種が手ぶれ補正を備えていると記載しています。"
   }
 ];
 
@@ -232,7 +233,7 @@ export default function GuideTebureHoseiPage() {
           手ぶれ補正とは？カメラの電子式・光学式の違いと、ビデオカメラからデジタルカメラに広がった経緯
         </h1>
         <p className="mt-3 text-xs text-steel-500">
-          更新日: <time dateTime={PAGE_DATE}>{formatChecked(PAGE_DATE)}</time>
+          更新日: <time dateTime={UPDATED}>{formatChecked(UPDATED)}</time>
         </p>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
           カメラやレンズの仕様に書かれている「手ぶれ補正」の仕組みを、電子式と光学式に分けて説明します。ビデオカメラで実用化されてからデジタルカメラに広がるまでの経緯と、手ぶれ補正付きの機材を売る前に確かめておきたい点も掲載しています。

@@ -5,11 +5,12 @@ import JsonLd, { faqPageLd } from "@/components/JsonLd";
 import { formatChecked } from "@/lib/companies";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
-const TITLE = "電子ビューファインダー（EVF）とは？光学ファインダーとの違いと、ビデオカメラの白黒CRTからカラー液晶までの経緯【2026年12月22日確認】";
+const TITLE = "電子ビューファインダー（EVF）とは？光学ファインダーとの違いと、ビデオカメラの白黒CRTからカラー液晶までの経緯【2026年12月23日確認】";
 const DESC = "電子ビューファインダー（EVF）は、撮像した画像を小型の表示装置に映してのぞく方式のファインダーです。光学ファインダーとの違い、シャッターを切った瞬間の見え方、ビデオカメラで白黒CRTからカラー液晶に変わった経緯を、国立科学博物館の2つの報告書で確認しました。";
 const PATH = "/guide/denshi-viewfinder/";
 const PAGE_DATE = "2026-12-22";
-const CHECKED = "2026年12月22日";
+const UPDATED = "2026-12-23";
+const CHECKED = "2026年12月23日";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -23,7 +24,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: PAGE_DATE,
-  dateModified: PAGE_DATE,
+  dateModified: UPDATED,
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -35,7 +36,7 @@ const SRC = [
     "url": "https://sts.kahaku.go.jp/albums/abm.php?d=3277&f=abm00011038.pdf&n=039.pdf"
   },
   {
-    "name": "国立科学博物館 技術の系統化調査報告 Vol.18「ビデオカメラ技術の系統化」p.161・166・195・201（PDF）",
+    "name": "国立科学博物館 技術の系統化調査報告 Vol.18「ビデオカメラ技術の系統化」p.161・163・166・195・201（PDF）",
     "url": "https://sts.kahaku.go.jp/albums/abm.php?d=3277&f=abm00011066.pdf&n=078.pdf"
   }
 ];
@@ -70,7 +71,7 @@ const SECTIONS: { h2: string; lead: string; head: string[]; rows: string[][]; no
   },
   {
     "h2": "ビデオカメラのファインダーの変遷",
-    "lead": "Vol.18 の機種の仕様表と保存資料の一覧から、ファインダーの欄を年代順に抜き出しました。",
+    "lead": "Vol.18 の機種の仕様表・年表・保存資料の一覧から、ファインダーの記載を年代順に抜き出しました。",
     "head": [
       "発売時期",
       "機種",
@@ -86,6 +87,11 @@ const SECTIONS: { h2: string; lead: string; head: string[]; rows: string[][]; no
         "1987年8月",
         "東芝 AI-30AF",
         "0.6インチ白黒CRT（p.161）"
+      ],
+      [
+        "1988年",
+        "シャープ VLC650",
+        "年表に「1.5インチ カラー液晶ファインダー レンズによる拡大」（p.163）"
       ],
       [
         "1989年6月",
@@ -108,14 +114,14 @@ const SECTIONS: { h2: string; lead: string; head: string[]; rows: string[][]; no
         "カラー液晶（p.166）"
       ]
     ],
-    "note": "※ 機種名・発売時期・ファインダーの記載は報告書の表のとおりです。"
+    "note": "※ 機種名・発売時期・ファインダーの記載は報告書の表のとおりです。保存資料の一覧は1992年の VL-HL1 を「世界初液晶ファインダー付き」としていますが、同じ報告書の年表には1988年の VLC650 にカラー液晶ファインダーの記載があり、2つの記載は一致していません。"
   }
 ];
 
 const SUMMARY = [
   "電子ビューファインダー（EVF）は、撮像した画像を小型の表示装置に映してのぞく方式です。一眼レフの光学ファインダーは、ミラーで導いた実像をピントグラス上で見ます。",
   "一眼レフはシャッターを切る瞬間に光路が切り替わってファインダーの像が消えますが、電子ビューファインダーは画像が消えないことが特徴として挙げられています。",
-  "ビデオカメラのファインダーは、1980年代には0.6インチや1インチの白黒CRTが記載されており、仕様表では1992年のシャープ VL-HL1（液晶ビューカム）以降の機種にカラー液晶と記載されています。",
+  "ビデオカメラのファインダーは、1980年代には0.6インチや1インチの白黒CRTが記載されており、仕様表では1992年のシャープ VL-HL1（液晶ビューカム）以降の機種にカラー液晶と記載されています。年表には、1988年のシャープ VLC650 にもカラー液晶ファインダーの記載があります。",
   "デジタルカメラでは背面の液晶画面を見ながら撮るスタイルが多い一方、手ぶれの点からはカメラを顔に固定して構えるほうが望ましいと報告書は記載しています。"
 ];
 
@@ -186,7 +192,7 @@ const FAQS = [
   },
   {
     "q": "昔のビデオカメラのファインダーはどのようなものでしたか？",
-    "a": "Vol.18 の仕様表では、1980年代の機種に0.6インチや1インチの白黒CRTが記載されています。保存資料の一覧は、1992年のシャープ VL-HL1（液晶ビューカム）を「世界初液晶ファインダー付き」と紹介し、それまでは小型CRTだったと記載しています。"
+    "a": "Vol.18 の仕様表では、1980年代の機種に0.6インチや1インチの白黒CRTが記載されています。保存資料の一覧は、1992年のシャープ VL-HL1（液晶ビューカム）を「世界初液晶ファインダー付き」と紹介し、それまでは小型CRTだったと記載しています。ただし、同じ報告書の年表には、1988年のシャープ VLC650 に1.5インチのカラー液晶ファインダーの記載があります。"
   },
   {
     "q": "背面の液晶画面があればファインダーは不要ですか？",
@@ -237,7 +243,7 @@ export default function GuideDenshiViewfinderPage() {
           電子ビューファインダー（EVF）とは？光学ファインダーとの違いと、ビデオカメラの白黒CRTからカラー液晶までの経緯
         </h1>
         <p className="mt-3 text-xs text-steel-500">
-          更新日: <time dateTime={PAGE_DATE}>{formatChecked(PAGE_DATE)}</time>
+          更新日: <time dateTime={UPDATED}>{formatChecked(UPDATED)}</time>
         </p>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
           ミラーレスカメラやビデオカメラの仕様に出てくる「電子ビューファインダー」「EVF」の仕組みを、一眼レフの光学ファインダーと比べて説明します。ビデオカメラのファインダーが変わってきた経緯と、ファインダー付きのカメラを売る前に確かめておきたい点も掲載しています。
