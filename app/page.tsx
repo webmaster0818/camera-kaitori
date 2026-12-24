@@ -2,15 +2,27 @@ import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import Link from "next/link";
 import JsonLd from "@/components/JsonLd";
-import { categories, companies, getCompany, kaitoriCompanies, makers, mounts, platformCompanies, checkedLabelAll} from "@/lib/companies";
+import { categories, companies, getCompany, kaitoriCompanies, makers, mounts, platformCompanies} from "@/lib/companies";
 import { SITE_NAME, SITE_TAGLINE, SITE_URL, OPERATOR } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: `カメラの売り方｜店頭・宅配・出張・一括査定の違いと掲載${companies.length}社の条件比較｜${SITE_NAME}`,
+  title: `カメラ・レンズの売り方と買取｜店頭・宅配・出張・一括査定の違いと${companies.length}社の条件比較｜${SITE_NAME}`,
   description:
     `カメラの売り方には、店頭・宅配・出張買取と一括査定があります。掲載${companies.length}社の対応方法を公式サイトで確認し、査定料・送料・返送料・入金を比較しています。フィルムカメラ・オールドレンズ・壊れたカメラの価値の見分け方もご説明します。`,
   alternates: { canonical: "/" },
 };
+
+/** 掲載社の確認日の範囲（個別の確認日は各社ページに記載） */
+function checkedRange(): string {
+  const dates = companies.map((c) => c.confirmed_date).sort();
+  const fmt = (d: string) => {
+    const [y, m, day] = d.split("-").map(Number);
+    return `${y}年${m}月${day}日`;
+  };
+  const first = dates[0];
+  const last = dates[dates.length - 1];
+  return first === last ? fmt(first) : `${fmt(first)}〜${fmt(last)}`;
+}
 
 const catNumbers = ["01", "02", "03", "04"];
 
@@ -67,7 +79,7 @@ const howToSell: { method: string; fit: string; slugs: string[]; caution: ReactN
     slugs: ["kitamura", "naniwa", "daikokuya", "camera-kaitoriyasan", "camera-takakuureru", "uriel"],
     caution: (
       <>
-        自宅での買取は特定商取引法の「訪問購入」に該当し、法定の書面を受け取った日から数えて8日以内であればクーリングオフが可能です（
+        自宅での買取は特定商取引法の「訪問購入」にあたり、契約書面を受け取った日を1日目として8日間はクーリングオフができます。自宅で売買契約を結ぶことを自分から業者に求めた場合は、適用されません（
         <a href="https://www.no-trouble.caa.go.jp/what/doortodoorpurchases/" rel="nofollow noopener" target="_blank" className="underline underline-offset-4">消費者庁 特定商取引法ガイド</a>
         ）。
       </>
@@ -123,7 +135,7 @@ export default function HomePage() {
             <span className="text-vermilion">中立</span>のカメラ・レンズ買取比較
           </h1>
           <p className="mt-8 max-w-xl text-sm leading-loose text-steel-200 md:text-base">
-            古いフィルムカメラ、カビのあるレンズ、実家から出てきた機材などについて、売却できるかどうかを判断するための情報を提供しています。掲載サービスの査定料・出張料・送料・返送料・入金の条件は、すべて各社公式サイトで一次確認し、確認日（{checkedLabelAll()}）を明記しています。確認できなかった項目は「公式では確認できず」と記載します。
+            カメラやレンズを売るときは、近くに店舗があり点数が少なければ店頭買取、店舗が遠ければ宅配買取、点数が多く運び出せなければ出張買取が候補です。相場がわからない場合は、一括査定で複数の店の見積もりを比べられます。当サイトでは、掲載{companies.length}社の査定料・送料・返送料・入金の条件を各社の公式サイトで確認し、確認日とあわせて掲載しています（{checkedRange()}に確認）。
           </p>
           <div className="mt-10 flex flex-col gap-3 sm:flex-row">
             <Link href="/guide/kachi-mikata/" className="btn-primary">
@@ -184,7 +196,7 @@ export default function HomePage() {
           </table>
         </div>
         <p className="mt-3 max-w-3xl text-xs leading-relaxed text-steel-500">
-          ※ 各社の「買取方法」欄（公式サイトの記載・{checkedLabelAll()}確認）から集計しています。ラクウル（ソフマップ）は出張買取ページの対象品目にカメラの記載がないため、出張には含めていません。フジヤカメラの出張引取は法人・プロユース向けページの記載のため除外しています。フリマ・下取りとの使い分けは
+          ※ 各社の「買取方法」欄（公式サイトの記載・{checkedRange()}確認）から集計しています。ラクウル（ソフマップ）は出張買取ページの対象品目にカメラの記載がないため、出張には含めていません。フジヤカメラの出張引取は法人・プロユース向けページの記載のため除外しています。フリマ・下取りとの使い分けは
           <Link href="/guide/erabikata/" className="text-vermilion underline underline-offset-4">専門店・総合買取・出張買取・フリマの使い分け</Link>
           でご説明しています。オールドレンズをレンズ単体やカビ・くもりのある状態で売る場合の受付条件は
           <Link href="/old-lens/" className="text-vermilion underline underline-offset-4">オールドレンズの買取</Link>
@@ -341,7 +353,7 @@ export default function HomePage() {
                 掲載サービスの統一基準による比較
               </h2>
               <p className="mt-4 max-w-2xl text-sm leading-loose text-steel-200">
-                買取サービス{kaitoriCompanies.length}社と一括査定・価格比較型{platformCompanies.length}サービスについて、買取方法・対応エリア・査定料・出張料・送料・返送料・入金・キャンセル規定・故障品の受付・遺品や大量への対応・運営会社と古物商許可番号を統一フォーマットで比較しています（{checkedLabelAll()}公式確認）。
+                買取サービス{kaitoriCompanies.length}社と一括査定・価格比較型{platformCompanies.length}サービスについて、買取方法・対応エリア・査定料・出張料・送料・返送料・入金・キャンセル規定・故障品の受付・遺品や大量への対応・運営会社と古物商許可番号を統一フォーマットで比較しています（{checkedRange()}公式確認）。
               </p>
             </div>
             <Link href="/compare/" className="btn-primary mt-8 shrink-0 md:mt-0">
@@ -371,7 +383,7 @@ export default function HomePage() {
           {[
             {
               t: "公式情報にもとづく正確な情報提供に努めます",
-              d: `掲載する条件はすべて各社公式サイトで確認し、確認日を明記します。現在の掲載情報の確認日は${checkedLabelAll()}です。`,
+              d: `掲載する条件はすべて各社公式サイトで確認し、確認日を明記します。現在の掲載情報の確認日は${checkedRange()}です。`,
             },
             {
               t: "未確認の情報は掲載しません",
