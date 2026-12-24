@@ -24,7 +24,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: PAGE_DATE,
-  dateModified: PAGE_DATE,
+  dateModified: "2026-12-24",
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -59,7 +59,7 @@ const SECTIONS: { h2: string; lead: string; head: string[]; rows: string[][]; no
       ],
       [
         "取引の記録",
-        "取引の年月日、品目と数量、古物の特徴、相手方の住所・氏名・職業・年齢などを帳簿等に残す",
+        "取引の年月日、品目と数量、古物の特徴、相手方の住所・氏名・職業・年齢などを帳簿等に残す。総額1万円未満の買い受けは、確認と同じく原則として免除される（警視庁の案内・2026年12月24日確認）",
         "同法第16条"
       ],
       [
@@ -204,7 +204,7 @@ const FAQS = [
   },
   {
     "q": "買取店は盗難品かどうかを調べていますか？",
-    "a": "古物商には、相手方の確認、取引の記録、品触れの保存と照合、疑いがあるときの申告が義務づけられています。すべての品が盗難品かどうかを買取時に判別できる仕組みではないため、盗まれた側が製造番号を警察に届け出ることが欠かせません。"
+    "a": "古物商には、相手方の確認、取引の記録、品触れの保存と照合、疑いがあるときの申告が義務づけられています。ただし、総額1万円未満で買い受けるカメラは、相手方の確認と記録が原則として免除されています。すべての品が盗難品かどうかを買取時に判別できる仕組みではないため、盗まれた側が製造番号を警察に届け出ることが欠かせません。"
   },
   {
     "q": "盗難品と知っていて買い取った場合の罰則はありますか？",
@@ -259,7 +259,7 @@ export default function GuideTounanhinPage() {
           盗難品の買取はどうなる？古物商の確認義務と、盗まれたカメラを取り戻せる期間
         </h1>
         <p className="mt-3 text-xs text-steel-500">
-          更新日: <time dateTime={PAGE_DATE}>{formatChecked(PAGE_DATE)}</time>
+          更新日: <time dateTime="2026-12-24">{formatChecked("2026-12-24")}</time>
         </p>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
           盗難品が買取に出された場合に買取店が負う義務と、盗まれた側が取り戻せる期間を、法律の条文と警察庁の統計からご説明します。中古で買ったカメラを売る前の確認点も取り上げます。個別の事案の判断は、警察または弁護士にご相談ください。
