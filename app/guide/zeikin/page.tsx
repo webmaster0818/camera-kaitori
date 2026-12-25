@@ -5,12 +5,12 @@ import JsonLd, { faqPageLd } from "@/components/JsonLd";
 import { formatChecked } from "@/lib/companies";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
-const TITLE = "カメラを売ったら税金はかかる？生活用動産の非課税・30万円の例外・50万円の特別控除を国税庁の説明で確認【2026年12月14日確認】";
+const TITLE = "カメラを売ったら税金はかかる？生活用動産の非課税・30万円の例外・50万円の特別控除を国税庁の説明で確認【2026年12月25日確認】";
 const DESC =
   "カメラやレンズを売ったときの税金を、国税庁のタックスアンサー（No.3105・No.3152・No.1906）で整理しました。生活に使っていた品の売却が非課税になる条件、骨とうなど1個30万円を超える品の扱い、譲渡所得の50万円の特別控除、給与所得者の20万円の基準を表にしています。";
 const PATH = "/guide/zeikin/";
-const PAGE_DATE = "2026-12-14";
-const CHECKED = "2026年12月14日";
+const PAGE_DATE = "2026-12-25";
+const CHECKED = "2026年12月25日";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -64,7 +64,7 @@ const SECTIONS: { h2: string; lead: string; head: string[]; rows: string[][]; no
       ],
       [
         "事業に使っていた品を売る",
-        "取得価額が10万円未満の減価償却資産などを譲渡した場合の所得は、事業所得または雑所得",
+        "使用可能期間が1年未満の減価償却資産、取得価額が10万円未満の減価償却資産（業務の性質上基本的に重要なものを除く）などを譲渡した場合の所得は、事業所得または雑所得",
         "No.3105"
       ]
     ],
@@ -109,7 +109,7 @@ const SECTIONS: { h2: string; lead: string; head: string[]; rows: string[][]; no
     ],
     "rows": [
       [
-        "給与を1か所から受け、給与所得・退職所得以外の所得の合計額が20万円を超える",
+        "給与を1か所から受け、その給与の全部が源泉徴収の対象で、給与所得・退職所得以外の所得の合計額が20万円を超える",
         "必要（確定申告をすれば税金が還付される人を除く）"
       ],
       [

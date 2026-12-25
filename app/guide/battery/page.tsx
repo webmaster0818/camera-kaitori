@@ -150,7 +150,7 @@ export default function GuideBatteryPage() {
           更新日: <time dateTime={PAGE_DATE}>{formatChecked(PAGE_DATE)}</time>
         </p>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          予備の電池や充電器だけが手元に残っている場合に、値が付くかどうかをまとめました。当サイトは買取相場を独自に推定していません。高く売れるドットコムの検索結果に載っている実績から電池と充電器を取り出して集計し、カメラ高く売れるドットコムの参考価格と並べています。
+          予備の電池や充電器だけが手元に残っている場合に、値が付くかどうかをまとめました。当サイトは買取相場を独自に推定していません。高く売れるドットコムの検索結果に載っている実績から電池と充電器を取り出して集計し、カメラ高く売れるドットコムの参考価格とあわせて示しています。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">
