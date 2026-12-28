@@ -91,7 +91,7 @@ const SRC = [
 const SECTIONS: { h2: string; lead: string; head: string[]; rows: string[][]; note?: string }[] = [
   {
     "h2": "高倍率ズームレンズ5本の倍率と仕様",
-    "lead": "倍率は製品ページ、そのほかは仕様表の記載です。対応するセンサーサイズごとに並べています。",
+    "lead": "倍率は製品ページ、そのほかは仕様表の記載です。フルサイズ用、APS-C用の順に掲載しています。",
     "head": [
       "レンズ",
       "倍率",
