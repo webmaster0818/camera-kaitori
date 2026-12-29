@@ -23,7 +23,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: PAGE_DATE,
-  dateModified: PAGE_DATE,
+  dateModified: "2026-12-29",
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -111,7 +111,7 @@ const SUMMARY = [
   "沈胴式レンズは、使わないときに鏡筒を後ろ（撮像面側）へ引き込み、カメラの前面から出っ張らないようにしたレンズです。「ちんどうしき」と読みます。",
   "利点は、持ち運ぶときの厚みを減らせる点です。鏡筒が出たままのカメラは携帯に不便で、先端を何かに当てて故障することもあると、コニカミノルタの特許公報は説明しています。",
   "弱点は、単純に縮めるだけでは、レンズの厚みと隙間の合計より薄くならない点です。このため、一部のレンズを横へ逃がしてから縮める方式も考案されました。",
-  "繰り出しと収納の動作は、査定で確認される点です。途中で止まる、音がする、傾いて出るといった症状は、直そうとせずにそのまま申告します。"
+  "売る前に、繰り出しと収納の動作を自分で見ておきます。途中で止まる、音がする、傾いて出るといった症状は、直そうとせずにそのまま申告します。"
 ];
 
 const STEPS = [
