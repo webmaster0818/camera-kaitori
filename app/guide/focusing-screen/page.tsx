@@ -9,6 +9,7 @@ const TITLE = "フォーカシングスクリーンとは？スプリット・�
 const DESC = "フォーカシングスクリーン（焦点板）は、一眼レフのファインダーの中で像を映す板です。フィルムと同じ距離に置かれ、ピントとボケを撮影前に確かめるために使います。全面マット、スプリット、マイクロプリズムの違いを国立科学博物館の報告書で確認しました。";
 const PATH = "/guide/focusing-screen/";
 const PAGE_DATE = "2026-12-17";
+const MODIFIED = "2026-12-29";
 const CHECKED = "2026年12月17日";
 
 export const metadata: Metadata = {
@@ -23,7 +24,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: PAGE_DATE,
-  dateModified: PAGE_DATE,
+  dateModified: MODIFIED,
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -230,10 +231,10 @@ export default function GuideFocusingScreenPage() {
           フォーカシングスクリーンとは？スプリット・マイクロプリズム・全面マットの違い
         </h1>
         <p className="mt-3 text-xs text-steel-500">
-          更新日: <time dateTime={PAGE_DATE}>{formatChecked(PAGE_DATE)}</time>
+          更新日: <time dateTime={MODIFIED}>{formatChecked(MODIFIED)}</time>
         </p>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          一眼レフをのぞいたときに見える中央の丸い部分や、ざらついた面の役割を説明します。手元のカメラのスクリーンの種類と、売却前に見ておきたい傷みも掲載しています。
+          フォーカシングスクリーン（焦点板）とは、一眼レフのファインダーの中で、レンズの像を映す板です。撮影の前に、ピントとボケを確かめるために使います。種類には、全面マット、中央の像が2つに分かれるスプリット、ピントが外れるとギラついて見えるマイクロプリズムなどがあります。本ページでは、種類の見分け方と、売却前に確認したい傷みを整理しています。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">

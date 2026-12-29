@@ -9,6 +9,7 @@ const TITLE = "ホットシューとは？コールドシューとの違い・4�
 const DESC = "ホットシューは、カメラ上部にある電気接点付きのアクセサリー取り付け部です。接点のないコールドシューとの違い、ニコン・キヤノン・ソニー・富士フイルムの仕様、変換アダプター、250V以上の電圧がかかる古いフラッシュの注意を公式情報で確認しました。";
 const PATH = "/guide/hot-shoe/";
 const PAGE_DATE = "2026-12-16";
+const MODIFIED = "2026-12-29";
 const CHECKED = "2026年12月16日";
 
 export const metadata: Metadata = {
@@ -23,7 +24,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: PAGE_DATE,
-  dateModified: PAGE_DATE,
+  dateModified: MODIFIED,
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -260,10 +261,10 @@ export default function GuideHotShoePage() {
           ホットシューとは？コールドシューとの違いと4社の接点の仕様、古いストロボの注意点
         </h1>
         <p className="mt-3 text-xs text-steel-500">
-          更新日: <time dateTime={PAGE_DATE}>{formatChecked(PAGE_DATE)}</time>
+          更新日: <time dateTime={MODIFIED}>{formatChecked(MODIFIED)}</time>
         </p>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          カメラの上にある金属のレールが「ホットシュー」です。何を取り付けられるのか、メーカーが違うと使えないのかを、各社の仕様表と取扱説明書で確認しました。
+          ホットシューとコールドシューの違いは、電気接点の有無です。ホットシューは、カメラの上にある接点付きの取り付け部で、ストロボやマイクと信号をやり取りします。コールドシューは接点がなく、水準器などのアクセサリーを固定するためだけに使います。本ページでは、取り付けられる製品とメーカーによる接点の違いを、各社の仕様表と取扱説明書で確認しています。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">
