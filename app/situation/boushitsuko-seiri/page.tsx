@@ -417,7 +417,7 @@ export default function BoushitsukoSeiriPage() {
             <li>
               <Link href="/guide/boushitsuko/" className="block border border-chalk-line bg-chalk-card px-4 py-4 hover:border-vermilion">
                 <span className="font-display text-steel-900">防湿庫の買取</span>
-                <span className="mt-1 block text-xs text-steel-500">防湿庫本体の買取実績17件の集計</span>
+                <span className="mt-1 block text-xs text-steel-500">防湿庫本体の買取実績19件の集計</span>
               </Link>
             </li>
             <li>

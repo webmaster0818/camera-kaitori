@@ -6,12 +6,13 @@ import PublishedPrices, { PublishedPriceRow } from "@/components/PublishedPrices
 import { formatChecked } from "@/lib/companies";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
-const TITLE = "防湿庫の買取｜東洋リビング・トーリハンなど買取実績17件の集計と目安・運び出しの条件【2026年12月4日確認】";
+const TITLE = "防湿庫の買取｜東洋リビング・トーリハンなど買取実績19件の集計と目安・運び出しの条件【2026年12月30日更新】";
 const DESC =
-  "防湿庫本体を売る前に、高く売れるドットコムとカメラ高く売れるドットコムの買取実績17件（2026年6月10日〜11月16日）を型番別に集計し、公式の目安と並べました。大型の運び出し、付属品、電子ドライユニットの保証と修理、外形寸法と重量も確認しています。";
+  "防湿庫本体を売る前に、高く売れるドットコムとカメラ高く売れるドットコムの買取実績19件（2026年6月10日〜11月25日）を型番別に集計し、公式の目安と並べました。大型の運び出し、付属品、電子ドライユニットの保証と修理、外形寸法と重量も確認しています。";
 const PATH = "/guide/boushitsuko/";
 const PAGE_DATE = "2026-12-04";
 const CHECKED = "2026年12月4日";
+const UPDATED = "2026-12-30";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -25,7 +26,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: PAGE_DATE,
-  dateModified: PAGE_DATE,
+  dateModified: UPDATED,
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -39,14 +40,16 @@ const SRC = [
 ];
 
 const TABLE_0: string[][] = [
-  ["一般中古の合計", "16件", "1,000〜10,000円", "3,250円"],
-  ["うち東洋リビング", "13件", "1,000〜10,000円", "4,000円"],
+  ["一般中古の合計", "18件", "1,000〜10,000円", "3,250円"],
+  ["うち東洋リビング", "15件", "1,000〜10,000円", "4,000円"],
   ["うち東洋リビング以外（ホクト・トーリハン・ハクバ）", "3件", "1,000〜8,000円", "1,500円"],
   ["ED-41CAT2（39L・一般中古）", "3件", "5,000〜7,000円", "6,000円"],
   ["ED-120 で始まる型番（118L・一般中古）", "4件", "1,500〜7,000円", "3,500円"],
 ];
 
 const ROWS_1: PublishedPriceRow[] = [
+  {"company": "高く売れるドットコム／カメラ高く売れるドットコム", "href": "/kaitori/camera-takakuureru/", "item": "TOYO LIVING ED-240CAWP2 全自動防湿庫 237L カメラ レンズ 保管庫 中古（一般中古・東京都）", "kind": "買取実績", "value": "5,000円", "date": "2026年11月25日"},
+  {"company": "高く売れるドットコム／カメラ高く売れるドットコム", "href": "/kaitori/camera-takakuureru/", "item": "TOYO LIVING ED-41CAT AUTO CLEAN DRY オートクリーンドライ 防湿庫 東洋リビング カメラ周辺機器 中古（一般中古・愛知県）", "kind": "買取実績", "value": "2,000円", "date": "2026年11月22日"},
   {"company": "高く売れるドットコム／カメラ高く売れるドットコム", "href": "/kaitori/camera-takakuureru/", "item": "TOYO LIVING ED-41CAT2 AUTO CLEAN DAY 東洋リビング オートクリーンドライ 防湿庫 カメラ 周辺機器 中古（一般中古・福岡県）", "kind": "買取実績", "value": "6,000円", "date": "2026年11月16日"},
   {"company": "高く売れるドットコム／カメラ高く売れるドットコム", "href": "/kaitori/camera-takakuureru/", "item": "東洋リビング ED-120CDB オートクリーンドライ 防湿庫 中古（一般中古・東京都）", "kind": "買取実績", "value": "2,000円", "date": "2026年11月12日"},
   {"company": "高く売れるドットコム／カメラ高く売れるドットコム", "href": "/kaitori/camera-takakuureru/", "item": "東洋リビング ED-120CDB オートクリーンドライ 全自動防湿庫 118L カメラ周辺機器 中古（一般中古・滋賀県）", "kind": "買取実績", "value": "1,500円", "date": "2026年11月7日"},
@@ -96,8 +99,8 @@ const STEPS = [
 ];
 
 const SUMMARY = [
-  "防湿庫の買取実績17件のうち、一般中古の16件は1,000〜10,000円で、中央値は3,250円でした。未使用・未開封の ED-80CATP2 は15,000円です。",
-  "容量が大きいほど高い、とは言えない結果です。267Lの ED-266 は1,000円、160Lの ED-160CAWP2 は2,000円で、39Lの ED-41CAT2 の3件は5,000〜7,000円でした。",
+  "防湿庫の買取実績19件のうち、一般中古の18件は1,000〜10,000円で、中央値は3,250円でした。未使用・未開封の ED-80CATP2 は15,000円です。",
+  "容量が大きいほど高い、とは言えない結果です。267Lの ED-266 は1,000円、237Lの ED-240CAWP2 は5,000円、160Lの ED-160CAWP2 は2,000円で、39Lの ED-41CAT2 の3件は5,000〜7,000円でした。",
   "公開されている目安より低い実績があります。ホクト HB-88EM（2024年製）の実績は1,500円で、公式の目安は中古品2,800〜4,300円です。",
   "電子ドライユニットの保証は、東洋リビングの場合オートクリーンドライが5年間、オートドライが8年間です。製造年と湿度の表示を確認しておくと、状態を説明しやすくなります。",
 ];
@@ -111,7 +114,7 @@ const LINKS = [
 ];
 
 const FAQS = [
-  {"q": "防湿庫の買取相場はいくらですか？", "a": "当サイトの集計では、一般中古16件の中央値が3,250円（1,000〜10,000円）でした。カメラ高く売れるドットコムは「1,000円～30,000円前後」としています（2026年12月4日確認）。"},
+  {"q": "防湿庫の買取相場はいくらですか？", "a": "当サイトの集計では、一般中古18件の中央値が3,250円（1,000〜10,000円）でした。カメラ高く売れるドットコムは「1,000円～30,000円前後」としています（2026年12月4日確認）。"},
   {"q": "防湿庫の中にカメラが入ったままでも売れますか？", "a": "カメラ高く売れるドットコムは、防湿庫単体のほか、庫内に保管されている機材やレンズをまとめて査定・買取できるとしています（2026年12月4日確認）。データの残るカードや撮影済みフィルムは、渡す前に取り出してください。"},
   {"q": "大型の防湿庫を運び出してもらえますか？", "a": "カメラ高く売れるドットコムは、出張買取であれば大型・大容量モデルでも査定員が訪問し、搬出まで対応するとしています（2026年12月4日確認）。"},
   {"q": "除湿しなくなった防湿庫は修理してから売るほうがよいですか？", "a": "東洋リビングは、保証期間を過ぎた場合の修理を有料とし、電子ドライユニットと湿度計を取り外して工場へ送るよう案内しています。一般中古の実績は1,000〜10,000円のため、修理費を払う前に現状のまま見積もりを取るのが基本です。"},
@@ -132,10 +135,10 @@ export default function GuideBoushitsukoPage() {
       <article className="mx-auto max-w-site px-4 py-10 md:py-14">
         <p className="kicker mb-3">DRY CABINET</p>
         <h1 className="max-w-4xl font-display text-2xl leading-relaxed text-steel-900 md:text-3xl md:leading-relaxed">
-          防湿庫の買取｜買取実績17件の集計と、公式の目安・運び出し・付属品の条件
+          防湿庫の買取｜買取実績19件の集計と、公式の目安・運び出し・付属品の条件
         </h1>
         <p className="mt-3 text-xs text-steel-500">
-          更新日: <time dateTime={PAGE_DATE}>{formatChecked(PAGE_DATE)}</time>
+          更新日: <time dateTime={UPDATED}>{formatChecked(UPDATED)}</time>
         </p>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
           当サイトは、防湿庫の買取相場を独自に推定していません。本ページでは、株式会社マーケットエンタープライズが運営する高く売れるドットコムとカメラ高く売れるドットコムの防湿庫ページに載っている買取実績を集計し、公式の目安、搬出の条件、メーカーの保証と並べてご説明します。中に入っていた機材の仕分け方は、別のページで整理しています。
@@ -179,9 +182,9 @@ export default function GuideBoushitsukoPage() {
         </section>
 
         <section className="mt-14">
-          <h2 className="section-title mb-2">{"防湿庫の買取実績（17件）"}</h2>
+          <h2 className="section-title mb-2">{"防湿庫の買取実績（19件）"}</h2>
           <p className="mb-5 max-w-3xl text-sm leading-loose text-steel-600">
-            {"商品名の後の括弧内は、公式に書かれている状態の区分と買取した地域です。ハクバ KED-P40E TC はトレーディングカード用の防湿庫です。"}
+            {"商品名の後の括弧内は、公式に書かれている状態の区分と買取した地域です。ハクバ KED-P40E TC はトレーディングカード用の防湿庫です。2026年11月22日と25日の2件は、2026年12月30日に高く売れるドットコムの防湿庫ページで確認して追加しました。"}
           </p>
           <PublishedPrices rows={ROWS_1} checkedLabel={CHECKED} />
         </section>
@@ -275,7 +278,7 @@ export default function GuideBoushitsukoPage() {
         </section>
 
         <p className="mt-12 text-xs leading-loose text-steel-500">
-          ※ 本ページの金額と条件は{CHECKED}時点の各公式サイトの掲載を書き写したもので、集計は当サイトが行いました。当サイトの相場ではありません。掲載内容は随時変わります。お申し込みの前に、各公式サイトで最新の内容をご確認ください。
+          ※ 本ページの金額と条件は{CHECKED}時点（11月22日・25日の実績は2026年12月30日時点）の各公式サイトの掲載を書き写したもので、集計は当サイトが行いました。当サイトの相場ではありません。掲載内容は随時変わります。お申し込みの前に、各公式サイトで最新の内容をご確認ください。
         </p>
       </article>
     </>

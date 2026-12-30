@@ -90,7 +90,7 @@ const SUMMARY = [
 ];
 
 const LINKS = [
-  {"href": "/guide/boushitsuko/", "t": "防湿庫の買取", "d": "買取実績17件の集計と運び出しの条件"},
+  {"href": "/guide/boushitsuko/", "t": "防湿庫の買取", "d": "買取実績19件の集計と運び出しの条件"},
   {"href": "/guide/sankyaku/", "t": "三脚の買取", "d": "ジッツオ・マンフロットの買取実績19件の集計"},
   {"href": "/situation/boushitsuko-seiri/", "t": "防湿庫・カメラバッグの整理", "d": "中に入っていた機材の区分方法"},
   {"href": "/kaitori/arrows/", "t": "カメラ買取アローズ", "d": "受付条件と買取方法"},

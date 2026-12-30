@@ -235,7 +235,7 @@ export default function ComparePage() {
             </table>
           </div>
           <p className="mt-3 text-xs text-steel-500">
-            ※ 出張買取は、一般に特定商取引法の「訪問購入」にあたり、クーリングオフの対象とされています。フジヤカメラ・じゃんぱら・ラクウルの出張の扱いは、上の比較表と各社ページの記載をご確認ください。
+            ※ 業者が自宅などを訪れて契約する出張買取は、特定商取引法の「訪問購入」の規制の対象です。法律で決められた書面を受け取った日から数えて8日以内であれば、クーリングオフができます（適用されない場合もあります。出典：<a href="https://www.no-trouble.caa.go.jp/what/doortodoorpurchases/" className="underline underline-offset-4" rel="nofollow noopener" target="_blank">特定商取引法ガイド「訪問購入」</a>・2026年12月30日確認）。フジヤカメラ・じゃんぱら・ラクウルの出張の扱いは、上の比較表と各社ページの記載をご確認ください。
           </p>
         </section>
 
@@ -255,7 +255,7 @@ export default function ComparePage() {
           <div className="flex flex-col justify-center border border-chalk-line bg-steel-800 p-6 text-chalk">
             <h2 className="font-display text-lg">出張買取とクーリングオフ</h2>
             <p className="mt-3 text-[13px] leading-relaxed text-steel-200">
-              自宅で査定・買取を行う出張買取は、一般に特定商取引法の「訪問購入」に該当し、クーリングオフ制度の対象とされています。仕組みと相談先は、トラブル対処ガイドでご説明しています。
+              業者が自宅を訪れて買い取る出張買取は、特定商取引法の「訪問購入」の規制の対象です。法律で決められた書面を受け取った日から数えて8日以内であれば、クーリングオフができます。適用されない場合と相談先は、トラブル対処ガイドでご説明しています。
             </p>
             <Link href="/guide/trouble/" className="btn-primary mt-5 self-start text-sm">
               カメラ買取のトラブル対処法
