@@ -9,6 +9,7 @@ const TITLE = "レトロフォーカスとは？一眼レフの広角レンズ�
 const DESC = "レトロフォーカスは、前に凹レンズを置いて、レンズの後端からフィルム面までの距離（バックフォーカス）を長くした広角レンズの構成です。逆望遠とも呼ばれます。一眼レフに必要な理由、1951年の実用化、国産初とされるレンズを、国立科学博物館の報告書で確認しました。";
 const PATH = "/guide/retrofocus/";
 const PAGE_DATE = "2026-12-17";
+const MODIFIED = "2026-12-31";
 const CHECKED = "2026年12月17日";
 
 export const metadata: Metadata = {
@@ -23,7 +24,7 @@ const articleLd = {
   headline: TITLE,
   description: DESC,
   datePublished: PAGE_DATE,
-  dateModified: PAGE_DATE,
+  dateModified: MODIFIED,
   mainEntityOfPage: `${SITE_URL}${PATH}`,
   author: { "@type": "Organization", name: OPERATOR.name },
   publisher: { "@type": "Organization", name: SITE_NAME },
@@ -226,10 +227,10 @@ export default function GuideRetrofocusPage() {
           レトロフォーカスとは？一眼レフの広角レンズに使われる逆望遠型の仕組みと歴史
         </h1>
         <p className="mt-3 text-xs text-steel-500">
-          更新日: <time dateTime={PAGE_DATE}>{formatChecked(PAGE_DATE)}</time>
+          更新日: <time dateTime={MODIFIED}>{formatChecked(MODIFIED)}</time>
         </p>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          広角レンズの説明に出てくる「レトロフォーカス」「逆望遠」の意味と、一眼レフで使われるようになった理由を説明します。古い広角レンズを売る前に確かめておきたい点も掲載しています。
+          レトロフォーカスとは、前方に凹レンズを置き、レンズの後端からフィルム面までの距離（バックフォーカス）を長くとれるようにした光学系です。「焦点を後ろにずらす」という意味の名前で、逆望遠とも呼ばれます。鏡の場所を空けられるため、一眼レフの広角レンズに適しています。本ページでは、対称型の広角レンズとの違いと、古い広角レンズを売る前の確認点を整理しています。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">
