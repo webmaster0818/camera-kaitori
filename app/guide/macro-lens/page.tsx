@@ -5,7 +5,7 @@ import JsonLd, { faqPageLd } from "@/components/JsonLd";
 import { formatChecked } from "@/lib/companies";
 import { SITE_NAME, SITE_URL, OPERATOR } from "@/lib/site";
 
-const TITLE = "マクロレンズとは？等倍・最大撮影倍率の意味とニコン・キヤノン・ソニー9本の最短撮影距離・質量の比較【2026年12月16日確認】";
+const TITLE = "マクロレンズ（マイクロレンズ）とは？等倍・最大撮影倍率の意味とニコン・キヤノン・ソニー9本の最短撮影距離・質量の比較【2026年12月16日確認】";
 const DESC = "マクロレンズとは、小さな被写体を大きく写せるレンズです。ニコン・キヤノン・ソニーの9本を公式の仕様で比べると、最大撮影倍率は0.5倍から1.4倍、質量は約138gから約685gでした。等倍の意味、焦点距離による違い、撮影時の注意点を整理しました。";
 const PATH = "/guide/macro-lens/";
 const PAGE_DATE = "2026-12-16";
@@ -318,7 +318,7 @@ export default function GuideMacroLensPage() {
       <article className="mx-auto max-w-site px-4 py-10 md:py-14">
         <p className="kicker mb-3">MACRO LENS</p>
         <h1 className="max-w-4xl font-display text-2xl leading-relaxed text-steel-900 md:text-3xl md:leading-relaxed">
-          マクロレンズとは？最大撮影倍率の意味と3社9本の最短撮影距離・質量
+          マクロレンズ（マイクロレンズ）とは？最大撮影倍率の意味と3社9本の最短撮影距離・質量
         </h1>
         <p className="mt-3 text-xs text-steel-500">
           更新日: <time dateTime={PAGE_DATE}>{formatChecked(PAGE_DATE)}</time>
