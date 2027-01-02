@@ -256,7 +256,7 @@ export default function GuideKougakuFinderPage() {
           更新日: <time dateTime={PAGE_DATE}>{formatChecked(PAGE_DATE)}</time>
         </p>
         <p className="mt-5 max-w-3xl text-sm leading-loose text-steel-600">
-          カメラの仕様表にある「視野率」「ファインダー倍率」「アイポイント」「視度調節」が何を表すのかを説明します。一眼レフとレンジファインダーカメラの光学ファインダーの違いも掲載しています。
+          光学ファインダーとは、被写体の光の像を直接見るファインダーです。センサーの映像を小さな画面に表示する電子ビューファインダーとは仕組みが違います。このページでは、カメラの仕様表にある「視野率」「ファインダー倍率」「アイポイント」「視度調節」が何を表すのかを説明します。一眼レフとレンジファインダーカメラの光学ファインダーの違いも掲載しています。
         </p>
 
         <section className="mt-10 border-2 border-vermilion bg-chalk-warm p-6">
